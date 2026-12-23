@@ -1142,7 +1142,7 @@ def build_parser(default_venue_choice_rule: str = "liquidity_aware") -> argparse
                         "schedule. reallocation funds the facility out of the "
                         "dealer sector, holding total market capital fixed.")
     g.add_argument("--arm-spread-bps", type=float,
-                   default=calibrated_default('arm_spread_bps', 3.469),
+                   default=calibrated_default('arm_spread_bps', 2.3212),
                    dest="arm_spread_bps",
                    help="Fixed bid ask spread the obliged quoter shows, in "
                         "basis points, matched to the round trip cost of the "

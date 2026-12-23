@@ -497,3 +497,16 @@ def test_the_frozen_arm_holds_its_provider_capital_from_the_shock():
     assert kept_ordinary < kept_frozen, (
         f'the ordinary pool should lose capital the frozen one keeps: '
         f'{kept_ordinary:.1%} against {kept_frozen:.1%}')
+
+
+def test_a_round_trip_never_mixes_the_two_venues():
+    """A purchase on one venue and a sale on the other is no round trip.
+
+    The book is priced from its own mid and the pool from the latent price.
+    After the shock the two references part, and the mixed sum was negative
+    on average in the arms that carry a pool.
+    """
+    from tools.robustness.facility_arms import _run
+    row = _run(('reserve', 42, 0.0))
+    assert row['quoted_cost'] > 0.0
+    assert row['peak'] > 0.0

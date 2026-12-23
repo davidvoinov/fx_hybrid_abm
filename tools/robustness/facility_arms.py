@@ -28,18 +28,17 @@ size the calibration gives it, which is what the figure above was read from.
 
 Reallocation is not in this comparison. Funding the facility out of the
 dealer sector caps it at what the sector holds, and each of the five dealers
-carries 70,000 against a facility of 951,999, so the arm cannot be run at a
+carries 70,000 against a facility of 947,786, so the arm cannot be run at a
 matched size at all. It is reported separately below at a size the sector can
 fund, against a reserve arm of the same size, which holds the facility fixed
 and varies only where its capital came from.
 
 Price. The obliged quoter shows one spread at every size while the pool's
 cost is convex in size, so a match at a single size is cheap at every other
-one. The declared spread is the pool's round trip cost weighted by the
-realised distribution of customer trade sizes over the crisis window, 3.469
-basis points on the same development seeds. Matching at the median size alone
-would have set it at 5.4, and the previous default of 12 was matched to a fee
-of five basis points that the calibration no longer carries.
+one. The declared spread is the pool's round trip cost at the outcome size
+over the 200 periods before the shock, 2.3212 basis points as the mean of
+twenty development seeds. The EUR/CHF branch uses the same rule. The earlier
+value of 3.469 was weighted by the trade sizes of the crisis window.
 
 Neither number is fitted to any outcome below. Both are read off the reserve
 arm before the comparison is run.
@@ -105,8 +104,8 @@ RECOVERY_WINDOW = 5
 # the pre-shock periods, which is the price the quoter is matched to; it is
 # read from the manifest, where its provenance is recorded, since a pair whose
 # quoting increment and volatility differ prices its pool differently.
-ARM_CAPITAL = 951_999.0
-ARM_SPREAD_BPS = float(load_primary_model_defaults().get('arm_spread_bps', 3.469))
+ARM_CAPITAL = 947_786.0
+ARM_SPREAD_BPS = float(load_primary_model_defaults().get('arm_spread_bps', 2.3212))
 ARMS = ('none', 'reserve', 'reserve_frozen', 'dealer_of_last_resort',
         'passive_book')
 # Sized to what the dealer sector can give up while still quoting, which is
@@ -156,7 +155,11 @@ def _run(task):
                 pool_buy = float(pool.quote_buy(size, reference)['cost_bps'])
                 pool_sell = float(pool.quote_sell(size, reference)['cost_bps'])
                 if math.isfinite(pool_buy) and math.isfinite(pool_sell):
-                    return min(buy, pool_buy) + min(sell, pool_sell)
+                    # One venue at a time. The book is priced from its own
+                    # mid and the pool from the latent price, so a purchase
+                    # in one and a sale in the other would add the gap
+                    # between the two references to the cost.
+                    return min(buy + sell, pool_buy + pool_sell)
             except Exception:
                 pass
         return buy + sell
@@ -206,7 +209,9 @@ def _run(task):
     # saturate the way a crossing time does when one arm never leaves the band.
     decay = half_life = fit_quality = float('nan')
     if math.isfinite(base) and base > 0 and win.size:
-        deviation = [(v - base) / base * 100.0 for v in win]
+        # Signed: a cost below the calm level is not a dislocation. The
+        # fit takes absolute values, so the lower side is set to zero.
+        deviation = [max(0.0, (v - base) / base * 100.0) for v in win]
         fitted = decay_rate_from_peak(deviation, 0, horizon=int(win.size))
         if isinstance(fitted, dict):
             decay = float(fitted.get('decay_rate_per_step') or float('nan'))
