@@ -81,7 +81,8 @@ class EndogenousLP:
                  exit_patience: int = 25,
                  entry_patience: int = 40,
                  entry_margin: float = 0.25,
-                 warmup: int = 0):
+                 warmup: int = 0,
+                 exit_loss_limit: float = 0.0):
         self.outside_option = float(outside_option)
         # Periods before the exit counter is armed. Not a free parameter. The
         # population sets it from the horizon of its own smoother, so it is
@@ -96,6 +97,11 @@ class EndogenousLP:
         self.exit_patience = int(exit_patience)
         self.entry_patience = int(entry_patience)
         self.entry_margin = float(entry_margin)
+        # Cumulative loss, as a fraction of committed capital, at which the
+        # provider leaves without waiting for its patience to run out. Zero
+        # leaves patience as the only route out.
+        self.exit_loss_limit = max(0.0, float(exit_loss_limit))
+        self._cumulative_return = 0.0
 
         self.active = True
         self.pending_burn = 0.0            # tokens queued for redemption
@@ -129,6 +135,11 @@ class EndogenousLP:
     @wallet.setter
     def wallet(self, value: float):
         self.wallet_cash = float(value)
+
+    def record_return(self, period_return: float):
+        """Add one period of net result to the record the loss limit reads."""
+        if self.active:
+            self._cumulative_return += float(period_return)
 
     def decide(self, rho: float, t: int) -> float:
         """Desired fractional change in this provider's own holding.
@@ -182,8 +193,13 @@ class EndogenousLP:
             self._below = 0
 
         if self.active:
-            if self._below >= self.exit_patience:
+            loss_limit_reached = (
+                self.exit_loss_limit > 0.0
+                and self._cumulative_return <= -self.exit_loss_limit
+            )
+            if self._below >= self.exit_patience or loss_limit_reached:
                 self.active = False
+                self._cumulative_return = 0.0
                 if self.exited_at is None:
                     self.exited_at = t
                 self.last_exited_at = t
@@ -246,6 +262,9 @@ class LPPopulation:
                  warmup: Optional[int] = None,
                  allow_exit: bool = True,
                  allow_entry: bool = True,
+                 patience_dispersion: float = 0.5,
+                 redemption_cap: float = 0.5,
+                 exit_loss_limit: float = 0.0,
                  rng: Optional[_random.Random] = None):
         self.pool = pool
         self.env = env
@@ -261,6 +280,10 @@ class LPPopulation:
         self.ewma_alpha = float(ewma_alpha)
         self.allow_exit = bool(allow_exit)
         self.allow_entry = bool(allow_entry)
+        # Largest share of the pool that redemptions may take in one period.
+        self.redemption_cap = max(0.0, min(1.0, float(redemption_cap)))
+        # Half width of the patience range as a fraction of its centre.
+        spread = max(0.0, min(1.0, float(patience_dispersion)))
 
         # Purely numerical floor. The invariant solver is not defined at
         # vanishing reserves, so redemptions stop there. Tokens queued for
@@ -304,7 +327,8 @@ class LPPopulation:
             opt_i = base * (1.0 + jitter)
             # Patience is dispersed as well, so that a common adverse shock
             # produces a staggered run instead of a single simultaneous exit.
-            pat = max(3, int(round(exit_patience * (0.5 + rng.random()))))
+            draw = (1.0 - spread) + 2.0 * spread * rng.random()
+            pat = max(3, int(round(exit_patience * draw)))
             self.providers.append(EndogenousLP(
                 outside_option=opt_i,
                 tokens=v0 / n,
@@ -315,7 +339,8 @@ class LPPopulation:
                 exit_patience=pat if allow_exit else 10 ** 9,
                 entry_patience=entry_patience if allow_entry else 10 ** 9,
                 entry_margin=entry_margin,
-                warmup=warmup))
+                warmup=warmup,
+                exit_loss_limit=exit_loss_limit if allow_exit else 0.0))
 
         # Potential entrants hold cash outside the pool and commit it only when
         # the return, inclusive of any subsidy, has exceeded their own outside
@@ -323,9 +348,8 @@ class LPPopulation:
         for _ in range(max(0, int(n_entrants))):
             jitter = option_dispersion * (2.0 * rng.random() - 1.0)
             opt_i = base * (1.0 + jitter)
-            entrant_pat = max(3, int(round(
-                exit_patience * (0.5 + rng.random())
-            )))
+            draw = (1.0 - spread) + 2.0 * spread * rng.random()
+            entrant_pat = max(3, int(round(exit_patience * draw)))
             e = EndogenousLP(outside_option=opt_i, tokens=0.0,
                              wallet=buffer_quote,
                              wallet_base=buffer_base,
@@ -334,7 +358,9 @@ class LPPopulation:
                              exit_patience=entrant_pat if allow_exit else 10 ** 9,
                              warmup=warmup,
                              entry_patience=entry_patience if allow_entry else 10 ** 9,
-                             entry_margin=entry_margin)
+                             entry_margin=entry_margin,
+                             exit_loss_limit=(exit_loss_limit
+                                              if allow_exit else 0.0))
             e.active = False
             self.providers.append(e)
 
@@ -537,6 +563,7 @@ class LPPopulation:
         # raw return exaggerates the rebate by roughly 1/alpha and turns loss
         # insurance into a spurious expansion signal. A closed pool has no
         # realised loss to rebate, so only a posted rate can attract entry.
+        effective_period_return = 0.0
         if hold > 1e-9:
             effective_period_return = (net + subsidy_cash) / hold
             self._rho_eff_ewma = ((1.0 - a) * self._rho_eff_ewma
@@ -552,6 +579,7 @@ class LPPopulation:
         exits_gross = 0
         activation_candidates = []
         for lp in self.providers:
+            lp.record_return(effective_period_return)
             want = lp.decide(rho_eff, self._t)
             if want == -1.0:
                 exits_gross += 1
@@ -782,7 +810,7 @@ class LPPopulation:
             # therefore what caps the fraction.
             floor = self.min_reserve_ratio * self._initial_value
             room = max(0.0, (value - floor) / value) if value > 1e-12 else 0.0
-            paced = min(frac, 0.5)         # the per period cap, a separate thing
+            paced = min(frac, self.redemption_cap)  # the per period cap
             capped = min(paced, room)
             if capped < paced - 1e-12:
                 self.floor_binds += 1      # tokens stay queued, nothing is lost
@@ -877,7 +905,7 @@ class LPPopulation:
         # The per period cap protects an ongoing pool from a disorderly
         # redemption. A wind down does not come through here at all, it empties
         # the pool outright.
-        frac = max(0.0, min(float(frac), 0.5))
+        frac = max(0.0, min(float(frac), self.redemption_cap))
         if frac <= 0:
             return 0.0, 0.0
         p = self._reference_price()
