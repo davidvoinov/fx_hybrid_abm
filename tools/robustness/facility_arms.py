@@ -164,7 +164,11 @@ def _run(task):
                 pool_buy = float(pool.quote_buy(size, reference)['cost_bps'])
                 pool_sell = float(pool.quote_sell(size, reference)['cost_bps'])
                 if math.isfinite(pool_buy) and math.isfinite(pool_sell):
-                    return min(buy, pool_buy) + min(sell, pool_sell)
+                    # One venue at a time. The book is priced from its own
+                    # mid and the pool from the latent price, so a purchase
+                    # in one and a sale in the other would add the gap
+                    # between the two references to the cost.
+                    return min(buy + sell, pool_buy + pool_sell)
             except Exception:
                 pass
         return buy + sell
@@ -214,7 +218,9 @@ def _run(task):
     # saturate the way a crossing time does when one arm never leaves the band.
     decay = half_life = fit_quality = float('nan')
     if math.isfinite(base) and base > 0 and win.size:
-        deviation = [(v - base) / base * 100.0 for v in win]
+        # Signed: a cost below the calm level is not a dislocation. The
+        # fit takes absolute values, so the lower side is set to zero.
+        deviation = [max(0.0, (v - base) / base * 100.0) for v in win]
         fitted = decay_rate_from_peak(deviation, 0, horizon=int(win.size))
         if isinstance(fitted, dict):
             decay = float(fitted.get('decay_rate_per_step') or float('nan'))
