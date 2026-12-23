@@ -221,20 +221,23 @@
         "Options for the design variations added, all off by default.",
         "Holdout moved to 30042, since the block at 20042 is spent."
       ],
-      "holdout_opened_at_freeze": false
+      "holdout_opened_at_freeze": false,
+      "holdout_result": "pass",
+      "holdout_consumed_at": "2026-12-23",
+      "holdout_note": "Run on seeds 30042 to 30341 and passed with zero gating and zero mechanism failures. Crisis activation 0.867, quoted spread 0.973 bp, crisis widening 6.55. Calm activation 0.0. The seeds are spent for the acceptance of the book."
     }
   ],
   "phases": {
     "development": {
       "seed_start": 42,
       "seed_count": 300,
-      "status": "pending_run_under_eurchf_branch_v8",
+      "status": "passed_2026_12_23",
       "output": "output/final/book_development_eurchf_v8_300.json"
     },
     "holdout": {
       "seed_start": 30042,
       "seed_count": 300,
-      "status": "untouched_single_use_holdout",
+      "status": "passed_and_consumed_2026_12_23",
       "output": "output/final/book_holdout_eurchf_v8_300.json"
     }
   },
@@ -255,11 +258,11 @@
   "lp_design": {
     "scenario": "snb_floor_removal_2015",
     "final_inference_panel": {
-      "seed_start": 20042,
+      "seed_start": 30042,
       "seed_count": 300,
       "n_iter": 1000,
-      "status": "untouched_single_use_holdout_shared_with_book_validation",
-      "status_note": "Moved from 10042, which the revision history records as run and passed under v2. The field still named that block untouched, so the manifest offered a spent holdout as a virgin one."
+      "status": "facility_outcomes_not_opened_shared_with_the_passed_book_holdout",
+      "status_note": "Moved from 20042, which earlier acceptance runs have seen. The acceptance run on these seeds compares no facility designs."
     },
     "development_robustness_panel": {
       "seed_start": 42,
