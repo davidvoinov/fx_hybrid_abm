@@ -47,11 +47,75 @@ def classify_trade_size(Q: float, pool, mid_price: float) -> dict:
     return dict(theta=theta, size_bucket=bucket, R=R)
 
 
+FEE_RULES = ('linear', 'quadratic', 'threshold')
+TRADE_SOURCES = ('customer', 'arbitrage')
+
+
+def _checked_fee_rule(rule: str) -> str:
+    if rule not in FEE_RULES:
+        raise ValueError(f'unknown fee rule {rule!r}, expected one of {FEE_RULES}')
+    return rule
+
+
+def _fee_multiple(rule: str, ratio: float, threshold_ratio: float,
+                  threshold_multiple: float) -> float:
+    """Multiple of the base fee at a volatility of ``ratio`` times normal.
+
+    linear      the ratio itself, the rule the pool has always had
+    quadratic   the ratio squared, the order at which rebalancing loss grows
+    threshold   one below the threshold and a fixed multiple from it upwards
+    """
+    if rule == 'quadratic':
+        return ratio * ratio
+    if rule == 'threshold':
+        return threshold_multiple if ratio >= threshold_ratio else 1.0
+    return ratio
+
+
+class _SourceLedger:
+    """Reserve changes and fees of each period, by who made the trade.
+
+    Pure telemetry. A provider loses to the customers it trades with and to
+    the arbitrage that aligns its price, and the reserve histories hold only
+    the sum of the two. The changes are kept in native units, like every other
+    record of the pool, so the reader chooses the price they are valued at.
+    """
+
+    trade_source = 'customer'
+
+    def _open_source_ledger(self):
+        self.source_history = {
+            source: {'dx': [], 'dy': [], 'fee_base': [], 'fee_quote': []}
+            for source in TRADE_SOURCES
+        }
+        self._source_period = {source: [0.0] * 4 for source in TRADE_SOURCES}
+
+    def _book_trade(self, dx: float, dy: float,
+                    fee_base: float = 0.0, fee_quote: float = 0.0):
+        entry = self._source_period[self.trade_source]
+        for i, amount in enumerate((dx, dy, fee_base, fee_quote)):
+            entry[i] += amount
+
+    def _close_source_period(self):
+        for source, entry in self._source_period.items():
+            record = self.source_history[source]
+            for key, amount in zip(('dx', 'dy', 'fee_base', 'fee_quote'), entry):
+                record[key].append(amount)
+            self._source_period[source] = [0.0] * 4
+
+    def _execute_as_arbitrage(self, execute, Q: float):
+        self.trade_source = 'arbitrage'
+        try:
+            execute(Q)
+        finally:
+            self.trade_source = 'customer'
+
+
 # ---------------------------------------------------------------------------
 # CPMM — Constant Product Market Maker
 # ---------------------------------------------------------------------------
 
-class CPMMPool:
+class CPMMPool(_SourceLedger):
     """
     Constant Product Market Maker: x * y = k
 
@@ -66,7 +130,10 @@ class CPMMPool:
                  gas_cost_bps: float = 0.0,
                  dynamic_fee: bool = False,
                  fee_floor: Optional[float] = None,
-                 fee_cap: Optional[float] = None):
+                 fee_cap: Optional[float] = None,
+                 fee_rule: str = 'linear',
+                 fee_threshold_ratio: float = 2.0,
+                 fee_threshold_multiple: float = 5.0):
         assert x > 0 and y > 0, "Reserves must be positive"
         self.x = float(x)
         self.y = float(y)
@@ -82,6 +149,10 @@ class CPMMPool:
         self.dynamic_fee = dynamic_fee
         self._fee_floor = fee_floor if fee_floor is not None else fee * 0.2
         self._fee_cap = fee_cap if fee_cap is not None else fee * 5.0
+        self.fee_rule = _checked_fee_rule(fee_rule)
+        self.fee_threshold_ratio = float(fee_threshold_ratio)
+        self.fee_threshold_multiple = float(fee_threshold_multiple)
+        self._open_source_ledger()
 
         # Accumulated fee revenue (in quote terms) for LP income tracking
         self.fee_revenue = 0.0
@@ -218,6 +289,8 @@ class CPMMPool:
 
         self.y += quote['delta_y'] * (1.0 - self.fee)
         self.x -= Q
+        self._book_trade(-Q, quote['delta_y'] * (1.0 - self.fee),
+                         fee_quote=fee_amount)
         # k is invariant by construction, and the asymmetry with the sell path
         # is the asymmetry of where the fee is taken. Here it is withheld from
         # the quote reserve and is already carried in delta_y as a gross
@@ -248,6 +321,8 @@ class CPMMPool:
 
         self.x += Q * (1.0 - self.fee)
         self.y -= quote['delta_y']
+        self._book_trade(Q * (1.0 - self.fee), -quote['delta_y'],
+                         fee_base=Q * self.fee)
         # Update k (may drift slightly due to fees collected)
         self.k = self.x * self.y
         return self._filled(quote, Q)
@@ -321,7 +396,7 @@ class CPMMPool:
             Q = min(abs(delta_x), self.x * 0.5, trade_cap)
             if Q <= 0:
                 return 0.0
-            self.execute_buy(Q)
+            self._execute_as_arbitrage(self.execute_buy, Q)
             return Q
         else:
             # Pool needs more x → sell base to pool
@@ -330,7 +405,7 @@ class CPMMPool:
             Q = min(abs(delta_x), max_sell, trade_cap)
             if Q <= 0:
                 return 0.0
-            self.execute_sell(Q)
+            self._execute_as_arbitrage(self.execute_sell, Q)
             return -Q
 
     # ---- volume–slippage profile -----------------------------------------
@@ -365,14 +440,16 @@ class CPMMPool:
         self.period_fee_revenue = 0.0
 
     def update_fee(self, sigma_t: float, sigma_base: float, sigma_prev: Optional[float] = None):
-        """Scale fee proportionally to σ_t / σ_base, clamped to [floor, cap].
+        """Scale fee with σ_t / σ_base by the fee rule, clamped to [floor, cap].
         Uses lagged σ (sigma_prev) when available to avoid look-ahead bias."""
         if not self.dynamic_fee or sigma_base <= 0:
             return
         sigma_eff = sigma_prev if sigma_prev is not None else sigma_t
-        ratio = sigma_eff / sigma_base
+        multiple = _fee_multiple(self.fee_rule, sigma_eff / sigma_base,
+                                 self.fee_threshold_ratio,
+                                 self.fee_threshold_multiple)
         self.fee = max(self._fee_floor,
-                       min(self._fee_cap, self._base_fee * ratio))
+                       min(self._fee_cap, self._base_fee * multiple))
 
     # ---- capital flow instrumentation -------------------------------
     # Adding and removing liquidity are capital flows, not investment result.
@@ -478,6 +555,7 @@ class CPMMPool:
         dx, dy = self._take_period_flow()
         self.flow_dx_history.append(dx)
         self.flow_dy_history.append(dy)
+        self._close_source_period()
         self.flow_history.append(dx * self.mid_price() + dy)
         self.x_history.append(self.x)
         self.y_history.append(self.y)
@@ -568,7 +646,7 @@ def _hfmm_mid_price(x: float, y: float, A: float, D: float) -> float:
     return dFdx / dFdy
 
 
-class HFMMPool:
+class HFMMPool(_SourceLedger):
     """
     Hybrid Function Market Maker (StableSwap / Curve v1).
 
@@ -590,7 +668,10 @@ class HFMMPool:
                  rate: Optional[float] = None,
                  dynamic_fee: bool = False,
                  fee_floor: Optional[float] = None,
-                 fee_cap: Optional[float] = None):
+                 fee_cap: Optional[float] = None,
+                 fee_rule: str = 'linear',
+                 fee_threshold_ratio: float = 2.0,
+                 fee_threshold_multiple: float = 5.0):
         """
         Parameters
         ----------
@@ -600,6 +681,7 @@ class HFMMPool:
         fee : float     pool fee (fraction)
         rate : float    equilibrium price (quote/base).  If None → y/x.
         dynamic_fee : bool   scale fee with σ_t / σ_base
+        fee_rule : str       how it scales: linear, quadratic or threshold
         fee_floor : float    minimum fee (default: base_fee × 0.2)
         fee_cap : float      maximum fee (default: base_fee × 5.0)
         """
@@ -620,6 +702,10 @@ class HFMMPool:
         self.dynamic_fee = dynamic_fee
         self._fee_floor = fee_floor if fee_floor is not None else fee * 0.2
         self._fee_cap = fee_cap if fee_cap is not None else fee * 5.0
+        self.fee_rule = _checked_fee_rule(fee_rule)
+        self.fee_threshold_ratio = float(fee_threshold_ratio)
+        self.fee_threshold_multiple = float(fee_threshold_multiple)
+        self._open_source_ledger()
 
         # Normalised reserves for the invariant
         self._xn = self.x * self.rate
@@ -745,6 +831,8 @@ class HFMMPool:
 
         self.y += quote['delta_y'] * (1.0 - self.fee)
         self.x -= Q
+        self._book_trade(-Q, quote['delta_y'] * (1.0 - self.fee),
+                         fee_quote=fee_amount)
         self._sync_norm()
         return self._filled(quote, Q)
 
@@ -769,6 +857,8 @@ class HFMMPool:
 
         self.x += Q * (1.0 - self.fee)
         self.y -= quote['delta_y']
+        self._book_trade(Q * (1.0 - self.fee), -quote['delta_y'],
+                         fee_base=Q * self.fee)
         self._sync_norm()
         return self._filled(quote, Q)
 
@@ -856,7 +946,7 @@ class HFMMPool:
             Q = min(abs(delta), self.x * 0.5, trade_cap)
             if Q <= 0:
                 return 0.0
-            self.execute_buy(Q)
+            self._execute_as_arbitrage(self.execute_buy, Q)
             return Q
         else:
             # Cap: never drain more than 50 % of quote reserves
@@ -864,7 +954,7 @@ class HFMMPool:
             Q = min(abs(delta), max_sell, trade_cap)
             if Q <= 0:
                 return 0.0
-            self.execute_sell(Q)
+            self._execute_as_arbitrage(self.execute_sell, Q)
             return -Q
 
     # ---- rate management -------------------------------------------------
@@ -932,14 +1022,16 @@ class HFMMPool:
         self.period_fee_revenue = 0.0
 
     def update_fee(self, sigma_t: float, sigma_base: float, sigma_prev: Optional[float] = None):
-        """Scale fee proportionally to σ_t / σ_base, clamped to [floor, cap].
+        """Scale fee with σ_t / σ_base by the fee rule, clamped to [floor, cap].
         Uses lagged σ (sigma_prev) when available to avoid look-ahead bias."""
         if not self.dynamic_fee or sigma_base <= 0:
             return
         sigma_eff = sigma_prev if sigma_prev is not None else sigma_t
-        ratio = sigma_eff / sigma_base
+        multiple = _fee_multiple(self.fee_rule, sigma_eff / sigma_base,
+                                 self.fee_threshold_ratio,
+                                 self.fee_threshold_multiple)
         self.fee = max(self._fee_floor,
-                       min(self._fee_cap, self._base_fee * ratio))
+                       min(self._fee_cap, self._base_fee * multiple))
 
     # ---- capital flow instrumentation -------------------------------
     # Adding and removing liquidity are capital flows, not investment result.
@@ -1044,6 +1136,7 @@ class HFMMPool:
         dx, dy = self._take_period_flow()
         self.flow_dx_history.append(dx)
         self.flow_dy_history.append(dy)
+        self._close_source_period()
         self.flow_history.append(dx * self.mid_price() + dy)
         self.x_history.append(self.x)
         self.y_history.append(self.y)

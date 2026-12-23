@@ -54,7 +54,9 @@ from typing import Optional
 import numpy as np
 import pandas as pd
 
+from AgentBasedModel.agents.agents import ARBITRAGE_MODES
 from AgentBasedModel.simulator.simulator import Simulator, calibrated_default
+from AgentBasedModel.venues.amm import FEE_RULES
 from AgentBasedModel.visualization.dashboards import (
     generate_all_dashboards,
     save_all_individual_plots,
@@ -197,8 +199,32 @@ def _same_value(lhs, rhs) -> bool:
     return lhs == rhs
 
 
+# Variations of the facility and of the arbitrage around it, with the value at
+# which each one is neutral and leaves the primary model as calibrated.
+DESIGN_OPTIONS = {
+    'fee_rule': 'linear',
+    'fee_floor_multiple': 0.2,
+    'fee_cap_multiple': 5.0,
+    'fee_threshold_ratio': 2.0,
+    'fee_threshold_multiple': 5.0,
+    'amm_lp_patience_dispersion': 0.5,
+    'amm_lp_redemption_cap': 0.5,
+    'amm_lp_exit_loss_limit': 0.0,
+    'amm_arbitrage': 'calibrated',
+    'amm_arbitrage_share': 1.0,
+    'amm_oracle_repeg': False,
+    'arb_ref_delay': 0,
+    'arb_ref_noise_bps': 0.0,
+    'arb_ref_bias_bps': 0.0,
+    'arm_display_share': 0.0,
+    'arm_display_qty': 0.0,
+    'arm_levels': 0,
+    'arm_level_step_ticks': 0.0,
+}
+
+
 def _primary_model_overrides(args: argparse.Namespace) -> list[dict]:
-    defaults = load_primary_model_defaults()
+    defaults = {**load_primary_model_defaults(), **DESIGN_OPTIONS}
     overrides = []
     for key, expected in defaults.items():
         if not hasattr(args, key):
@@ -1513,6 +1539,72 @@ def build_parser(default_venue_choice_rule: str = "liquidity_aware") -> argparse
     g.add_argument("--arb-trade-fraction-cap", type=float, default=0.45,
                    help="Max fraction of AMM base reserves the arbitrageur can trade per step (default: 0.20)")
 
+    g = p.add_argument_group(
+        "Design variations",
+        "Changes to the facility and to the arbitrage around it, all neutral\n"
+        "by default. The primary model uses none of them."
+    )
+    g.add_argument("--fee-rule", choices=list(FEE_RULES),
+                   help="How the fee follows volatility under --dynamic-fee: "
+                        "in proportion to it, with its square, or in one step "
+                        "at a threshold")
+    g.add_argument("--fee-floor-multiple", type=float,
+                   help="Lowest dynamic fee as a multiple of the base fee")
+    g.add_argument("--fee-cap-multiple", type=float,
+                   help="Highest dynamic fee as a multiple of the base fee")
+    g.add_argument("--fee-threshold-ratio", type=float,
+                   help="Volatility, as a multiple of its calm level, at "
+                        "which the threshold rule switches")
+    g.add_argument("--fee-threshold-multiple", type=float,
+                   help="Fee past the threshold as a multiple of the base fee, "
+                        "still subject to the ceiling")
+    g.add_argument("--amm-lp-patience-dispersion", type=float,
+                   help="Half width of the range of exit patience across "
+                        "providers, as a fraction of its centre. Zero makes "
+                        "every provider equally patient")
+    g.add_argument("--amm-lp-redemption-cap", type=float,
+                   help="Largest share of the pool that redemptions may take "
+                        "in one period")
+    g.add_argument("--amm-lp-exit-loss-limit", type=float,
+                   help="Cumulative loss, as a fraction of committed capital, "
+                        "at which a provider leaves without waiting for its "
+                        "patience to run out. Zero switches it off")
+    g.add_argument("--amm-arbitrage", choices=list(ARBITRAGE_MODES),
+                   help="Arbitrage that reaches the pools: as calibrated, "
+                        "none, a share of the calibrated trade cap, or free "
+                        "of caps and wallet")
+    g.add_argument("--amm-arbitrage-share", type=float,
+                   help="Share of the calibrated trade cap that is available "
+                        "under --amm-arbitrage limited")
+    g.add_argument("--amm-oracle-repeg", action="store_true",
+                   help="Re-centre the pool curve on the reference price "
+                        "every period, and not only after an arbitrage trade")
+    g.add_argument("--arb-ref-delay", type=int,
+                   help="Age in periods of the reference price that "
+                        "arbitrage and re-centring use")
+    g.add_argument("--arb-ref-noise-bps", type=float,
+                   help="Standard deviation of independent noise in that "
+                        "reference price, in basis points")
+    g.add_argument("--arb-ref-bias-bps", type=float,
+                   help="Constant signed error in that reference price, in "
+                        "basis points")
+    g.add_argument("--arm-display-share", type=float,
+                   help="Share of the capital it holds on each side that an "
+                        "order book arm displays, from 0 to 1. Zero keeps the "
+                        "displayed depth of the dealer rule")
+    g.add_argument("--arm-display-qty", type=float,
+                   help="Base units an order book arm displays on each side, "
+                        "within the capital it holds there. Zero keeps the "
+                        "displayed depth of the dealer rule")
+    g.add_argument("--arm-levels", type=int,
+                   help="Price levels of an order book arm. Zero keeps the "
+                        "count of the chosen arm")
+    g.add_argument("--arm-level-step-ticks", type=float,
+                   help="Distance between the levels of an order book arm in "
+                        "exchange ticks. Zero keeps the distance the dealers "
+                        "use")
+    p.set_defaults(**DESIGN_OPTIONS)
+
     _apply_primary_model_parser_defaults(p)
     _sync_parser_help_defaults(p)
     return p
@@ -1656,6 +1748,8 @@ def build_sim(args: argparse.Namespace) -> Simulator:
         amm_arb_cash_buffer_ratio=args.amm_arb_cash_buffer_ratio,
         amm_arb_base_buffer_ratio=args.amm_arb_base_buffer_ratio,
         dynamic_fee=args.dynamic_fee,
+        **{name: getattr(args, name, neutral)
+           for name, neutral in DESIGN_OPTIONS.items()},
         reprice_prob_recovery=getattr(args, 'reprice_prob_recovery', None),
         anchor_strength_recovery=getattr(args, 'anchor_strength_recovery', None),
         bg_target_ratio_recovery=getattr(args, 'bg_target_ratio_recovery', None),
