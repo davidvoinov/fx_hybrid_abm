@@ -2915,6 +2915,11 @@ class MarketMaker(Trader):
         # and twelve, so an arm built to isolate standing availability was in
         # fact a dealer that widened threefold in stress.
         self.state_independent_quote = False
+        # A facility arm may declare what it displays on each side, either as
+        # a share of the capital it holds there or as a quantity of base. Both
+        # at zero leave displayed depth to the rule every dealer follows.
+        self.display_share = 0.0
+        self.display_qty = 0.0
         self.alpha0 = alpha0
         self.alpha1 = alpha1
         self.alpha2 = alpha2
@@ -3239,6 +3244,22 @@ class MarketMaker(Trader):
                 return max(d, self.d_min) * (1.0 + self.replacement_gain * gone)
         return max(d, self.d_min)
 
+    def _declared_display(self, side: str, mid: float) -> Optional[int]:
+        """Base units the arm has declared it shows on one side, if any.
+
+        Bids are backed by the cash the arm holds and offers by its base, so
+        a side that has been traded against shows less, as a reserve does. The
+        inventory terms of the dealer rule are left out. They would take depth
+        off a position the declaration has already accounted for.
+        """
+        if self.display_share <= 0.0 and self.display_qty <= 0.0:
+            return None
+        held = self.cash / mid if side == 'bid' else self.assets
+        held = max(0.0, float(held))
+        if self.display_share > 0.0:
+            return int(self.display_share * held)
+        return int(min(self.display_qty, held))
+
     def set_inventory_reference(self, reference: float) -> None:
         """Declare the position this dealer treats as flat, and re-centre."""
         self.inventory_reference = float(reference)
@@ -3387,6 +3408,11 @@ class MarketMaker(Trader):
             levels = [level for level in range(self.n_levels)
                       if level not in present[side]] or [0]
             target_units = max(0, int(round(qty)))
+            declared = self._declared_display(side, mid)
+            if declared is not None:
+                showing = sum(order.qty for order in self.orders
+                              if getattr(order, 'order_type', None) == side)
+                target_units = max(0, min(target_units, int(declared - showing)))
             base_units, extra_units = divmod(target_units, len(levels))
             for position, level in enumerate(levels):
                 replacement_qty = base_units + (1 if position < extra_units else 0)
@@ -3824,6 +3850,8 @@ class MarketMaker(Trader):
             # Inverse pyramid: most depth at tight spread, tapering out
             weights = list(range(self.n_levels, 0, -1))
             w_sum = sum(weights)
+            declared_bid = self._declared_display('bid', mid)
+            declared_ask = self._declared_display('ask', mid)
             tick = self.market._tick_size() if hasattr(self.market, '_tick_size') else 0.01
             for i in range(self.n_levels):
                 base_qty = max(1, int(total_depth * weights[i] / w_sum))
@@ -3835,6 +3863,9 @@ class MarketMaker(Trader):
                 offset = half_spread + i * self.level_step_ticks * tick
                 bid_qty = max(1, int(base_qty * bid_depth_frac))
                 ask_qty = max(1, int(base_qty * ask_depth_frac))
+                if declared_bid is not None:
+                    bid_qty = int(declared_bid * weights[i] / w_sum)
+                    ask_qty = int(declared_ask * weights[i] / w_sum)
                 # Dealer quotes live on the same EBS-style price grid as every
                 # other order.  Rounding to two decimals on a 0.005 grid made
                 # tight bid and ask quotes collapse to the same price, execute
@@ -4140,6 +4171,9 @@ class AMMProvider:
             self._withdraw_liquidity(abs(frac))
 
 
+ARBITRAGE_MODES = ('calibrated', 'off', 'limited', 'free')
+
+
 class AMMArbitrageur:
     """
     Arbitrageur that trades on AMM pools to align their mid-price with
@@ -4170,6 +4204,28 @@ class AMMArbitrageur:
       reserve value-ratio is dangerously out of balance.
     * **HFMM rate update**: after arbitrage the HFMM ``rate`` is
       re-centered when the mid-price drifts > 1 % from the peg.
+
+    Arbitrage modes
+    ---------------
+    * **calibrated** (default): the caps and the prefunded wallet bind.
+    * **off**: no arbitrage trade reaches a pool. The curve is then never
+      re-centred either, unless ``oracle_repeg`` is set, because re-centring
+      follows a trade.
+    * **limited**: the trade cap is scaled by ``capacity_share``.
+    * **free**: neither the caps nor the wallet bind.
+
+    The mode governs what reaches the pools. ``trade_fraction_cap`` and
+    ``max_correction_pct`` keep their calibrated values in every mode, since
+    the environment reads them as the arbitrage capacity behind the order
+    book, and a run that varies pool arbitrage should not move the book with
+    it.
+
+    Reference price errors
+    ----------------------
+    ``observed_reference`` is the price the arbitrageur trades and re-centres
+    on. It can lag the true reference by ``reference_delay`` periods, be off
+    by ``reference_bias_bps`` and carry independent Gaussian noise of
+    ``reference_noise_bps`` each period.
     """
 
     def __init__(self, clob,
@@ -4182,7 +4238,28 @@ class AMMArbitrageur:
                  cash: Optional[float] = None,
                  assets: Optional[float] = None,
                  cash_buffer_ratio: float = 0.15,
-                 asset_buffer_ratio: float = 0.15):
+                 asset_buffer_ratio: float = 0.15,
+                 mode: str = 'calibrated',
+                 capacity_share: float = 1.0,
+                 oracle_repeg: bool = False,
+                 reference_delay: int = 0,
+                 reference_noise_bps: float = 0.0,
+                 reference_bias_bps: float = 0.0,
+                 reference_rng: Optional[random.Random] = None):
+        if mode not in ARBITRAGE_MODES:
+            raise ValueError(f'unknown arbitrage mode {mode!r}, '
+                             f'expected one of {ARBITRAGE_MODES}')
+        self.mode = mode
+        self.capacity_share = (max(0.0, min(1.0, float(capacity_share)))
+                               if mode == 'limited' else 1.0)
+        self.oracle_repeg = bool(oracle_repeg)
+        self.reference_delay = max(0, int(reference_delay))
+        self.reference_noise_bps = max(0.0, float(reference_noise_bps))
+        self.reference_bias_bps = float(reference_bias_bps)
+        if self.reference_noise_bps > 0.0 and reference_rng is None:
+            raise ValueError('a noisy reference needs a generator of its own')
+        self._reference_rng = reference_rng
+        self._reference_path: List[float] = []
         self.clob = clob
         self.amm_pools = amm_pools
         self.env = env
@@ -4324,6 +4401,25 @@ class AMMArbitrageur:
         market_ref = w * S_clob + (1.0 - w) * S_amm
         return self._blend_with_fair(market_ref)
 
+    def observed_reference(self) -> Optional[float]:
+        """The reference with the declared delay, bias and noise applied.
+
+        Call once per period, since the delay counts calls.
+        """
+        price = self._reference_price()
+        if price is None:
+            return None
+        if self.reference_delay > 0:
+            self._reference_path.append(price)
+            del self._reference_path[:-(self.reference_delay + 1)]
+            price = self._reference_path[0]
+        error_bps = self.reference_bias_bps
+        if self.reference_noise_bps > 0.0:
+            error_bps += self._reference_rng.gauss(0.0, self.reference_noise_bps)
+        if error_bps != 0.0:
+            price *= 1.0 + error_bps / 10_000.0
+        return price
+
     @staticmethod
     def _reserve_healthy(pool, threshold: float = 0.1) -> bool:
         """Check that pool reserves are not dangerously one-sided."""
@@ -4360,13 +4456,17 @@ class AMMArbitrageur:
         if traded_qty > 0:
             cash_spent = max(0.0, (pool.y - before_y) / max(1.0 - pool.fee, 1e-9))
             self.assets += traded_qty
-            self.cash = max(0.0, self.cash - cash_spent)
+            self.cash -= cash_spent
+            if self.mode != 'free':
+                self.cash = max(0.0, self.cash)
             self.cumulative_pnl_quote += traded_qty * reference_price - cash_spent
             self.cumulative_traded_base += traded_qty
         elif traded_qty < 0:
             sell_qty = abs(traded_qty)
             cash_received = max(0.0, before_y - pool.y)
-            self.assets = max(0.0, self.assets - sell_qty)
+            self.assets -= sell_qty
+            if self.mode != 'free':
+                self.assets = max(0.0, self.assets)
             self.cash += cash_received
             self.cumulative_pnl_quote += cash_received - sell_qty * reference_price
             self.cumulative_traded_base += sell_qty
@@ -4376,14 +4476,20 @@ class AMMArbitrageur:
     def arbitrage(self):
         """For each AMM pool, align its price to S_t if profitable."""
         self.period_trades = []
-        S_t = self._reference_price()
+        S_t = self.observed_reference()
         if S_t is None:
             return
 
-        if self.routing == 'best':
-            self._arbitrage_best(S_t)
-        else:
-            self._arbitrage_all(S_t)
+        if self.mode != 'off':
+            if self.routing == 'best':
+                self._arbitrage_best(S_t)
+            else:
+                self._arbitrage_all(S_t)
+
+        if self.oracle_repeg:
+            for pool in self.amm_pools.values():
+                if hasattr(pool, 'update_rate'):
+                    pool.update_rate(target_rate=S_t)
 
     def _arbitrage_all(self, S_t):
         """Original mode: trade every mispriced pool."""
@@ -4430,14 +4536,18 @@ class AMMArbitrageur:
             if current <= 0:
                 return
             dev = (S_t - current) / current
-            if abs(dev) > self.max_correction_pct:
+            if self.mode != 'free' and abs(dev) > self.max_correction_pct:
                 S_capped = current * (1.0 + _math.copysign(
                     self.max_correction_pct, dev))
             else:
                 S_capped = S_t
 
-            max_trade_qty = max(0.0, pool.x * self.trade_fraction_cap)
-            if current < S_capped:
+            max_trade_qty = max(0.0, pool.x * self.trade_fraction_cap
+                                * self.capacity_share)
+            if self.mode == 'free':
+                # The pool still stops a single trade at half its reserves.
+                max_trade_qty = float('inf')
+            elif current < S_capped:
                 max_trade_qty = self._max_affordable_buy_qty(pool, max_trade_qty)
             elif current > S_capped:
                 # Selling base is symmetric to buying it: the configured base
