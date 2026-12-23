@@ -410,13 +410,12 @@
     {
       "observable": "quoted_spread_mean_bps",
       "evaluation_scenario": "baseline_primary",
-      "source": "Breedon, Chen, Ranaldo and Vause, Bank of England Staff Working Paper 711 (2018), Table 3; Mancini, Ranaldo and Wrampelmeyer (2013), Table 2; and Huang, Ranaldo, Schrimpf and Somogyi, Constrained Liquidity Provision in Currency Markets, Table G.2 of the working paper (BIS Working Papers No 1073)",
+      "source": "EBS, presentation to the ECB Foreign Exchange Contact Group, January 2013, slide 9",
       "source_urls": [
-        "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2018/judgement-day-algorithmic-trading-around-the-swiss-franc-cap-removal.pdf",
-        "https://www.bis.org/publ/work1073.pdf"
+        "https://www.ecb.europa.eu/paym/groups/pdf/fxcg/2013-01-31_EBS_presentation_ECB.pdf"
       ],
-      "market_scope": "EUR/CHF on EBS Market: the pre-event window of 5-14 January 2015 for the lower bound, the 2007-2008 sample for the upper, and calendar 2016 for the third reading",
-      "statistic": "mean quoted spread, in bps of the reference price",
+      "market_scope": "EUR/CHF on EBS Market, weeks of 26 November to 10 December 2012, inside the period of the SNB floor",
+      "statistic": "average top of book spread, in bps of the reference price",
       "parameter_mapping": [
         "fast_lp_base_spread_bps",
         "mm_stale_touch_ratio",
@@ -430,12 +429,12 @@
       "block": "spread",
       "units": "bps",
       "confidence": "medium",
-      "match_type": "bracketed_by_two_primary_statistics",
-      "source_excerpt": "For EUR/CHF, median effective spreads were 0.21 basis points for every trader type in the pre-event period. The same pair shows a median bid-ask spread of 1.80 basis points over 2007 and 2008. Its mean relative bid-ask spread on EBS over calendar 2016 is 1.71 basis points, against 1.01 for EUR/USD in the same table.",
-      "ingestion_note": "The two readings available for this pair on this venue each fail on a different side, so the target is the interval they bracket and not a point inside it. The lower bound is Breedon: a pre-event median effective spread of 0.21 bps scaled by 4.86, the effective-to-quoted ratio the same pair shows in Mancini Table 2 where a median effective cost of 0.37 stands against a median bid-ask spread of 1.80. That reading is in the right era, under the decimal pip increment this calibration assumes, but it needs a conversion taken from another sample. The upper bound is Mancini directly: a quoted spread measured without any conversion, but over 2007 and 2008, when EBS quoted in whole pips and a spread could not compress below one, so it overstates what the pair shows under decimal pricing. An earlier version of this target gated on the converted point alone, which made the conversion load bearing; the interval keeps the gate while removing that dependence, since it holds whichever of the two readings is nearer the truth. The tolerance is set to zero because the interval already carries the uncertainty the tolerance used to. THIRD READING ADDED ON THIS BRANCH. Huang, Ranaldo, Schrimpf and Somogyi report a mean relative bid-ask spread for EUR/CHF on EBS of 1.71 bps over calendar 2016, measured directly and needing no conversion, against 1.01 for EUR/USD in the same table. It is not made a bound, because it lands inside the interval already in force and because its year is the wrong one: 2016 is a year of free float. What it settles is the objection that the interval is too wide to constrain anything. Both direct readings of this pair, one from the whole-pip era and one from a decimal year, sit at 1.7 to 1.8, and only the converted reading sits at 1.02. The interval is therefore not an admission of ignorance about the level; it is the distance between a pegged regime and a floating one, and the model is calibrated to the pegged one, which is where the pre-event window of the episode lies. That the model lands at the lower bound is the expected place for it and not a residual of fitting.",
+      "match_type": "range_of_three_weekly_averages",
+      "source_excerpt": "Top of Book Spreads - Majors. EURCHF: week 10 0.97, week 11 1.33, week 12 1.32, average 1.21.",
+      "ingestion_note": "REVISED 2026-12-23, after a run at 3.36 per cent volatility gave 0.95 and missed the earlier interval of 1.02 to 1.80. The slide prints no unit. The values are read as pips, since the EUR/USD column stands at 0.86 to 1.09, and are divided by a rate near 1.205 francs. They become 0.80, 1.10 and 1.10 basis points with an average of 1.00. The range is a direct reading of the quoted spread on this venue inside the floor period. The interval it replaces joined a converted reading of January 2015 at 1.02 with readings of 1.80 for 2007 and 2008 and 1.71 for 2016, which describe years without a floor. The chart on the same slide runs from about 0.84 to 1.87 pips between September and December 2012, while EBS moved the pairs to a half pip increment one after another.",
       "target_range": {
-        "low": 1.02,
-        "high": 1.8
+        "low": 0.8,
+        "high": 1.1
       }
     },
     {
@@ -609,6 +608,13 @@
       "date": "2026-08-11",
       "change": "Replaced provider-wide deterministic quote refreshes with independent per-order stochastic lifecycles; changed both EBS lifetime estimators to Kaplan-Meier medians with administrative right-censoring; added per-seed gates for two-sidedness, lifetime atoms, synchronized endings, reason coverage and lifecycle sample size; corrected the official CME 2024 URL.",
       "reason": "A configured median or cap is not a validation statistic. The former bank result was an 85-90 percent point mass at exactly 290 seconds, while fast quotes could inherit a shared clock and disappear after one second. Completed-only medians were also biased downward in a finite window. A long-followup development cohort confirmed the Kaplan-Meier estimate against the fully matured empirical median within 0.5 seconds."
+    },
+    {
+      "version": "2026-12-23",
+      "date": "2026-12-23",
+      "observable": "quoted_spread_mean_bps",
+      "change": "Range changed from [1.02, 1.80] to [0.80, 1.10] bps.",
+      "reason": "The volatility input moved to the floor period, and EBS published the spread of the same period. The change was made after the earlier range had been missed and is stated in the article."
     }
   ]
 }

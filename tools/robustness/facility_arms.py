@@ -113,8 +113,8 @@ RECOVERY_WINDOW = 5
 # again onto a coarser grid, so the pool whose resources these match was not
 # the pool the manifest described. The capital moved by 755 units, eight
 # hundredths of one per cent, and the round trip by 0.007 basis points.
-ARM_CAPITAL = 898_332.0
-ARM_SPREAD_BPS = float(load_primary_model_defaults().get('arm_spread_bps', 2.3011))
+ARM_CAPITAL = 897_564.0
+ARM_SPREAD_BPS = float(load_primary_model_defaults().get('arm_spread_bps', 2.3019))
 ARMS = ('none', 'reserve', 'reserve_frozen', 'dealer_of_last_resort',
         'passive_book')
 # Sized to what the dealer sector can give up while still quoting, which is

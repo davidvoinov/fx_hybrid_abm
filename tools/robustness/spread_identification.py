@@ -1,11 +1,11 @@
 """What sets the calm quoted spread, measured by moving one thing at a time.
 
-The calm target on the mean quoted spread is an interval, [1.02, 1.80] basis
-points, and the interval is wide: its width is three quarters of its lower
-bound. A referee is entitled to ask whether a band that wide is a constraint at
-all, or whether any parameterisation of this model would land inside it. The
-question is answered by moving the parameters and reading the spread, and the
-answer is in two parts. A band has bite if ordinary perturbations leave it,
+The calm target on the mean quoted spread is an interval, [0.80, 1.10] basis
+points, and its width is three eighths of its lower bound. A referee is
+entitled to ask whether a band that wide is a constraint at all, or whether
+any parameterisation of this model would land inside it. The question is
+answered by moving the parameters and reading the spread, and the answer is
+in two parts. A band has bite if ordinary perturbations leave it,
 which is a statement about the band. The spread is identified if the
 perturbations that leave it are the ones that ought to, which is a statement
 about the model.
