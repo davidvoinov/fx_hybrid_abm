@@ -568,6 +568,7 @@ class Simulator:
                 for provider in getattr(population, 'providers', ()):
                     provider.kappa = 0.0
                     provider.exit_patience = 10 ** 9
+                    provider.exit_loss_limit = 0.0
                     provider.entry_patience = 10 ** 9
 
         if self.env is not None:
@@ -1166,6 +1167,25 @@ class Simulator:
                    amm_arb_cash_buffer_ratio: float = calibrated_default('amm_arb_cash_buffer_ratio', 1.0),
                    amm_arb_base_buffer_ratio: float = calibrated_default('amm_arb_base_buffer_ratio', 1.0),
                    dynamic_fee: bool = calibrated_default('dynamic_fee', False),
+                   # ── design variations, neutral by default ─────
+                   fee_rule: str = 'linear',
+                   fee_floor_multiple: float = 0.2,
+                   fee_cap_multiple: float = 5.0,
+                   fee_threshold_ratio: float = 2.0,
+                   fee_threshold_multiple: float = 5.0,
+                   amm_lp_patience_dispersion: float = 0.5,
+                   amm_lp_redemption_cap: float = 0.5,
+                   amm_lp_exit_loss_limit: float = 0.0,
+                   amm_arbitrage: str = 'calibrated',
+                   amm_arbitrage_share: float = 1.0,
+                   amm_oracle_repeg: bool = False,
+                   arb_ref_delay: int = 0,
+                   arb_ref_noise_bps: float = 0.0,
+                   arb_ref_bias_bps: float = 0.0,
+                   arm_display_share: float = 0.0,
+                   arm_display_qty: float = 0.0,
+                   arm_levels: int = 0,
+                   arm_level_step_ticks: float = 0.0,
                    # ── liquidity shock decay rates ──────────────
                    reprice_prob_recovery: Optional[float] = None,
                    anchor_strength_recovery: Optional[float] = None,
@@ -1304,6 +1324,9 @@ class Simulator:
         # facility's capital out of the dealers, which is the only arm that
         # answers the objection that the treatment market is simply richer.
         _arm = str(facility_arm or 'reserve')
+        if arm_display_share > 0.0 and arm_display_qty > 0.0:
+            raise ValueError('declare either --arm-display-share or '
+                             '--arm-display-qty, not both')
         # The reserve priced pool with its capital held still from the shock
         # onward. Providers neither resize their commitment nor leave once the
         # episode begins, so the contrast against the ordinary pool isolates
@@ -1348,11 +1371,19 @@ class Simulator:
             # quote value is K/2 of quote and K/(2p) of base.
             eff_hfmm_res = _arm_capital / (2.0 * max(price, 1e-9))
 
+        def _fee_schedule(base_fee: float) -> dict:
+            return dict(dynamic_fee=dynamic_fee,
+                        fee_rule=fee_rule,
+                        fee_floor=base_fee * fee_floor_multiple,
+                        fee_cap=base_fee * fee_cap_multiple,
+                        fee_threshold_ratio=fee_threshold_ratio,
+                        fee_threshold_multiple=fee_threshold_multiple)
+
         if enable_amm:
             hfmm = HFMMPool(x=eff_hfmm_res,
                             y=eff_hfmm_res * price,
                             A=hfmm_A, fee=hfmm_fee, rate=price,
-                            dynamic_fee=dynamic_fee)
+                            **_fee_schedule(hfmm_fee))
             amm_pools = {'hfmm': hfmm}
             # The constant product pool is not a second venue of this
             # market. Its curvature is wrong for a pair that trades in a
@@ -1369,7 +1400,7 @@ class Simulator:
                 amm_pools['cpmm'] = CPMMPool(x=eff_cpmm_res,
                                              y=eff_cpmm_res * price,
                                              fee=cpmm_fee,
-                                             dynamic_fee=dynamic_fee)
+                                             **_fee_schedule(cpmm_fee))
             if str(amm_lp_model).lower() in ('endogenous', 'endo'):
                 from AgentBasedModel.agents.lp_endogenous import LPPopulation
                 lp_providers = [
@@ -1390,6 +1421,9 @@ class Simulator:
                         withdraw_skew=amm_lp_withdraw_skew,
                         subsidy_rate=amm_lp_subsidy_rate,
                         loss_rebate_fraction=amm_lp_loss_rebate_fraction,
+                        patience_dispersion=amm_lp_patience_dispersion,
+                        redemption_cap=amm_lp_redemption_cap,
+                        exit_loss_limit=amm_lp_exit_loss_limit,
                         # Each pool draws its own stream, but allocating it
                         # must not advance the shared stream used to construct
                         # the CLOB and customer populations.  Otherwise an
@@ -1445,6 +1479,14 @@ class Simulator:
                 trade_fraction_cap=arb_trade_fraction_cap,
                 cash_buffer_ratio=amm_arb_cash_buffer_ratio,
                 asset_buffer_ratio=amm_arb_base_buffer_ratio,
+                mode=amm_arbitrage,
+                capacity_share=amm_arbitrage_share,
+                oracle_repeg=amm_oracle_repeg,
+                reference_delay=arb_ref_delay,
+                reference_noise_bps=arb_ref_noise_bps,
+                reference_bias_bps=arb_ref_bias_bps,
+                reference_rng=(_isolated_venue_rng('reference_price')
+                               if arb_ref_noise_bps > 0.0 else None),
             )
 
         if not shadow_clob:
@@ -1567,6 +1609,8 @@ class Simulator:
             # constraint binds.
             _facility_limit = _arm_capital / (2.0 * max(price, 1e-9))
             _levels = 1 if _arm == 'dealer_of_last_resort' else mm_n_levels
+            if arm_levels > 0:
+                _levels = int(arm_levels)
             # The whole budget in quote currency and a flat position, because
             # a dealer's neutral inventory in this model is zero: the position
             # bounds are symmetric about it and three separate stress ratios
@@ -1603,7 +1647,10 @@ class Simulator:
                 # permanently at the touch: the calm spread fell to 0.61.
                 alpha0=arm_spread_bps, alpha1=0.0, alpha2=0.0, alpha3=0.0,
                 d0=mm_d0_base, d1=0.0, d2=0.0, d3=0.0, d_min=3.0,
-                n_levels=_levels, level_step_ticks=mm_level_step_ticks,
+                n_levels=_levels,
+                level_step_ticks=(arm_level_step_ticks
+                                  if arm_level_step_ticks > 0.0
+                                  else mm_level_step_ticks),
                 venue_interaction_mode='none',
                 # Obliged to quote throughout, which is what a backstop is.
                 withdrawal_threshold=1e9, reentry_threshold=0.0,
@@ -1632,6 +1679,8 @@ class Simulator:
             # base endowment it granted capacity the pool does not have.
             _set_risk_policy(_facility)
             _facility.is_facility_arm = True
+            _facility.display_share = max(0.0, min(1.0, float(arm_display_share)))
+            _facility.display_qty = max(0.0, float(arm_display_qty))
             # The quote responds to its own position and to nothing else, as
             # the pool's schedule responds to its own reserves and to nothing
             # else. This is what makes the arm a test of standing availability
