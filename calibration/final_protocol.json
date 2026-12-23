@@ -1,6 +1,6 @@
 {
-  "protocol_version": "book-lp-final-v5.5",
-  "frozen_at": "2026-09-11",
+  "protocol_version": "book-lp-final-v5.6",
+  "frozen_at": "2026-12-23",
   "scope": "Computational closure of the EBS book calibration and endogenous AMM-LP block. Manuscript prose is outside this protocol.",
   "revision_history": [
     {
@@ -147,20 +147,33 @@
         "Behaviour is unchanged and the claim is measured. The regression panel of thirty metrics on the same seed reproduces the predecessor exactly, to full printed precision, with no metric moving at all.",
         "The holdout of the predecessor is not re-run. It was drawn once, under simulation_model_signature 19c9454bf5304371, and that predecessor differs from this version only by the removal above. Drawing it a second time is what a single use holdout forbids, and the regression identity is the evidence that carries its result forward."
       ]
+    },
+    {
+      "version": "book-lp-final-v5.6",
+      "frozen_at": "2026-12-23",
+      "result": "refrozen on the corrected comparison of the arms",
+      "reason": "The obliged quoter was priced by a different rule from the EUR/CHF branch and the round trip mixed two venues.",
+      "changes": [
+        "arm_spread_bps 3.469 to 2.3212 and the matched capital 951999 to 947786, both read before the shock.",
+        "Round trips are priced on one venue at a time and the decay is fitted to signed deviations.",
+        "Options for the design variations added, all off by default. The market simulated without a facility is unchanged.",
+        "Holdout moved to 30042, since the block at 20042 is spent."
+      ],
+      "holdout_opened_at_freeze": false
     }
   ],
   "phases": {
     "development": {
       "seed_start": 42,
       "seed_count": 300,
-      "status": "pending_run_under_book_lp_final_v5_5",
-      "output": "output/final/book_development_v55_300.json"
+      "status": "pending_run_under_book_lp_final_v5_6",
+      "output": "output/final/book_development_v56_300.json"
     },
     "holdout": {
-      "seed_start": 20042,
+      "seed_start": 30042,
       "seed_count": 300,
-      "status": "consumed_under_book_lp_final_v5_4_not_redrawn",
-      "output": "output/final/book_holdout_v54_300.json"
+      "status": "untouched_single_use_holdout",
+      "output": "output/final/book_holdout_v56_300.json"
     }
   },
   "thresholds": {
@@ -317,21 +330,21 @@
     "scenario_note": "Moved from dealer_liquidity_crisis with the rest of the panel. The window moves from a hundred periods to a hundred and fifty because the least patient provider needs a hundred and forty five periods of sustained shortfall to complete an exit, so a provider result read over a hundred could not register a departure the episode caused."
   },
   "lp_frozen_signatures": {
-    "survival_measurement_signature": "94b60e36107a5119",
-    "survival_report_signature": "7b6e342955154b86",
-    "sensitivity_report_signature": "40b32dff55f9af21",
-    "routing_measurement_signature": "6b4a7912057525f4",
-    "routing_report_signature": "5b4b3661bbb03fdb",
-    "routing_protocol_signature": "1cbc624cf38f5faa",
-    "pnl_measurement_signature": "fde07c0c2a4278a2",
-    "pnl_report_signature": "fddcdefa3bf8aaa5",
-    "welfare_measurement_signature": "8b18a0d2518a3390",
-    "lp_acceptance_code_sha256": "27fca6e3e8f8c6f298d00db407b762148f906d6067d75c11f780858934435166"
+    "survival_measurement_signature": "f2500e67839cbd2d",
+    "survival_report_signature": "a25c172071f6d103",
+    "sensitivity_report_signature": "970897da6791c7f3",
+    "routing_measurement_signature": "521107c40079c47b",
+    "routing_report_signature": "c4cc38eecd6066a5",
+    "routing_protocol_signature": "7af47f8cc348df33",
+    "pnl_measurement_signature": "cd80e95da4e10a93",
+    "pnl_report_signature": "6f7df590271d77a5",
+    "welfare_measurement_signature": "f7c7aa12181eecd2",
+    "lp_acceptance_code_sha256": "14a6a4c8bc58c4aed39065d90653300d05ecc1cc07d4c703fbc615ec7d769b37"
   },
   "frozen_hashes": {
     "target_matrix_sha256": "84e0b86ef47da6a9ae3a7d42b13d3bd0764925955a5a61ec75dc98ecb13f7788",
-    "primary_runtime_sha256": "2c9afaeb527aca8b8f45eef09c6b38464d872b14e125d1572ec50fb65f57cd20",
-    "simulation_model_signature": "22607751f62e7b71",
-    "book_acceptance_signature": "72562471485deb7a"
+    "primary_runtime_sha256": "309dd9b5818bc480f1c276c26970846fe68bd884f06d087ed77fd2ffcf2d0906",
+    "simulation_model_signature": "e1be96ba8941fd3e",
+    "book_acceptance_signature": "88301b75e399dc43"
   }
 }
