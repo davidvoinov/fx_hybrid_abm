@@ -249,14 +249,27 @@ def test_the_obliged_quoter_reprices_every_period():
     two_sided = 0
     dark = 0
     no_bid = 0
+    # The quotes are also read as the arm posts them. A bid that customers
+    # take in full before the period ends is a trade, and an empty book at the
+    # end of that period is no withdrawal.
+    posted = set()
+    quote = facility.call
+
+    def recorded(*a, **k):
+        result = quote(*a, **k)
+        posted.update(str(o.order_type) for o in facility.orders)
+        return result
+
+    facility.call = recorded
     for _ in range(150):
+        posted.clear()
         sim.simulate(1, silent=True)
         orders = list(getattr(facility, 'orders', []) or [])
         bids = [float(o.price) for o in orders if str(o.order_type) == 'bid']
         asks = [float(o.price) for o in orders if str(o.order_type) == 'ask']
-        if not bids and not asks:
+        if not posted:
             dark += 1
-        if not bids:
+        if 'bid' not in posted:
             no_bid += 1
         if bids:
             resting.append((max(bids), sim.clob.mid_price()))

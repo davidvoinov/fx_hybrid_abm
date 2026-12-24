@@ -1716,7 +1716,7 @@ class Simulator:
                 flow_role='Hedger', flow_persistence=hedger_flow_persistence, session_sensitivity=0.8,
                 common_flow_response=common_flow_response,
             )
-            _set_risk_limits(trader, cash_borrow=5.0e3, short_assets=12.0)
+            _set_risk_limits(trader, cash_borrow=5.0e3, short_assets=(1e4 + 5.0e3) / price)
             _set_risk_policy(trader)
             fx_traders.append(trader)
         for i in range(n_fx_fund):
@@ -1739,7 +1739,7 @@ class Simulator:
                 fundamental_rate=price, fx_gamma=5e-3, fx_q_max=10,
                 flow_role='LeveragedDirectional',
             )
-            _set_risk_limits(trader, cash_borrow=7.5e3, short_assets=20.0)
+            _set_risk_limits(trader, cash_borrow=7.5e3, short_assets=(1e4 + 7.5e3) / price)
             _set_risk_policy(trader)
             fx_traders.append(trader)
         for i in range(n_retail):
@@ -1765,7 +1765,7 @@ class Simulator:
                 flow_role='RetailToxic', flow_persistence=retail_flow_persistence, session_sensitivity=1.1,
                 common_flow_response=common_flow_response,
             )
-            _set_risk_limits(trader, cash_borrow=2.5e3, short_assets=6.0)
+            _set_risk_limits(trader, cash_borrow=2.5e3, short_assets=(1e4 + 2.5e3) / price)
             _set_risk_policy(trader)
             fx_traders.append(trader)
         for i in range(n_institutional):
@@ -1793,7 +1793,7 @@ class Simulator:
                 flow_role='RealMoney', flow_persistence=institutional_flow_persistence, session_sensitivity=1.15,
                 common_flow_response=common_flow_response,
             )
-            _set_risk_limits(trader, cash_borrow=3.0e4, short_assets=120.0)
+            _set_risk_limits(trader, cash_borrow=3.0e4, short_assets=(5e4 + 3.0e4) / price)
             _set_risk_policy(trader)
             fx_traders.append(trader)
 
