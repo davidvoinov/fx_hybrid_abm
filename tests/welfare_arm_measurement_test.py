@@ -9,7 +9,7 @@ import math
 import pytest
 
 from tools.robustness.welfare_accounting import (
-    ARM_CAPITAL, CRISIS, measure, run,
+    ARM_CAPITAL, CRISIS, arm_window, run,
 )
 
 SEED = 42
@@ -85,10 +85,16 @@ def test_the_obliged_quoter_stays_out_of_the_dealer_state_shares(arm):
 
 
 def test_the_arms_are_charged_for_comparable_capital():
-    """Matched arms must present the same capital base to the account."""
-    pool = measure(SEED, arm='reserve')['with_amm']
-    book = measure(SEED, arm='dealer_of_last_resort')['with_amm']
-    pool_capital = pool['lp_opening_capital'] + pool['lp_wallet_capital']
-    book_capital = book['book_facility_capital']
-    assert pool_capital == pytest.approx(book_capital, rel=0.05), (
-        f'pool holds {pool_capital:,.0f} against the book arm {book_capital:,.0f}')
+    """Matched arms must present the same capital base to the account.
+
+    Both are read in the last period before the shock. At the opening of the
+    crisis window the reserves already carry the fall and the equity of the
+    quoter does not, so that pair of readings differs by the repricing.
+    """
+    before = (-1, 0)
+    pool, book = (arm_window(*run(SEED, arm, windows=(before, CRISIS)), before)
+                  for arm in ('reserve', 'dealer_of_last_resort'))
+    pool_capital = pool.lp_opening_capital + pool.lp_wallet_capital
+    assert pool_capital == pytest.approx(book.book_facility_capital, rel=1e-3), (
+        f'pool holds {pool_capital:,.0f} against the book arm '
+        f'{book.book_facility_capital:,.0f}')

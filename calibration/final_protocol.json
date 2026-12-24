@@ -177,7 +177,8 @@
       "holdout_opened_at_freeze": false,
       "holdout_result": "pass",
       "holdout_consumed_at": "2026-12-24",
-      "holdout_note": "Run on seeds 50042 to 50341 and passed with zero gating and zero mechanism failures. Crisis activation 1.0, quoted spread 0.867 bp. Calm activation 0.013. The seeds are spent for the acceptance of the book."
+      "holdout_note": "Run on seeds 50042 to 50341 and passed with zero gating and zero mechanism failures. Crisis activation 1.0, quoted spread 0.867 bp. Calm activation 0.013. The seeds are spent for the acceptance of the book.",
+      "matched_capital_note": "Matched capital is 952002, reserves plus wallets in the last period before the shock. The earlier value read the pool one period after the shock. No accepted run uses it."
     }
   ],
   "phases": {

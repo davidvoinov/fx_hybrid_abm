@@ -28,7 +28,7 @@ size the calibration gives it, which is what the figure above was read from.
 
 Reallocation is not in this comparison. Funding the facility out of the
 dealer sector caps it at what the sector holds, and each of the five dealers
-carries 70,000 against a facility of 947,786, so the arm cannot be run at a
+carries 70,000 against a facility of 952,002, so the arm cannot be run at a
 matched size at all. It is reported separately below at a size the sector can
 fund, against a reserve arm of the same size, which holds the facility fixed
 and varies only where its capital came from.
@@ -97,14 +97,16 @@ OUTCOME_SIZES = (1.0, 2.0, 5.0, 20.0)
 # the slowest. A level taken from the control is the same bar for every arm.
 RECOVERY_FRACTION = 0.5
 RECOVERY_WINDOW = 5
-# The capital is what the reserve priced pool actually holds once its
-# providers have committed, read as opening capital plus wallets on seed 42,
-# and the obliged quoter is endowed with the same so the arms are matched on
-# resources. The spread is the pool's own round trip at the outcome size over
-# the pre-shock periods, which is the price the quoter is matched to; it is
-# read from the manifest, where its provenance is recorded, since a pair whose
-# quoting increment and volatility differ prices its pool differently.
-ARM_CAPITAL = 947_786.0
+# The capital is what the reserve priced pool holds, reserves plus provider
+# wallets, in the last period before the shock, as the median over seeds 42 to
+# 61. The obliged quoter and the ladder are endowed with the same amount, so
+# the arms are matched on resources at one moment. An earlier version read the
+# pool one period later, when the fall had already repriced its base. The
+# spread is the pool's own round trip at the outcome size over the pre-shock
+# periods, which is the price the quoter is matched to. It is read from the
+# manifest, where its provenance is recorded, since a pair whose quoting
+# increment and volatility differ prices its pool differently.
+ARM_CAPITAL = 952_002.0
 ARM_SPREAD_BPS = float(load_primary_model_defaults().get('arm_spread_bps', 2.3212))
 ARMS = ('none', 'reserve', 'reserve_frozen', 'dealer_of_last_resort',
         'passive_book')
