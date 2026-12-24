@@ -236,20 +236,23 @@
         "No other setting changed. Matched spread and capital are unchanged.",
         "Holdout moved to 50042, since the block at 30042 is spent."
       ],
-      "holdout_opened_at_freeze": false
+      "holdout_opened_at_freeze": false,
+      "holdout_result": "pass",
+      "holdout_consumed_at": "2026-12-24",
+      "holdout_note": "Run on seeds 50042 to 50341 and passed with zero gating and zero mechanism failures. Crisis activation 1.0, quoted spread 0.956 bp, crisis widening 9.18. Calm activation 0.0. The seeds are spent for the acceptance of the book."
     }
   ],
   "phases": {
     "development": {
       "seed_start": 42,
       "seed_count": 300,
-      "status": "pending_run_under_eurchf_branch_v9",
+      "status": "passed_2026_12_24",
       "output": "output/final/book_development_eurchf_v9_300.json"
     },
     "holdout": {
       "seed_start": 50042,
       "seed_count": 300,
-      "status": "untouched_single_use_holdout",
+      "status": "passed_and_consumed_2026_12_24",
       "output": "output/final/book_holdout_eurchf_v9_300.json"
     }
   },
