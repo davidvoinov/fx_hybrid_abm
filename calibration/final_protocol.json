@@ -1,6 +1,6 @@
 {
-  "protocol_version": "book-lp-final-v5.6",
-  "frozen_at": "2026-12-23",
+  "protocol_version": "book-lp-final-v5.7",
+  "frozen_at": "2026-12-24",
   "scope": "Computational closure of the EBS book calibration and endogenous AMM-LP block. Manuscript prose is outside this protocol.",
   "revision_history": [
     {
@@ -163,20 +163,32 @@
       "holdout_result": "pass",
       "holdout_consumed_at": "2026-12-23",
       "holdout_note": "Run on seeds 30042 to 30341 and passed with zero gating and zero mechanism failures. Crisis activation 1.0, quoted spread 0.869 bp. Calm activation 0.0. The seeds are spent for the acceptance of the book."
+    },
+    {
+      "version": "book-lp-final-v5.7",
+      "frozen_at": "2026-12-24",
+      "result": "refrozen with equal purchase and sale limits for customers",
+      "reason": "Customers opened with cash and no base, and their sale limits were far below what they could buy, so a sell off stopped after seconds.",
+      "changes": [
+        "Sale limits of the customers equal what they can buy, cash plus credit at the opening price. Hedgers 12 to 150 units, leveraged directional 20 to 175, retail 6 to 125, institutions 120 to 800.",
+        "No other setting changed. Matched spread and capital are unchanged.",
+        "Holdout moved to 50042, since the block at 30042 is spent."
+      ],
+      "holdout_opened_at_freeze": false
     }
   ],
   "phases": {
     "development": {
       "seed_start": 42,
       "seed_count": 300,
-      "status": "passed_2026_12_23",
-      "output": "output/final/book_development_v56_300.json"
+      "status": "pending_run_under_book_lp_final_v5_7",
+      "output": "output/final/book_development_v57_300.json"
     },
     "holdout": {
-      "seed_start": 30042,
+      "seed_start": 50042,
       "seed_count": 300,
-      "status": "passed_and_consumed_2026_12_23",
-      "output": "output/final/book_holdout_v56_300.json"
+      "status": "untouched_single_use_holdout",
+      "output": "output/final/book_holdout_v57_300.json"
     }
   },
   "thresholds": {
@@ -333,21 +345,21 @@
     "scenario_note": "Moved from dealer_liquidity_crisis with the rest of the panel. The window moves from a hundred periods to a hundred and fifty because the least patient provider needs a hundred and forty five periods of sustained shortfall to complete an exit, so a provider result read over a hundred could not register a departure the episode caused."
   },
   "lp_frozen_signatures": {
-    "survival_measurement_signature": "f2500e67839cbd2d",
-    "survival_report_signature": "a25c172071f6d103",
-    "sensitivity_report_signature": "970897da6791c7f3",
-    "routing_measurement_signature": "521107c40079c47b",
-    "routing_report_signature": "c4cc38eecd6066a5",
+    "survival_measurement_signature": "584f11b8ea0b2262",
+    "survival_report_signature": "52720c808ffe9ae0",
+    "sensitivity_report_signature": "b4308dde7d3d10ae",
+    "routing_measurement_signature": "a689dae634ad0662",
+    "routing_report_signature": "72c8911536304298",
     "routing_protocol_signature": "7af47f8cc348df33",
-    "pnl_measurement_signature": "cd80e95da4e10a93",
-    "pnl_report_signature": "6f7df590271d77a5",
-    "welfare_measurement_signature": "f7c7aa12181eecd2",
-    "lp_acceptance_code_sha256": "14a6a4c8bc58c4aed39065d90653300d05ecc1cc07d4c703fbc615ec7d769b37"
+    "pnl_measurement_signature": "84802ffd500037f3",
+    "pnl_report_signature": "6129d46cef7bf97c",
+    "welfare_measurement_signature": "7bb7de0ff3293802",
+    "lp_acceptance_code_sha256": "8f2559b36694cd18a4945204c10ec14358d38a68b8cfdca03449fd0966f8f485"
   },
   "frozen_hashes": {
     "target_matrix_sha256": "84e0b86ef47da6a9ae3a7d42b13d3bd0764925955a5a61ec75dc98ecb13f7788",
     "primary_runtime_sha256": "309dd9b5818bc480f1c276c26970846fe68bd884f06d087ed77fd2ffcf2d0906",
-    "simulation_model_signature": "e1be96ba8941fd3e",
-    "book_acceptance_signature": "88301b75e399dc43"
+    "simulation_model_signature": "7a8056b069825acb",
+    "book_acceptance_signature": "ab16888d6beebe2c"
   }
 }
