@@ -171,7 +171,7 @@
       "reason": "Customers opened with cash and no base, and their sale limits were far below what they could buy, so a sell off stopped after seconds.",
       "changes": [
         "Sale limits of the customers equal what they can buy, cash plus credit at the opening price. Hedgers 12 to 150 units, leveraged directional 20 to 175, retail 6 to 125, institutions 120 to 800.",
-        "No other setting changed. Matched spread and capital are unchanged.",
+        "No other setting changed. The matched spread is unchanged. The matched capital is corrected in the note below.",
         "Holdout moved to 50042, since the block at 30042 is spent."
       ],
       "holdout_opened_at_freeze": false,
