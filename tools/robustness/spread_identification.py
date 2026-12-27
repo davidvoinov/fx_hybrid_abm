@@ -233,7 +233,7 @@ def main():
     parser.add_argument('--seed-start', type=int, default=1)
     parser.add_argument('--workers', type=int, default=8)
     parser.add_argument('--output', default=os.path.join(
-        ROOT, 'output', 'eurchf', 'spread_identification.json'))
+        ROOT, 'output', 'resilience', 'spread_identification.json'))
     args = parser.parse_args()
 
     from tools.robustness.signatures import model_signature, measurement_signature
