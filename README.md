@@ -1,4 +1,56 @@
+# FX hybrid market model
+
+An agent based model of a foreign exchange market in which dealers may stop
+quoting under stress. It compares designs of a standing liquidity facility that
+start with the same capital and stay open through a crisis.
+
+The market has an order book with dealers, fast providers and customers, and
+the option of an automated pool beside it. One period stands for one second.
+Dealers leave and return in response to their losses, inventories, funding
+conditions and the state of the market.
+
+## Two branches, two currency pairs
+
+| Branch | Pair | Episode | Fall in the latent price |
+|---|---|---|---|
+| `eur_usd` | EUR/USD | dash for cash, March 2020 | 1.2 per cent |
+| `eur_chf` | EUR/CHF | removal of the Swiss franc floor, 15 January 2015 | 14.4 per cent |
+
+The equations are the same on both branches. These settings differ:
+
+| Setting | EUR/USD | EUR/CHF |
+|---|---|---|
+| Price grid, basis points | 0.0909 | 0.0833 |
+| Volatility of the latent price, per cent a year | 6.00 | 3.36 |
+| Cost of capital, per cent a year | about 3 | 0 |
+| Fast providers | 2 | 1 |
+| Share of time a fast provider is absent when calm | 0 | 0.65 |
+| Share of book liquidity removed in the episode | 0.55 | 0.65 |
+| Withdrawal threshold, first dealer | 0.70 | 4.15 |
+| Withdrawal threshold, core dealer | 3.50 | 6.95 |
+| Matched round trip price of the quoter and the ladder, basis points | 2.3212 | 2.3019 |
+
+Every value and its source is recorded in `calibration/primary_model.json`
+under `calibration_notes`. The settings of an episode are in the presets of
+`main.py`.
+
+## The designs
+
+| Name in the code | Design |
+|---|---|
+| `none` | dealers only, the control |
+| `reserve` | a pool that sets its price from its reserves |
+| `reserve_frozen` | the same pool with the capital of its providers held in place |
+| `dealer_of_last_resort` | a quoter obliged to show one fixed spread |
+| `passive_book` | a passive ladder of limit orders |
+| `reallocation` | a smaller pool funded with capital taken from the dealers |
+
+The pool, the quoter and the ladder open with the same capital, 952,002 quote
+units, and the same round trip price before the shock.
+
 ## Setup
+
+Tested with Python 3.13.
 
 ```bash
 python3 -m venv .venv
@@ -6,65 +58,77 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-
 ## Running the model
 
-Every default comes from `calibration/primary_model.json`, which is the single
-source of the configuration. The entry point names the workflows instead of
-reimplementing them, so each command takes the options of the runner behind it.
+Every default comes from `calibration/primary_model.json`. Results are written
+to `output/`, which is not versioned, because every run can be repeated from
+its seed.
 
 ```bash
-python -m main                 # the commands, with one line on each
-python -m main config          # the calibrated configuration and its provenance
-python -m main run             # one simulation of a scenario, with its plots
-python -m main accept          # the acceptance panel against the frozen targets
-python -m main arms            # the resource matched comparison of the arms
-python -m main welfare --arm reserve
-python -m main selection       # the markout of the flow each venue fills
-python -m main identify        # what moves the calm quoted spread, parameter by parameter
-python -m main participation   # the crisis share a provider covers, by outside option
-python -m main figures         # the figures of the article, from the current artifacts
-python -m main calibrate       # the coordinate search over the declared parameters
+python -m main                      # the list of commands
+python -m main config               # the calibrated configuration
+python -m main run --preset dash_for_cash_2020 --seed 42       # EUR/USD
+python -m main run --preset snb_floor_removal_2015 --seed 42   # EUR/CHF
+python -m main arms                 # comparison of the designs
+python -m main welfare --arm reserve --seeds 300
+python -m main selection            # how prices move after a fill, by venue
+python -m main identify             # what moves the calm quoted spread
+python -m main participation        # how much crisis a provider can cover
+python -m main calibrate            # the parameter search
 ```
 
-### This branch: EUR/CHF
+One run takes a few seconds. The comparison of the designs uses 300 seeds by
+default, and `--seed-count 4` gives a quick first look.
 
-The model on this branch is calibrated to EUR/CHF and its episode is the removal
-of the Swiss franc floor on 15 January 2015. Three quantities differ from the
-EUR/USD fit and no equation does: the quoting increment, the annual volatility
-of the latent price and the overnight cost of committed capital, which is zero
-here because both legs of the pair carried negative policy rates. EBS is the
-primary venue for this pair, which is what makes the same sources usable.
+Variations of the design, such as another fee rule, another rule for the
+capital, limits on arbitrage or a delayed reference price, use one runner:
 
-The episode imposes one number, a repricing of −14.40 per cent, taken from the
-ECB daily reference rate: 1.2010 from 9 to 14 January and 1.0280 on the 15th.
-What the dislocation then looks like is the model's to produce, and it is
-checked against a crisis gate drawn from the effective spreads Breedon, Chen,
-Ranaldo and Vause measure on EBS around the event. That gate is the first on
-this model that is not a calm-state statistic; without it the size of the shock
-is unconstrained.
+```bash
+python tools/robustness/design_variations.py --arms none reserve \
+    --windows 150 600 --seed-count 20 \
+    --set amm_arbitrage=limited amm_arbitrage_share=0.25 \
+    --output output/arbitrage_limited.json
+```
 
-Every value and its source is recorded in `calibration/primary_model.json` under
-`calibration_notes`, and the rotation of the frozen protocol is recorded in
-`calibration/final_protocol.json` under `revision_history`.
+`python -m main figures` redraws the figures from the files that the commands
+above and `tools/robustness/figure_data.py` have written, and saves them in
+`output/figures/`.
 
-### The comparison
+## Seeds and acceptance
 
-Adding a facility to a dealer market moves three things at once: the capital it
-commits, the obligation to keep quoting and the rule by which it prices. A
-comparison against the same market without a facility pools all three, so it is
-not the comparison this model makes. `arms` holds the first two fixed across
-arms and varies only the third, which identifies
+A version of the model is accepted when it meets published statistics of the
+market, listed in `calibration/primary_model_targets.json`, on seeds that were
+not used to set it. Bands, seeds and the history of the versions are in
+`calibration/final_protocol.json`.
 
-* what standing availability is worth, as the obliged quoter against the control
-* what the pricing schedule adds, as the reserve priced pool against that quoter
+| Block | Seeds | Use |
+|---|---|---|
+| Development | 42 to 341 | calibration, design choices, robustness runs |
+| Holdout | 50042 to 50341 | acceptance of the current version, drawn once |
+| Final block | 40042 to 40341 | comparison of the designs, drawn once |
 
-Both arms carry the same total economic capital, the same two sided capacity and
-a price matched to the pool's own cost, and the outcome is the best executable
-round trip cost across both venues.
+The blocks from 10042, 20042 and 30042 tested earlier versions and are retired.
 
-### Where the numbers land
+```bash
+python -m main accept --protocol calibration/final_protocol.json \
+    --protocol-phase development --workers 4
+```
 
-`arms` writes `output/facility_arms.json` and draws `output/facility_arms.png`.
-`welfare` writes one report per arm under `output/resilience/`. `accept` writes
-the panel and its provenance to the path given by `--output`.
+## Tests
+
+```bash
+python -m pytest tests
+```
+
+The tests also check that the model code still matches the signature under
+which the final block was run. A change to a model file or to a calibrated
+value changes the signature, and a new acceptance run is then needed.
+
+## Folders
+
+| Folder | Content |
+|---|---|
+| `AgentBasedModel/` | the model: agents, venues, environment, simulator, metrics, plots |
+| `calibration/` | calibrated values, targets, the acceptance protocol and its runner |
+| `tools/robustness/` | the runners behind the commands and the robustness checks |
+| `tests/` | the test suite and the regression baseline |
