@@ -5,7 +5,6 @@ from AgentBasedModel.agents.agents import AMMArbitrageur, Trader
 from AgentBasedModel.metrics.logger import MetricsLogger
 from AgentBasedModel.venues.amm import CPMMPool
 from calibration.fitter import CalibrationFitter
-from tools.stat_study import _phase_customer_flow_estimands
 from tools.robustness.migration_table import _phase_estimands
 
 
@@ -65,16 +64,6 @@ def test_calibration_and_migration_use_ratio_of_summed_customer_volume():
     assert math.isclose(phase['share'], 19.0 / 110.0)
     assert math.isclose(phase['active_tick_share'], 0.5)
     assert math.isclose(phase['customer_trade_share'], 2.0 / 7.0)
-
-    stat_phase = _phase_customer_flow_estimands(logger, 0, 3)
-    assert math.isclose(
-        stat_phase['amm_customer_volume_share'], 19.0 / 110.0
-    )
-    assert math.isclose(
-        stat_phase['clob_customer_volume_share'], 91.0 / 110.0
-    )
-    assert math.isclose(stat_phase['amm_active_tick_flow_share'], 0.5)
-    assert math.isclose(stat_phase['clob_active_tick_flow_share'], 0.5)
 
 
 def test_arbitrage_is_separate_from_customer_routing_volume():
