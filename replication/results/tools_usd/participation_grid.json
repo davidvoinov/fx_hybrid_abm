@@ -1,0 +1,784 @@
+{
+  "lp_model": "endogenous",
+  "seeds": [
+    40042,
+    40043,
+    40044,
+    40045,
+    40046,
+    40047,
+    40048,
+    40049,
+    40050,
+    40051,
+    40052,
+    40053,
+    40054,
+    40055,
+    40056,
+    40057,
+    40058,
+    40059,
+    40060,
+    40061,
+    40062,
+    40063,
+    40064,
+    40065,
+    40066,
+    40067,
+    40068,
+    40069,
+    40070,
+    40071,
+    40072,
+    40073,
+    40074,
+    40075,
+    40076,
+    40077,
+    40078,
+    40079,
+    40080,
+    40081,
+    40082,
+    40083,
+    40084,
+    40085,
+    40086,
+    40087,
+    40088,
+    40089,
+    40090,
+    40091,
+    40092,
+    40093,
+    40094,
+    40095,
+    40096,
+    40097,
+    40098,
+    40099,
+    40100,
+    40101,
+    40102,
+    40103,
+    40104,
+    40105,
+    40106,
+    40107,
+    40108,
+    40109,
+    40110,
+    40111,
+    40112,
+    40113,
+    40114,
+    40115,
+    40116,
+    40117,
+    40118,
+    40119,
+    40120,
+    40121,
+    40122,
+    40123,
+    40124,
+    40125,
+    40126,
+    40127,
+    40128,
+    40129,
+    40130,
+    40131,
+    40132,
+    40133,
+    40134,
+    40135,
+    40136,
+    40137,
+    40138,
+    40139,
+    40140,
+    40141,
+    40142,
+    40143,
+    40144,
+    40145,
+    40146,
+    40147,
+    40148,
+    40149,
+    40150,
+    40151,
+    40152,
+    40153,
+    40154,
+    40155,
+    40156,
+    40157,
+    40158,
+    40159,
+    40160,
+    40161,
+    40162,
+    40163,
+    40164,
+    40165,
+    40166,
+    40167,
+    40168,
+    40169,
+    40170,
+    40171,
+    40172,
+    40173,
+    40174,
+    40175,
+    40176,
+    40177,
+    40178,
+    40179,
+    40180,
+    40181,
+    40182,
+    40183,
+    40184,
+    40185,
+    40186,
+    40187,
+    40188,
+    40189,
+    40190,
+    40191,
+    40192,
+    40193,
+    40194,
+    40195,
+    40196,
+    40197,
+    40198,
+    40199,
+    40200,
+    40201,
+    40202,
+    40203,
+    40204,
+    40205,
+    40206,
+    40207,
+    40208,
+    40209,
+    40210,
+    40211,
+    40212,
+    40213,
+    40214,
+    40215,
+    40216,
+    40217,
+    40218,
+    40219,
+    40220,
+    40221,
+    40222,
+    40223,
+    40224,
+    40225,
+    40226,
+    40227,
+    40228,
+    40229,
+    40230,
+    40231,
+    40232,
+    40233,
+    40234,
+    40235,
+    40236,
+    40237,
+    40238,
+    40239,
+    40240,
+    40241,
+    40242,
+    40243,
+    40244,
+    40245,
+    40246,
+    40247,
+    40248,
+    40249,
+    40250,
+    40251,
+    40252,
+    40253,
+    40254,
+    40255,
+    40256,
+    40257,
+    40258,
+    40259,
+    40260,
+    40261,
+    40262,
+    40263,
+    40264,
+    40265,
+    40266,
+    40267,
+    40268,
+    40269,
+    40270,
+    40271,
+    40272,
+    40273,
+    40274,
+    40275,
+    40276,
+    40277,
+    40278,
+    40279,
+    40280,
+    40281,
+    40282,
+    40283,
+    40284,
+    40285,
+    40286,
+    40287,
+    40288,
+    40289,
+    40290,
+    40291,
+    40292,
+    40293,
+    40294,
+    40295,
+    40296,
+    40297,
+    40298,
+    40299,
+    40300,
+    40301,
+    40302,
+    40303,
+    40304,
+    40305,
+    40306,
+    40307,
+    40308,
+    40309,
+    40310,
+    40311,
+    40312,
+    40313,
+    40314,
+    40315,
+    40316,
+    40317,
+    40318,
+    40319,
+    40320,
+    40321,
+    40322,
+    40323,
+    40324,
+    40325,
+    40326,
+    40327,
+    40328,
+    40329,
+    40330,
+    40331,
+    40332,
+    40333,
+    40334,
+    40335,
+    40336,
+    40337,
+    40338,
+    40339,
+    40340,
+    40341
+  ],
+  "calm_window_seconds": 150.0,
+  "crisis_window_seconds": 150.0,
+  "calm_gain_rate_per_second": 1.0578867798206884e-09,
+  "crisis_loss_rate_per_second": 5.481965589719501e-06,
+  "calm_gain_pct_of_value_per_window": 1.5868301697310327e-05,
+  "crisis_loss_pct_of_value_per_window": 0.08222948384579253,
+  "outside_option_bps_pa": [
+    0.0,
+    10.0,
+    50.0,
+    100.0,
+    150.0,
+    200.0,
+    250.0,
+    500.0
+  ],
+  "sponsor_transfer_bps_pa": [
+    0.0,
+    10.0,
+    50.0
+  ],
+  "episode_severity_scales": [
+    0.5,
+    1.0,
+    2.0
+  ],
+  "cells": [
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00038580272966196017
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0001929385829469591
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 9.647859869553806e-05
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00040255261440322044
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00020131514116710254
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.00010066728188490924
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00046955215336826197
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00023482137404767626
+    },
+    {
+      "outside_option_bps_pa": 0.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.00011742201464239407
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00036905284492069973
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00018456202472681566
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 9.228991550616686e-05
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00038580272966196017
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0001929385829469591
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 9.647859869553806e-05
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00045280226862700164
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00022644481582753282
+    },
+    {
+      "outside_option_bps_pa": 10.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.00011323333145302288
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0003020533059556583
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00015105579184624193
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 7.553518274868206e-05
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00031880319069691875
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0001594323500663854
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 7.972386593805326e-05
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00038580272966196017
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0001929385829469591
+    },
+    {
+      "outside_option_bps_pa": 50.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 9.647859869553806e-05
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00021830388224935654
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00010917300074552478
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 5.459176680182605e-05
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0002350537669906169
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00011754955896566821
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 5.878044999119724e-05
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0003020533059556584
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.000151055791846242
+    },
+    {
+      "outside_option_bps_pa": 100.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 7.553518274868207e-05
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0001345544585430547
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 6.72902096448076e-05
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 3.364835085497002e-05
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00015130434328431506
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 7.566676786495103e-05
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 3.783703404434123e-05
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00021830388224935654
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.00010917300074552478
+    },
+    {
+      "outside_option_bps_pa": 150.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 5.459176680182605e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 5.08050348367529e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 2.5407418544090434e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 1.270493490811402e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 6.755491957801325e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 3.3783976764233865e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 1.689361809748522e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.00013455445854305474
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 6.729020964480762e-05
+    },
+    {
+      "outside_option_bps_pa": 200.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 3.364835085497004e-05
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 5.080503483675287e-05
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 2.540741854409042e-05
+    },
+    {
+      "outside_option_bps_pa": 250.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 1.2704934908114013e-05
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 0.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 10.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 0.5,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 1.0,
+      "break_even_crisis_share": 0.0
+    },
+    {
+      "outside_option_bps_pa": 500.0,
+      "sponsor_transfer_bps_pa": 50.0,
+      "episode_severity_scale": 2.0,
+      "break_even_crisis_share": 0.0
+    }
+  ],
+  "retention_ceiling_bps_pa": 230.33157279679884,
+  "retention_ceiling_bps_pa_by_transfer": {
+    "0": 230.33157279679884,
+    "10": 240.33157279679884,
+    "50": 280.3315727967988
+  },
+  "h4_responses": {
+    "break_even_share_at_baseline": 0.0001929385829469591,
+    "break_even_share_at_largest_outside_option": 0.0,
+    "break_even_share_at_double_severity": 9.647859869553806e-05,
+    "proportional_change_from_outside_option": -1.0,
+    "proportional_change_from_severity": -0.4999517607006522
+  },
+  "provenance": {
+    "seed_start": 40042,
+    "seed_count": 300,
+    "simulation_model_signature": "7a8056b069825acb",
+    "measurement_signature": "b77f177dfa1fd126"
+  }
+}

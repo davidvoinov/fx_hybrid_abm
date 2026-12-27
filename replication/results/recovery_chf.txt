@@ -1,0 +1,46 @@
+
+## Best round trip on one venue, fall_14.4, seeds 300
+  no facility          median peak    61.27 bp   decay fitted on 293 of 300 seeds, median rate 0.1021, median R2 0.73   mean excess 19.98 bp
+  pool                 median peak     2.43 bp   decay fitted on 129 of 300 seeds, median rate 0.0006, median R2 0.13   mean excess 1.35 bp
+  pool, capital held   median peak     2.40 bp   decay fitted on 300 of 300 seeds, median rate 0.0017, median R2 0.24   mean excess 1.30 bp
+  obliged quoter       median peak    36.94 bp   decay fitted on 167 of 300 seeds, median rate 0.0426, median R2 0.18   mean excess 8.27 bp
+  passive ladder       median peak    39.66 bp   decay fitted on 260 of 300 seeds, median rate 0.0736, median R2 0.38   mean excess 5.13 bp
+  pool                 minus control: peak -60.7241 [-63.2710, -58.7447] n=300   decay -0.0931 [-0.1039, -0.0826] n=125
+  pool, capital held   minus control: peak -60.8823 [-63.4563, -58.9184] n=300   decay -0.0905 [-0.0972, -0.0837] n=293
+  obliged quoter       minus control: peak -24.8537 [-27.5136, -22.7959] n=300   decay -0.0365 [-0.0477, -0.0252] n=165
+  passive ladder       minus control: peak -23.1449 [-25.7801, -21.0659] n=300   decay -0.0117 [-0.0211, -0.0027] n=253
+
+## Similar initial peaks, within 25 per cent of the control on the same seed
+  pool                 0 seeds  (fewer than 30, not possible)
+  pool, capital held   0 seeds  (fewer than 30, not possible)
+  obliged quoter       36 seeds decay minus control -0.0410 [-0.0766, -0.0063] n=16 
+  passive ladder       59 seeds decay minus control +0.0085 [-0.0113, +0.0283] n=50 
+
+## Quotes of the dealers alone, all seconds, fall_14.4, seeds 300
+  no facility          median peak    61.27 bp   decay fitted on 293 of 300 seeds, median rate 0.1021, median R2 0.73   mean excess 19.96 bp
+  pool                 median peak    55.08 bp   decay fitted on 296 of 300 seeds, median rate 0.1046, median R2 0.68   mean excess 18.14 bp
+  pool, capital held   median peak    55.03 bp   decay fitted on 296 of 300 seeds, median rate 0.1048, median R2 0.68   mean excess 17.89 bp
+  obliged quoter       median peak    41.65 bp   decay fitted on 263 of 300 seeds, median rate 0.0306, median R2 0.27   mean excess 12.19 bp
+  passive ladder       median peak    43.70 bp   decay fitted on 289 of 300 seeds, median rate 0.0741, median R2 0.44   mean excess 6.64 bp
+  pool                 minus control: peak -5.6358 [-8.9884, -1.8472] n=300   decay +0.0117 [+0.0028, +0.0204] n=289
+  pool, capital held   minus control: peak -5.6725 [-9.0056, -1.7446] n=300   decay +0.0127 [+0.0037, +0.0217] n=289
+  obliged quoter       minus control: peak -20.0740 [-22.7470, -17.9759] n=300   decay -0.0515 [-0.0601, -0.0430] n=256
+  passive ladder       minus control: peak -19.1709 [-21.8739, -17.0722] n=300   decay -0.0195 [-0.0275, -0.0114] n=282
+
+## Quotes of the dealers, only seconds in which they give the best price, fall_14.4, seeds 300
+  no facility          median peak    61.27 bp   decay fitted on 293 of 300 seeds, median rate 0.1021, median R2 0.73   mean excess 19.96 bp
+  pool                 median peak     2.28 bp   decay fitted on 6 of 300 seeds, median rate 0.0225, median R2 0.20   mean excess 0.44 bp
+  pool, capital held   median peak     2.19 bp   decay fitted on 6 of 300 seeds, median rate 0.0298, median R2 0.08   mean excess 0.45 bp
+  obliged quoter       median peak    40.51 bp   decay fitted on 248 of 300 seeds, median rate 0.0389, median R2 0.26   mean excess 11.23 bp
+  passive ladder       median peak    39.74 bp   decay fitted on 207 of 300 seeds, median rate 0.1188, median R2 0.54   mean excess 4.24 bp
+  pool                 minus control: peak -62.0981 [-67.9162, -58.2383] n=118   decay -0.0636 [-0.0943, -0.0230] n=6
+  pool, capital held   minus control: peak -62.1017 [-67.9756, -58.3375] n=123   decay -0.0510 [-0.0829, -0.0191] n=5
+  obliged quoter       minus control: peak -21.2463 [-23.8780, -19.1794] n=300   decay -0.0421 [-0.0514, -0.0328] n=242
+  passive ladder       minus control: peak -23.1178 [-25.7548, -21.0528] n=300   decay +0.0374 [+0.0258, +0.0488] n=204
+
+## Share of seconds in which the dealers give the best price, and mean distance from the latent price in bp (book mid, pool mid)
+  no facility          100%   book 271.5   pool nan
+  pool                 7%   book 318.9   pool 289.7
+  pool, capital held   7%   book 316.3   pool 287.5
+  obliged quoter       89%   book 674.0   pool nan
+  passive ladder       88%   book 693.8   pool nan

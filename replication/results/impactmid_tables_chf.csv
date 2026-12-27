@@ -1,0 +1,253 @@
+pair,fall,window,measure,design,seeds,saving,low,high,loss,loss_low,loss_high,pool,against,ratio,low95,high95
+EUR/CHF,2.5,0-150,"round trip, 2 units",obliged quoter,300,3.116,3.033,3.229,1927.4,1892.1,1958.1,pool,obliged quoter,0.506,0.492,0.523
+EUR/CHF,2.5,0-150,"round trip, 2 units",passive ladder,300,3.9,3.828,4.003,1818.8,1797.4,1845.1,pool,passive ladder,0.671,0.658,0.685
+EUR/CHF,2.5,0-150,"round trip, 2 units",pool,300,4.229,4.109,4.312,1322.9,1310.7,1335.6,,,,,
+EUR/CHF,2.5,0-150,"round trip, 20 units",obliged quoter,300,4.643,4.397,4.761,1927.4,1892.1,1958.1,pool,obliged quoter,0.583,0.555,0.604
+EUR/CHF,2.5,0-150,"round trip, 20 units",passive ladder,300,6.126,5.888,6.289,1818.8,1797.4,1845.1,pool,passive ladder,0.815,0.791,0.831
+EUR/CHF,2.5,0-150,"round trip, 20 units",pool,300,5.469,5.298,5.624,1322.9,1310.7,1335.6,,,,,
+EUR/CHF,2.5,0-150,latent price,obliged quoter,300,41.187,39.877,42.325,1927.4,1892.1,1958.1,pool,obliged quoter,1.982,1.845,2.107
+EUR/CHF,2.5,0-150,latent price,passive ladder,300,21.88,20.572,22.813,1818.8,1797.4,1845.1,pool,passive ladder,1.116,1.038,1.181
+EUR/CHF,2.5,0-150,latent price,pool,300,14.265,13.486,15.333,1322.9,1310.7,1335.6,,,,,
+EUR/CHF,2.5,0-150,"round trip, 2 units, filled",obliged quoter,300,3.07,2.968,3.13,1927.4,1892.1,1958.1,pool,obliged quoter,0.486,0.471,0.499
+EUR/CHF,2.5,0-150,"round trip, 2 units, filled",passive ladder,300,4.001,3.895,4.094,1818.8,1797.4,1845.1,pool,passive ladder,0.671,0.659,0.686
+EUR/CHF,2.5,0-150,"round trip, 2 units, filled",pool,300,4.339,4.244,4.443,1322.9,1310.7,1335.6,,,,,
+EUR/CHF,2.5,0-150,"round trip, 20 units, filled",obliged quoter,300,4.098,3.884,4.415,1927.4,1892.1,1958.1,pool,obliged quoter,0.478,0.45,0.512
+EUR/CHF,2.5,0-150,"round trip, 20 units, filled",passive ladder,300,6.551,6.398,6.851,1818.8,1797.4,1845.1,pool,passive ladder,0.81,0.789,0.827
+EUR/CHF,2.5,0-150,"round trip, 20 units, filled",pool,300,5.88,5.741,6.16,1322.9,1310.7,1335.6,,,,,
+EUR/CHF,2.5,0-150,own book mid,obliged quoter,300,3.414,3.308,3.545,1927.4,1892.1,1958.1,pool,obliged quoter,1.662,1.51,1.819
+EUR/CHF,2.5,0-150,own book mid,passive ladder,300,4.022,3.87,4.155,1818.8,1797.4,1845.1,pool,passive ladder,2.074,1.892,2.255
+EUR/CHF,2.5,0-150,own book mid,pool,300,1.41,1.273,1.567,1322.9,1310.7,1335.6,,,,,
+EUR/CHF,2.5,0-150,round trip at customer trades,obliged quoter,300,5.275,5.079,5.421,1927.4,1892.1,1958.1,pool,obliged quoter,0.5,0.481,0.513
+EUR/CHF,2.5,0-150,round trip at customer trades,passive ladder,300,6.437,6.277,6.617,1818.8,1797.4,1845.1,pool,passive ladder,0.646,0.634,0.66
+EUR/CHF,2.5,0-150,round trip at customer trades,pool,300,7.244,7.14,7.434,1322.9,1310.7,1335.6,,,,,
+EUR/CHF,2.5,150-600,"round trip, 2 units",obliged quoter,300,-0.047,-0.078,-0.018,-2.1,-2.3,-1.8,pool,obliged quoter,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 2 units",passive ladder,300,0.295,0.272,0.326,-3.0,-3.5,-2.6,pool,passive ladder,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 2 units",pool,300,0.203,0.182,0.228,25.5,22.5,29.0,,,,,
+EUR/CHF,2.5,150-600,"round trip, 20 units",obliged quoter,300,0.664,0.613,0.749,-2.1,-2.3,-1.8,pool,obliged quoter,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 20 units",passive ladder,300,0.962,0.92,1.018,-3.0,-3.5,-2.6,pool,passive ladder,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 20 units",pool,300,0.193,0.125,0.242,25.5,22.5,29.0,,,,,
+EUR/CHF,2.5,150-600,latent price,obliged quoter,300,2.699,2.141,3.476,-2.1,-2.3,-1.8,pool,obliged quoter,no ratio,,
+EUR/CHF,2.5,150-600,latent price,passive ladder,300,3.254,2.608,4.049,-3.0,-3.5,-2.6,pool,passive ladder,no ratio,,
+EUR/CHF,2.5,150-600,latent price,pool,300,1.249,0.757,1.54,25.5,22.5,29.0,,,,,
+EUR/CHF,2.5,150-600,"round trip, 2 units, filled",obliged quoter,300,-0.047,-0.078,-0.023,-2.1,-2.3,-1.8,pool,obliged quoter,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 2 units, filled",passive ladder,300,0.295,0.272,0.326,-3.0,-3.5,-2.6,pool,passive ladder,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 2 units, filled",pool,300,0.203,0.182,0.228,25.5,22.5,29.0,,,,,
+EUR/CHF,2.5,150-600,"round trip, 20 units, filled",obliged quoter,300,0.626,0.585,0.735,-2.1,-2.3,-1.8,pool,obliged quoter,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 20 units, filled",passive ladder,300,0.986,0.938,1.046,-3.0,-3.5,-2.6,pool,passive ladder,no ratio,,
+EUR/CHF,2.5,150-600,"round trip, 20 units, filled",pool,300,0.194,0.131,0.245,25.5,22.5,29.0,,,,,
+EUR/CHF,2.5,150-600,own book mid,obliged quoter,300,-0.131,-0.194,-0.07,-2.1,-2.3,-1.8,pool,obliged quoter,no ratio,,
+EUR/CHF,2.5,150-600,own book mid,passive ladder,300,0.494,0.391,0.584,-3.0,-3.5,-2.6,pool,passive ladder,no ratio,,
+EUR/CHF,2.5,150-600,own book mid,pool,300,0.157,0.091,0.22,25.5,22.5,29.0,,,,,
+EUR/CHF,2.5,150-600,round trip at customer trades,obliged quoter,300,0.232,0.135,0.32,-2.1,-2.3,-1.8,pool,obliged quoter,no ratio,,
+EUR/CHF,2.5,150-600,round trip at customer trades,passive ladder,300,0.733,0.635,0.795,-3.0,-3.5,-2.6,pool,passive ladder,no ratio,,
+EUR/CHF,2.5,150-600,round trip at customer trades,pool,300,0.197,0.149,0.256,25.5,22.5,29.0,,,,,
+EUR/CHF,2.5,0-600,"round trip, 2 units",obliged quoter,300,0.736,0.696,0.78,1926.8,1886.8,1955.7,pool,obliged quoter,0.441,0.416,0.458
+EUR/CHF,2.5,0-600,"round trip, 2 units",passive ladder,300,1.201,1.161,1.246,1817.2,1793.3,1843.5,pool,passive ladder,0.762,0.725,0.786
+EUR/CHF,2.5,0-600,"round trip, 2 units",pool,300,1.181,1.155,1.249,1363.0,1349.7,1373.0,,,,,
+EUR/CHF,2.5,0-600,"round trip, 20 units",obliged quoter,300,1.534,1.443,1.62,1926.8,1886.8,1955.7,pool,obliged quoter,0.746,0.688,0.802
+EUR/CHF,2.5,0-600,"round trip, 20 units",passive ladder,300,2.2,2.165,2.301,1817.2,1793.3,1843.5,pool,passive ladder,1.134,1.096,1.189
+EUR/CHF,2.5,0-600,"round trip, 20 units",pool,300,1.455,1.384,1.542,1363.0,1349.7,1373.0,,,,,
+EUR/CHF,2.5,0-600,latent price,obliged quoter,300,38.067,36.812,38.919,1926.8,1886.8,1955.7,pool,obliged quoter,2.306,2.193,2.419
+EUR/CHF,2.5,0-600,latent price,passive ladder,300,20.422,19.251,21.158,1817.2,1793.3,1843.5,pool,passive ladder,1.312,1.239,1.38
+EUR/CHF,2.5,0-600,latent price,pool,300,11.677,11.233,12.255,1363.0,1349.7,1373.0,,,,,
+EUR/CHF,2.5,0-600,"round trip, 2 units, filled",obliged quoter,300,0.726,0.694,0.778,1926.8,1886.8,1955.7,pool,obliged quoter,0.415,0.401,0.442
+EUR/CHF,2.5,0-600,"round trip, 2 units, filled",passive ladder,300,1.235,1.196,1.266,1817.2,1793.3,1843.5,pool,passive ladder,0.748,0.727,0.78
+EUR/CHF,2.5,0-600,"round trip, 2 units, filled",pool,300,1.238,1.179,1.278,1363.0,1349.7,1373.0,,,,,
+EUR/CHF,2.5,0-600,"round trip, 20 units, filled",obliged quoter,300,1.412,1.243,1.541,1926.8,1886.8,1955.7,pool,obliged quoter,0.607,0.527,0.676
+EUR/CHF,2.5,0-600,"round trip, 20 units, filled",passive ladder,300,2.45,2.335,2.55,1817.2,1793.3,1843.5,pool,passive ladder,1.117,1.06,1.166
+EUR/CHF,2.5,0-600,"round trip, 20 units, filled",pool,300,1.645,1.557,1.756,1363.0,1349.7,1373.0,,,,,
+EUR/CHF,2.5,0-600,own book mid,obliged quoter,300,2.726,2.603,2.832,1926.8,1886.8,1955.7,pool,obliged quoter,1.831,1.634,1.982
+EUR/CHF,2.5,0-600,own book mid,passive ladder,300,3.309,3.246,3.442,1817.2,1793.3,1843.5,pool,passive ladder,2.356,2.119,2.54
+EUR/CHF,2.5,0-600,own book mid,pool,300,1.053,0.98,1.19,1363.0,1349.7,1373.0,,,,,
+EUR/CHF,2.5,0-600,round trip at customer trades,obliged quoter,300,4.194,4.072,4.33,1926.8,1886.8,1955.7,pool,obliged quoter,0.516,0.5,0.535
+EUR/CHF,2.5,0-600,round trip at customer trades,passive ladder,300,5.243,5.165,5.359,1817.2,1793.3,1843.5,pool,passive ladder,0.684,0.673,0.699
+EUR/CHF,2.5,0-600,round trip at customer trades,pool,300,5.751,5.623,5.899,1363.0,1349.7,1373.0,,,,,
+EUR/CHF,5.0,0-150,"round trip, 2 units",obliged quoter,300,6.068,5.826,6.224,2280.7,2224.7,2366.9,pool,obliged quoter,1.105,1.054,1.136
+EUR/CHF,5.0,0-150,"round trip, 2 units",passive ladder,300,7.585,7.314,7.824,2913.9,2810.0,2993.8,pool,passive ladder,1.081,1.046,1.121
+EUR/CHF,5.0,0-150,"round trip, 2 units",pool,300,7.711,7.412,7.976,3201.3,3166.6,3225.7,,,,,
+EUR/CHF,5.0,0-150,"round trip, 20 units",obliged quoter,300,7.544,7.243,7.896,2280.7,2224.7,2366.9,pool,obliged quoter,1.137,1.087,1.192
+EUR/CHF,5.0,0-150,"round trip, 20 units",passive ladder,300,10.022,9.555,10.503,2913.9,2810.0,2993.8,pool,passive ladder,1.183,1.151,1.237
+EUR/CHF,5.0,0-150,"round trip, 20 units",pool,300,9.311,8.741,9.705,3201.3,3166.6,3225.7,,,,,
+EUR/CHF,5.0,0-150,latent price,obliged quoter,300,35.75,34.061,37.538,2280.7,2224.7,2366.9,pool,obliged quoter,9.36,7.263,13.264
+EUR/CHF,5.0,0-150,latent price,passive ladder,300,29.675,27.586,31.36,2913.9,2810.0,2993.8,pool,passive ladder,6.081,4.717,8.466
+EUR/CHF,5.0,0-150,latent price,pool,300,5.361,3.8,6.96,3201.3,3166.6,3225.7,,,,,
+EUR/CHF,5.0,0-150,"round trip, 2 units, filled",obliged quoter,300,5.829,5.483,6.051,2280.7,2224.7,2366.9,pool,obliged quoter,1.053,0.997,1.088
+EUR/CHF,5.0,0-150,"round trip, 2 units, filled",passive ladder,300,7.579,7.337,7.867,2913.9,2810.0,2993.8,pool,passive ladder,1.071,1.036,1.111
+EUR/CHF,5.0,0-150,"round trip, 2 units, filled",pool,300,7.773,7.544,8.048,3201.3,3166.6,3225.7,,,,,
+EUR/CHF,5.0,0-150,"round trip, 20 units, filled",obliged quoter,300,5.72,5.292,6.386,2280.7,2224.7,2366.9,pool,obliged quoter,0.837,0.789,0.929
+EUR/CHF,5.0,0-150,"round trip, 20 units, filled",passive ladder,300,9.922,9.646,10.603,2913.9,2810.0,2993.8,pool,passive ladder,1.137,1.105,1.213
+EUR/CHF,5.0,0-150,"round trip, 20 units, filled",pool,300,9.588,9.005,9.905,3201.3,3166.6,3225.7,,,,,
+EUR/CHF,5.0,0-150,own book mid,obliged quoter,300,3.587,3.31,3.812,2280.7,2224.7,2366.9,pool,obliged quoter,3.987,3.296,5.041
+EUR/CHF,5.0,0-150,own book mid,passive ladder,300,4.047,3.87,4.337,2913.9,2810.0,2993.8,pool,passive ladder,3.521,2.97,4.471
+EUR/CHF,5.0,0-150,own book mid,pool,300,1.263,0.972,1.534,3201.3,3166.6,3225.7,,,,,
+EUR/CHF,5.0,0-150,round trip at customer trades,obliged quoter,300,5.98,5.675,6.408,2280.7,2224.7,2366.9,pool,obliged quoter,0.903,0.85,0.943
+EUR/CHF,5.0,0-150,round trip at customer trades,passive ladder,300,7.161,6.898,7.595,2913.9,2810.0,2993.8,pool,passive ladder,0.847,0.809,0.89
+EUR/CHF,5.0,0-150,round trip at customer trades,pool,300,9.292,8.996,9.733,3201.3,3166.6,3225.7,,,,,
+EUR/CHF,5.0,150-600,"round trip, 2 units",obliged quoter,300,11.636,11.302,11.781,193.6,166.2,217.9,pool,obliged quoter,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 2 units",passive ladder,300,12.069,11.777,12.274,-90.4,-100.1,-77.8,pool,passive ladder,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 2 units",pool,300,8.961,8.153,9.534,-2.8,-3.6,-2.4,,,,,
+EUR/CHF,5.0,150-600,"round trip, 20 units",obliged quoter,300,14.576,13.44,15.292,193.6,166.2,217.9,pool,obliged quoter,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 20 units",passive ladder,300,17.307,16.994,17.693,-90.4,-100.1,-77.8,pool,passive ladder,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 20 units",pool,300,8.427,7.662,9.319,-2.8,-3.6,-2.4,,,,,
+EUR/CHF,5.0,150-600,latent price,obliged quoter,300,19.002,17.285,20.444,193.6,166.2,217.9,pool,obliged quoter,no ratio,,
+EUR/CHF,5.0,150-600,latent price,passive ladder,300,22.011,20.041,23.952,-90.4,-100.1,-77.8,pool,passive ladder,no ratio,,
+EUR/CHF,5.0,150-600,latent price,pool,300,8.188,7.054,9.16,-2.8,-3.6,-2.4,,,,,
+EUR/CHF,5.0,150-600,"round trip, 2 units, filled",obliged quoter,300,11.579,11.222,11.77,193.6,166.2,217.9,pool,obliged quoter,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 2 units, filled",passive ladder,300,12.069,11.771,12.264,-90.4,-100.1,-77.8,pool,passive ladder,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 2 units, filled",pool,300,8.961,8.153,9.561,-2.8,-3.6,-2.4,,,,,
+EUR/CHF,5.0,150-600,"round trip, 20 units, filled",obliged quoter,300,14.21,13.402,14.999,193.6,166.2,217.9,pool,obliged quoter,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 20 units, filled",passive ladder,300,17.327,16.931,17.687,-90.4,-100.1,-77.8,pool,passive ladder,no ratio,,
+EUR/CHF,5.0,150-600,"round trip, 20 units, filled",pool,300,8.427,7.606,9.319,-2.8,-3.6,-2.4,,,,,
+EUR/CHF,5.0,150-600,own book mid,obliged quoter,300,12.203,11.766,12.664,193.6,166.2,217.9,pool,obliged quoter,no ratio,,
+EUR/CHF,5.0,150-600,own book mid,passive ladder,300,13.743,13.366,14.098,-90.4,-100.1,-77.8,pool,passive ladder,no ratio,,
+EUR/CHF,5.0,150-600,own book mid,pool,300,7.966,7.127,8.437,-2.8,-3.6,-2.4,,,,,
+EUR/CHF,5.0,150-600,round trip at customer trades,obliged quoter,300,14.71,14.113,15.238,193.6,166.2,217.9,pool,obliged quoter,no ratio,,
+EUR/CHF,5.0,150-600,round trip at customer trades,passive ladder,300,16.498,15.962,16.987,-90.4,-100.1,-77.8,pool,passive ladder,no ratio,,
+EUR/CHF,5.0,150-600,round trip at customer trades,pool,300,10.213,9.431,10.935,-2.8,-3.6,-2.4,,,,,
+EUR/CHF,5.0,0-600,"round trip, 2 units",obliged quoter,300,10.139,9.899,10.392,2510.2,2459.9,2560.1,pool,obliged quoter,1.501,1.408,1.584
+EUR/CHF,5.0,0-600,"round trip, 2 units",passive ladder,300,10.869,10.559,11.129,2794.1,2710.2,2858.9,pool,passive ladder,1.446,1.351,1.536
+EUR/CHF,5.0,0-600,"round trip, 2 units",pool,300,8.613,8.148,9.218,3201.3,3174.0,3229.8,,,,,
+EUR/CHF,5.0,0-600,"round trip, 20 units",obliged quoter,300,12.878,12.219,13.465,2510.2,2459.9,2560.1,pool,obliged quoter,1.92,1.76,2.037
+EUR/CHF,5.0,0-600,"round trip, 20 units",passive ladder,300,15.498,15.257,15.84,2794.1,2710.2,2858.9,pool,passive ladder,2.076,1.923,2.189
+EUR/CHF,5.0,0-600,"round trip, 20 units",pool,300,8.553,8.173,9.323,3201.3,3174.0,3229.8,,,,,
+EUR/CHF,5.0,0-600,latent price,obliged quoter,300,34.754,32.963,36.101,2510.2,2459.9,2560.1,pool,obliged quoter,6.976,5.901,9.401
+EUR/CHF,5.0,0-600,latent price,passive ladder,300,28.678,27.242,30.778,2794.1,2710.2,2858.9,pool,passive ladder,5.171,4.42,6.963
+EUR/CHF,5.0,0-600,latent price,pool,300,6.354,4.654,7.554,3201.3,3174.0,3229.8,,,,,
+EUR/CHF,5.0,0-600,"round trip, 2 units, filled",obliged quoter,300,10.082,9.843,10.268,2510.2,2459.9,2560.1,pool,obliged quoter,1.49,1.388,1.568
+EUR/CHF,5.0,0-600,"round trip, 2 units, filled",passive ladder,300,10.868,10.556,11.134,2794.1,2710.2,2858.9,pool,passive ladder,1.443,1.345,1.535
+EUR/CHF,5.0,0-600,"round trip, 2 units, filled",pool,300,8.627,8.101,9.278,3201.3,3174.0,3229.8,,,,,
+EUR/CHF,5.0,0-600,"round trip, 20 units, filled",obliged quoter,300,11.838,11.11,12.485,2510.2,2459.9,2560.1,pool,obliged quoter,1.754,1.605,1.878
+EUR/CHF,5.0,0-600,"round trip, 20 units, filled",passive ladder,300,15.478,15.164,15.84,2794.1,2710.2,2858.9,pool,passive ladder,2.061,1.904,2.175
+EUR/CHF,5.0,0-600,"round trip, 20 units, filled",pool,300,8.606,8.201,9.341,3201.3,3174.0,3229.8,,,,,
+EUR/CHF,5.0,0-600,own book mid,obliged quoter,300,4.989,4.746,5.24,2510.2,2459.9,2560.1,pool,obliged quoter,2.595,2.339,3.083
+EUR/CHF,5.0,0-600,own book mid,passive ladder,300,5.776,5.572,6.01,2794.1,2710.2,2858.9,pool,passive ladder,2.699,2.42,3.232
+EUR/CHF,5.0,0-600,own book mid,pool,300,2.452,2.043,2.775,3201.3,3174.0,3229.8,,,,,
+EUR/CHF,5.0,0-600,round trip at customer trades,obliged quoter,300,7.55,7.258,7.709,2510.2,2459.9,2560.1,pool,obliged quoter,1.007,0.971,1.045
+EUR/CHF,5.0,0-600,round trip at customer trades,passive ladder,300,8.779,8.531,9.158,2794.1,2710.2,2858.9,pool,passive ladder,1.052,1.017,1.106
+EUR/CHF,5.0,0-600,round trip at customer trades,pool,300,9.559,9.137,9.868,3201.3,3174.0,3229.8,,,,,
+EUR/CHF,7.5,0-150,"round trip, 2 units",obliged quoter,300,5.165,5.003,5.425,4513.2,4433.4,4582.1,pool,obliged quoter,0.776,0.757,0.809
+EUR/CHF,7.5,0-150,"round trip, 2 units",passive ladder,300,6.839,6.502,7.135,4314.7,4175.2,4419.6,pool,passive ladder,1.075,1.049,1.116
+EUR/CHF,7.5,0-150,"round trip, 2 units",pool,300,7.405,7.031,7.65,5022.4,4981.3,5077.3,,,,,
+EUR/CHF,7.5,0-150,"round trip, 20 units",obliged quoter,300,6.262,5.912,6.644,4513.2,4433.4,4582.1,pool,obliged quoter,0.809,0.78,0.844
+EUR/CHF,7.5,0-150,"round trip, 20 units",passive ladder,300,8.845,8.534,9.179,4314.7,4175.2,4419.6,pool,passive ladder,1.195,1.167,1.249
+EUR/CHF,7.5,0-150,"round trip, 20 units",pool,300,8.615,8.199,8.894,5022.4,4981.3,5077.3,,,,,
+EUR/CHF,7.5,0-150,latent price,obliged quoter,300,56.812,50.966,61.109,4513.2,4433.4,4582.1,pool,obliged quoter,3.676,2.675,4.315
+EUR/CHF,7.5,0-150,latent price,passive ladder,300,52.439,48.76,56.2,4314.7,4175.2,4419.6,pool,passive ladder,3.55,2.549,4.241
+EUR/CHF,7.5,0-150,latent price,pool,300,17.196,13.953,24.331,5022.4,4981.3,5077.3,,,,,
+EUR/CHF,7.5,0-150,"round trip, 2 units, filled",obliged quoter,300,4.963,4.806,5.208,4513.2,4433.4,4582.1,pool,obliged quoter,0.743,0.723,0.776
+EUR/CHF,7.5,0-150,"round trip, 2 units, filled",passive ladder,300,6.844,6.583,7.135,4314.7,4175.2,4419.6,pool,passive ladder,1.072,1.047,1.115
+EUR/CHF,7.5,0-150,"round trip, 2 units, filled",pool,300,7.433,7.116,7.664,5022.4,4981.3,5077.3,,,,,
+EUR/CHF,7.5,0-150,"round trip, 20 units, filled",obliged quoter,300,4.426,4.061,4.812,4513.2,4433.4,4582.1,pool,obliged quoter,0.568,0.526,0.616
+EUR/CHF,7.5,0-150,"round trip, 20 units, filled",passive ladder,300,8.924,8.552,9.282,4314.7,4175.2,4419.6,pool,passive ladder,1.197,1.167,1.248
+EUR/CHF,7.5,0-150,"round trip, 20 units, filled",pool,300,8.679,8.278,8.98,5022.4,4981.3,5077.3,,,,,
+EUR/CHF,7.5,0-150,own book mid,obliged quoter,300,3.909,3.667,4.261,4513.2,4433.4,4582.1,pool,obliged quoter,2.922,2.414,3.773
+EUR/CHF,7.5,0-150,own book mid,passive ladder,300,3.824,3.504,4.124,4314.7,4175.2,4419.6,pool,passive ladder,2.99,2.48,3.858
+EUR/CHF,7.5,0-150,own book mid,pool,300,1.489,1.128,1.897,5022.4,4981.3,5077.3,,,,,
+EUR/CHF,7.5,0-150,round trip at customer trades,obliged quoter,300,6.609,6.239,6.994,4513.2,4433.4,4582.1,pool,obliged quoter,0.679,0.648,0.707
+EUR/CHF,7.5,0-150,round trip at customer trades,passive ladder,300,6.678,6.306,7.052,4314.7,4175.2,4419.6,pool,passive ladder,0.718,0.684,0.751
+EUR/CHF,7.5,0-150,round trip at customer trades,pool,300,10.825,10.602,11.294,5022.4,4981.3,5077.3,,,,,
+EUR/CHF,7.5,150-600,"round trip, 2 units",obliged quoter,300,11.516,11.252,11.692,121.2,68.4,161.2,pool,obliged quoter,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 2 units",passive ladder,300,11.957,11.757,12.136,-53.8,-94.8,-21.8,pool,passive ladder,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 2 units",pool,300,8.787,8.09,9.48,-2.7,-3.1,-2.4,,,,,
+EUR/CHF,7.5,150-600,"round trip, 20 units",obliged quoter,300,13.249,12.493,13.935,121.2,68.4,161.2,pool,obliged quoter,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 20 units",passive ladder,300,17.242,16.813,17.544,-53.8,-94.8,-21.8,pool,passive ladder,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 20 units",pool,300,8.008,7.231,8.639,-2.7,-3.1,-2.4,,,,,
+EUR/CHF,7.5,150-600,latent price,obliged quoter,300,19.475,17.416,21.241,121.2,68.4,161.2,pool,obliged quoter,no ratio,,
+EUR/CHF,7.5,150-600,latent price,passive ladder,300,30.484,26.883,32.115,-53.8,-94.8,-21.8,pool,passive ladder,no ratio,,
+EUR/CHF,7.5,150-600,latent price,pool,300,8.205,7.252,9.479,-2.7,-3.1,-2.4,,,,,
+EUR/CHF,7.5,150-600,"round trip, 2 units, filled",obliged quoter,300,11.495,11.22,11.687,121.2,68.4,161.2,pool,obliged quoter,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 2 units, filled",passive ladder,300,11.945,11.757,12.143,-53.8,-94.8,-21.8,pool,passive ladder,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 2 units, filled",pool,300,8.803,8.09,9.51,-2.7,-3.1,-2.4,,,,,
+EUR/CHF,7.5,150-600,"round trip, 20 units, filled",obliged quoter,300,12.843,12.285,13.688,121.2,68.4,161.2,pool,obliged quoter,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 20 units, filled",passive ladder,300,17.274,16.813,17.594,-53.8,-94.8,-21.8,pool,passive ladder,no ratio,,
+EUR/CHF,7.5,150-600,"round trip, 20 units, filled",pool,300,8.008,7.19,8.639,-2.7,-3.1,-2.4,,,,,
+EUR/CHF,7.5,150-600,own book mid,obliged quoter,300,11.864,11.483,12.253,121.2,68.4,161.2,pool,obliged quoter,no ratio,,
+EUR/CHF,7.5,150-600,own book mid,passive ladder,300,14.007,13.541,14.388,-53.8,-94.8,-21.8,pool,passive ladder,no ratio,,
+EUR/CHF,7.5,150-600,own book mid,pool,300,7.632,7.073,8.335,-2.7,-3.1,-2.4,,,,,
+EUR/CHF,7.5,150-600,round trip at customer trades,obliged quoter,300,14.532,13.829,14.904,121.2,68.4,161.2,pool,obliged quoter,no ratio,,
+EUR/CHF,7.5,150-600,round trip at customer trades,passive ladder,300,16.343,15.943,16.824,-53.8,-94.8,-21.8,pool,passive ladder,no ratio,,
+EUR/CHF,7.5,150-600,round trip at customer trades,pool,300,10.524,9.547,11.329,-2.7,-3.1,-2.4,,,,,
+EUR/CHF,7.5,0-600,"round trip, 2 units",obliged quoter,300,9.923,9.666,10.152,4656.8,4584.7,4769.1,pool,obliged quoter,1.256,1.187,1.345
+EUR/CHF,7.5,0-600,"round trip, 2 units",passive ladder,300,10.615,10.399,10.902,4249.5,4134.5,4307.5,pool,passive ladder,1.473,1.401,1.594
+EUR/CHF,7.5,0-600,"round trip, 2 units",pool,300,8.522,7.915,8.979,5023.2,4985.5,5076.6,,,,,
+EUR/CHF,7.5,0-600,"round trip, 20 units",obliged quoter,300,11.673,11.072,12.073,4656.8,4584.7,4769.1,pool,obliged quoter,1.536,1.426,1.656
+EUR/CHF,7.5,0-600,"round trip, 20 units",passive ladder,300,15.253,14.854,15.538,4249.5,4134.5,4307.5,pool,passive ladder,2.2,2.081,2.356
+EUR/CHF,7.5,0-600,"round trip, 20 units",pool,300,8.195,7.645,8.681,5023.2,4985.5,5076.6,,,,,
+EUR/CHF,7.5,0-600,latent price,obliged quoter,300,54.161,48.804,58.915,4656.8,4584.7,4769.1,pool,obliged quoter,3.596,2.814,4.302
+EUR/CHF,7.5,0-600,latent price,passive ladder,300,50.59,48.256,53.494,4249.5,4134.5,4307.5,pool,passive ladder,3.681,2.853,4.502
+EUR/CHF,7.5,0-600,latent price,pool,300,16.246,12.91,21.476,5023.2,4985.5,5076.6,,,,,
+EUR/CHF,7.5,0-600,"round trip, 2 units, filled",obliged quoter,300,9.841,9.598,10.063,4656.8,4584.7,4769.1,pool,obliged quoter,1.246,1.176,1.335
+EUR/CHF,7.5,0-600,"round trip, 2 units, filled",passive ladder,300,10.65,10.399,10.907,4249.5,4134.5,4307.5,pool,passive ladder,1.477,1.402,1.593
+EUR/CHF,7.5,0-600,"round trip, 2 units, filled",pool,300,8.522,7.915,9.005,5023.2,4985.5,5076.6,,,,,
+EUR/CHF,7.5,0-600,"round trip, 20 units, filled",obliged quoter,300,10.77,10.442,11.076,4656.8,4584.7,4769.1,pool,obliged quoter,1.416,1.32,1.52
+EUR/CHF,7.5,0-600,"round trip, 20 units, filled",passive ladder,300,15.258,14.827,15.572,4249.5,4134.5,4307.5,pool,passive ladder,2.198,2.075,2.355
+EUR/CHF,7.5,0-600,"round trip, 20 units, filled",pool,300,8.204,7.674,8.705,5023.2,4985.5,5076.6,,,,,
+EUR/CHF,7.5,0-600,own book mid,obliged quoter,300,5.091,4.873,5.333,4656.8,4584.7,4769.1,pool,obliged quoter,2.051,1.895,2.414
+EUR/CHF,7.5,0-600,own book mid,passive ladder,300,5.478,5.225,5.836,4249.5,4134.5,4307.5,pool,passive ladder,2.419,2.243,2.849
+EUR/CHF,7.5,0-600,own book mid,pool,300,2.677,2.262,2.95,5023.2,4985.5,5076.6,,,,,
+EUR/CHF,7.5,0-600,round trip at customer trades,obliged quoter,300,7.977,7.693,8.358,4656.8,4584.7,4769.1,pool,obliged quoter,0.8,0.77,0.836
+EUR/CHF,7.5,0-600,round trip at customer trades,passive ladder,300,8.545,8.139,8.87,4249.5,4134.5,4307.5,pool,passive ladder,0.939,0.899,0.982
+EUR/CHF,7.5,0-600,round trip at customer trades,pool,300,10.755,10.437,11.072,5023.2,4985.5,5076.6,,,,,
+EUR/CHF,10.0,0-150,"round trip, 2 units",obliged quoter,300,5.649,5.451,5.881,6613.2,6513.6,6758.7,pool,obliged quoter,0.74,0.717,0.766
+EUR/CHF,10.0,0-150,"round trip, 2 units",passive ladder,300,7.321,7.022,7.493,6296.3,6174.6,6420.2,pool,passive ladder,1.007,0.976,1.033
+EUR/CHF,10.0,0-150,"round trip, 2 units",pool,300,8.236,7.94,8.508,7136.6,7075.3,7183.0,,,,,
+EUR/CHF,10.0,0-150,"round trip, 20 units",obliged quoter,300,6.578,6.169,6.802,6613.2,6513.6,6758.7,pool,obliged quoter,0.746,0.705,0.767
+EUR/CHF,10.0,0-150,"round trip, 20 units",passive ladder,300,9.278,8.987,9.487,6296.3,6174.6,6420.2,pool,passive ladder,1.106,1.073,1.132
+EUR/CHF,10.0,0-150,"round trip, 20 units",pool,300,9.512,9.171,9.894,7136.6,7075.3,7183.0,,,,,
+EUR/CHF,10.0,0-150,latent price,obliged quoter,300,77.254,72.727,82.354,6613.2,6513.6,6758.7,pool,obliged quoter,4.808,3.491,6.555
+EUR/CHF,10.0,0-150,latent price,passive ladder,300,63.948,57.866,69.823,6296.3,6174.6,6420.2,pool,passive ladder,4.18,3.041,5.602
+EUR/CHF,10.0,0-150,latent price,pool,300,17.341,12.364,24.51,7136.6,7075.3,7183.0,,,,,
+EUR/CHF,10.0,0-150,"round trip, 2 units, filled",obliged quoter,300,5.475,5.208,5.743,6613.2,6513.6,6758.7,pool,obliged quoter,0.716,0.686,0.742
+EUR/CHF,10.0,0-150,"round trip, 2 units, filled",passive ladder,300,7.319,7.022,7.493,6296.3,6174.6,6420.2,pool,passive ladder,1.006,0.975,1.03
+EUR/CHF,10.0,0-150,"round trip, 2 units, filled",pool,300,8.25,7.94,8.508,7136.6,7075.3,7183.0,,,,,
+EUR/CHF,10.0,0-150,"round trip, 20 units, filled",obliged quoter,300,4.338,3.975,4.865,6613.2,6513.6,6758.7,pool,obliged quoter,0.489,0.448,0.542
+EUR/CHF,10.0,0-150,"round trip, 20 units, filled",passive ladder,300,9.283,8.975,9.595,6296.3,6174.6,6420.2,pool,passive ladder,1.099,1.072,1.13
+EUR/CHF,10.0,0-150,"round trip, 20 units, filled",pool,300,9.57,9.263,9.961,7136.6,7075.3,7183.0,,,,,
+EUR/CHF,10.0,0-150,own book mid,obliged quoter,300,4.736,4.423,4.939,6613.2,6513.6,6758.7,pool,obliged quoter,1.704,1.505,1.982
+EUR/CHF,10.0,0-150,own book mid,passive ladder,300,4.513,4.165,4.88,6296.3,6174.6,6420.2,pool,passive ladder,1.706,1.523,1.995
+EUR/CHF,10.0,0-150,own book mid,pool,300,2.999,2.526,3.42,7136.6,7075.3,7183.0,,,,,
+EUR/CHF,10.0,0-150,round trip at customer trades,obliged quoter,300,7.568,7.231,7.923,6613.2,6513.6,6758.7,pool,obliged quoter,0.628,0.602,0.652
+EUR/CHF,10.0,0-150,round trip at customer trades,passive ladder,300,7.12,6.856,7.452,6296.3,6174.6,6420.2,pool,passive ladder,0.62,0.598,0.646
+EUR/CHF,10.0,0-150,round trip at customer trades,pool,300,13.01,12.697,13.329,7136.6,7075.3,7183.0,,,,,
+EUR/CHF,10.0,150-600,"round trip, 2 units",obliged quoter,300,11.183,10.884,11.447,12.8,7.0,40.5,pool,obliged quoter,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 2 units",passive ladder,300,11.656,11.425,11.924,-94.8,-145.1,-53.1,pool,passive ladder,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 2 units",pool,300,7.156,6.734,7.536,-1.9,-2.3,-1.5,,,,,
+EUR/CHF,10.0,150-600,"round trip, 20 units",obliged quoter,300,12.41,11.747,13.042,12.8,7.0,40.5,pool,obliged quoter,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 20 units",passive ladder,300,16.782,16.466,17.125,-94.8,-145.1,-53.1,pool,passive ladder,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 20 units",pool,300,7.005,6.349,7.566,-1.9,-2.3,-1.5,,,,,
+EUR/CHF,10.0,150-600,latent price,obliged quoter,300,19.602,17.744,21.974,12.8,7.0,40.5,pool,obliged quoter,no ratio,,
+EUR/CHF,10.0,150-600,latent price,passive ladder,300,34.684,31.429,38.105,-94.8,-145.1,-53.1,pool,passive ladder,no ratio,,
+EUR/CHF,10.0,150-600,latent price,pool,300,6.588,5.781,7.818,-1.9,-2.3,-1.5,,,,,
+EUR/CHF,10.0,150-600,"round trip, 2 units, filled",obliged quoter,300,11.174,10.822,11.447,12.8,7.0,40.5,pool,obliged quoter,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 2 units, filled",passive ladder,300,11.656,11.425,11.933,-94.8,-145.1,-53.1,pool,passive ladder,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 2 units, filled",pool,300,7.156,6.741,7.54,-1.9,-2.3,-1.5,,,,,
+EUR/CHF,10.0,150-600,"round trip, 20 units, filled",obliged quoter,300,12.142,11.559,12.7,12.8,7.0,40.5,pool,obliged quoter,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 20 units, filled",passive ladder,300,16.782,16.439,17.13,-94.8,-145.1,-53.1,pool,passive ladder,no ratio,,
+EUR/CHF,10.0,150-600,"round trip, 20 units, filled",pool,300,7.005,6.345,7.56,-1.9,-2.3,-1.5,,,,,
+EUR/CHF,10.0,150-600,own book mid,obliged quoter,300,11.261,10.621,11.687,12.8,7.0,40.5,pool,obliged quoter,no ratio,,
+EUR/CHF,10.0,150-600,own book mid,passive ladder,300,13.171,12.845,13.495,-94.8,-145.1,-53.1,pool,passive ladder,no ratio,,
+EUR/CHF,10.0,150-600,own book mid,pool,300,6.3,5.847,6.701,-1.9,-2.3,-1.5,,,,,
+EUR/CHF,10.0,150-600,round trip at customer trades,obliged quoter,300,14.164,13.557,14.747,12.8,7.0,40.5,pool,obliged quoter,no ratio,,
+EUR/CHF,10.0,150-600,round trip at customer trades,passive ladder,300,15.986,15.481,16.439,-94.8,-145.1,-53.1,pool,passive ladder,no ratio,,
+EUR/CHF,10.0,150-600,round trip at customer trades,pool,300,8.708,7.808,9.837,-1.9,-2.3,-1.5,,,,,
+EUR/CHF,10.0,0-600,"round trip, 2 units",obliged quoter,300,9.742,9.408,10.027,6742.8,6612.1,6929.5,pool,obliged quoter,1.396,1.318,1.457
+EUR/CHF,10.0,0-600,"round trip, 2 units",passive ladder,300,10.566,10.326,10.761,6169.8,6042.7,6297.7,pool,passive ladder,1.654,1.564,1.727
+EUR/CHF,10.0,0-600,"round trip, 2 units",pool,300,7.4,7.07,7.837,7147.8,7102.4,7198.2,,,,,
+EUR/CHF,10.0,0-600,"round trip, 20 units",obliged quoter,300,10.977,10.565,11.283,6742.8,6612.1,6929.5,pool,obliged quoter,1.524,1.445,1.611
+EUR/CHF,10.0,0-600,"round trip, 20 units",passive ladder,300,14.998,14.602,15.248,6169.8,6042.7,6297.7,pool,passive ladder,2.276,2.168,2.404
+EUR/CHF,10.0,0-600,"round trip, 20 units",pool,300,7.636,7.183,8.024,7147.8,7102.4,7198.2,,,,,
+EUR/CHF,10.0,0-600,latent price,obliged quoter,300,73.268,70.083,78.321,6742.8,6612.1,6929.5,pool,obliged quoter,4.901,3.482,6.812
+EUR/CHF,10.0,0-600,latent price,passive ladder,300,62.046,57.91,66.95,6169.8,6042.7,6297.7,pool,passive ladder,4.536,3.25,6.242
+EUR/CHF,10.0,0-600,latent price,pool,300,15.846,11.021,22.616,7147.8,7102.4,7198.2,,,,,
+EUR/CHF,10.0,0-600,"round trip, 2 units, filled",obliged quoter,300,9.661,9.303,9.901,6742.8,6612.1,6929.5,pool,obliged quoter,1.383,1.303,1.446
+EUR/CHF,10.0,0-600,"round trip, 2 units, filled",passive ladder,300,10.546,10.326,10.781,6169.8,6042.7,6297.7,pool,passive ladder,1.65,1.562,1.726
+EUR/CHF,10.0,0-600,"round trip, 2 units, filled",pool,300,7.406,7.079,7.837,7147.8,7102.4,7198.2,,,,,
+EUR/CHF,10.0,0-600,"round trip, 20 units, filled",obliged quoter,300,10.069,9.464,10.406,6742.8,6612.1,6929.5,pool,obliged quoter,1.395,1.318,1.487
+EUR/CHF,10.0,0-600,"round trip, 20 units, filled",passive ladder,300,15.028,14.634,15.265,6169.8,6042.7,6297.7,pool,passive ladder,2.275,2.173,2.405
+EUR/CHF,10.0,0-600,"round trip, 20 units, filled",pool,300,7.651,7.196,7.991,7147.8,7102.4,7198.2,,,,,
+EUR/CHF,10.0,0-600,own book mid,obliged quoter,300,5.75,5.551,6.062,6742.8,6612.1,6929.5,pool,obliged quoter,1.65,1.558,1.888
+EUR/CHF,10.0,0-600,own book mid,passive ladder,300,6.142,5.905,6.439,6169.8,6042.7,6297.7,pool,passive ladder,1.927,1.818,2.2
+EUR/CHF,10.0,0-600,own book mid,pool,300,3.693,3.198,3.903,7147.8,7102.4,7198.2,,,,,
+EUR/CHF,10.0,0-600,round trip at customer trades,obliged quoter,300,8.736,8.497,9.149,6742.8,6612.1,6929.5,pool,obliged quoter,0.753,0.722,0.785
+EUR/CHF,10.0,0-600,round trip at customer trades,passive ladder,300,8.866,8.611,9.148,6169.8,6042.7,6297.7,pool,passive ladder,0.836,0.802,0.867
+EUR/CHF,10.0,0-600,round trip at customer trades,pool,300,12.291,11.998,12.641,7147.8,7102.4,7198.2,,,,,
