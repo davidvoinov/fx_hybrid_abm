@@ -21,7 +21,8 @@ sys.path.insert(0, ROOT)
 from main import (build_parser, _apply_preset_defaults, _resolve_main_routing,
                   _auto_stress_around_shock, _seed_all, build_sim)
 from tools.robustness.facility_arms import (ARM_CAPITAL, ARM_SPREAD_BPS,
-                                            OUTCOME_SIZE, PRESET, WINDOW)
+                                            OUTCOME_SIZE, PRESET, WINDOW,
+                                            _interval)
 from tools.robustness.signatures import measurement_signature, model_signature
 
 N_ITER = 1000
@@ -190,7 +191,51 @@ def _cascade(task):
         value = _executable(sim, OUTCOME_SIZE)
         if np.isfinite(value):
             peak = max(peak, value)
-    return {'severity': severity, 'gain': gain, 'peak': float(peak)}
+    return {'severity': severity, 'gain': gain, 'seed': seed,
+            'peak': float(peak)}
+
+
+def _cascade_effect(cascade, seeds):
+    """The channel's effect at each severity, read on paired seeds.
+
+    The figure drew the median peak with the channel on and the median with it
+    off, and the gap between two medians is not the effect the paired design
+    measures. The effect is the difference on each seed, and its interval is
+    the bootstrap over whole seeds every other effect in the paper carries.
+    """
+    out = {}
+    for severity in SEVERITY_GRID:
+        peaks = {gain: {r['seed']: r['peak'] for r in cascade
+                        if r['severity'] == severity and r['gain'] == gain}
+                 for gain in (0.0, 4.0)}
+        diff = [peaks[4.0][s] - peaks[0.0][s] for s in seeds
+                if s in peaks[4.0] and s in peaks[0.0]]
+        mean, low, high = _interval(diff)
+        out[str(severity)] = {'mean': mean, 'ci': [low, high],
+                              'median': float(np.median(diff)),
+                              'n': len(diff)}
+    return out
+
+
+def _provider_exits(provider):
+    """How many providers leave inside the window, which a median cannot show.
+
+    The population is small, and the median of its count moves only once more
+    than half the seeds have lost a provider. The mean count and the share of
+    seeds with a departure carry what the median drops.
+    """
+    opened = np.array([rows[0]['open'] for rows in provider], dtype=float)
+    closed = np.array([rows[-1]['open'] for rows in provider], dtype=float)
+    exits = opened - closed
+    return {
+        'open_mean': np.mean(np.array([[r['open'] for r in rows]
+                                       for rows in provider], dtype=float),
+                             axis=0).tolist(),
+        'exits_mean': float(np.mean(exits)),
+        'share_of_seeds_with_exit': float(np.mean(exits > 0)),
+        'share_of_providers_exiting': float(np.sum(exits) / np.sum(opened)),
+        'providers_at_shock': float(np.mean(opened)),
+    }
 
 
 def main(argv=None):
@@ -220,6 +265,7 @@ def main(argv=None):
             key: np.nanmedian(np.array([[r[key] for r in rows_] for rows_ in provider],
                                        dtype=float), axis=0).tolist()
             for key in ('reserves', 'wallets', 'open', 'cost')}
+        report['provider_exits'] = _provider_exits(provider)
 
         curves = pool.map(_size_curve, seeds, chunksize=2)
         report['size_curve'] = {
@@ -245,6 +291,7 @@ def main(argv=None):
                  if r['severity'] == v and r['gain'] == g]))
                 for g in (0.0, 4.0)}
             for v in SEVERITY_GRID}
+        report['cascade_effect'] = _cascade_effect(cascade, seeds)
         report['severity_grid'] = list(SEVERITY_GRID)
 
     digest = model_signature()
@@ -253,7 +300,8 @@ def main(argv=None):
         'seeds': args.seeds, 'simulation_model_signature': digest,
         'measurement_signature': measurement_signature(
             'figure_data', digest,
-            functions=(_path, _providers, _size_curve, _frontier, _cascade),
+            functions=(_path, _providers, _size_curve, _frontier, _cascade,
+                       _cascade_effect, _provider_exits),
             constants=(PRESET, N_ITER, WINDOW, SIZE_GRID, FEE_GRID,
                        SEVERITY_GRID, AVAILABILITY_SIZES)),
     }
