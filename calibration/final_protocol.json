@@ -215,8 +215,8 @@
       "seed_start": 40042,
       "seed_count": 300,
       "n_iter": 1000,
-      "status": "unopened",
-      "status_note": "Moved from 30042, which the acceptance of the book has spent. No run of the model has used the seeds 40042 to 40341."
+      "status": "completed_and_consumed_2026_12_26",
+      "status_note": "Run on 25 and 26 December 2026 on the seeds 40042 to 40341, once, after the model and the outcome measures were fixed. The block is spent."
     },
     "development_robustness_panel": {
       "seed_start": 42,
