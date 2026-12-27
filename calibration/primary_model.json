@@ -1,7 +1,7 @@
 {
   "model_name": "eurchf_fx_micromarket",
   "version": "2026-09-04-eurchf",
-  "notes": "Branch calibration for EUR/CHF. Three quantities differ from the primary pair and no equation does: the quoting increment, the annual volatility of the latent price and the overnight cost of committed capital. Every other default is carried over from the EUR/USD fit, which is the sense in which this is a branch and not a second model.",
+  "notes": "Branch calibration for EUR/CHF. No equation differs from the primary pair. The settings that differ are the quoting increment, the volatility of the latent price, the cost of committed capital, the number of fast providers and the time they are absent, the dealer thresholds, the matched price of the order book arms and the episode. Every other default is carried over from the EUR/USD fit.",
   "pair_class": "EUR/CHF major ECN-style FX market, EBS Market the primary venue",
   "session_scope": "Normal and stress sessions with event windows; no full Asia/London/New York intraday decomposition yet.",
   "fit_date": "2026-09-04",

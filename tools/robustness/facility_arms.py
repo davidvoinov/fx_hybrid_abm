@@ -35,11 +35,9 @@ and varies only where its capital came from.
 
 Price. The obliged quoter shows one spread at every size while the pool's
 cost is convex in size, so a match at a single size is cheap at every other
-one. The declared spread is the pool's round trip cost weighted by the
-realised distribution of customer trade sizes over the crisis window, 3.469
-basis points on the same development seeds. Matching at the median size alone
-would have set it at 5.4, and the previous default of 12 was matched to a fee
-of five basis points that the calibration no longer carries.
+one. The declared spread is the pool's round trip cost at the outcome size
+over the 200 periods before the shock, 2.3019 basis points as the mean of
+twenty development seeds. The EUR/USD branch uses the same rule.
 
 Neither number is fitted to any outcome below. Both are read off the reserve
 arm before the comparison is run.
