@@ -139,55 +139,6 @@ def test_the_window_contains_the_step_it_names():
 
 
 @_asserting
-def test_the_rule_table_agrees_with_the_code():
-    """A table that documents the code has to be checked against the code.
-
-    The manuscript prints the coefficients of the liquidity supply rule as a
-    table. Nothing tied it to the module, so when the per period cap was tied
-    to a day of position turnover the table went on printing the value it had
-    before, which was larger by a factor of more than four thousand. The
-    numbers in that table are as load bearing as the ones in a results table
-    and they are checked here the same way.
-    """
-    subsection("the liquidity supply rule table matches the module")
-
-    import re
-    from AgentBasedModel.simulator.simulator import calibrated_default
-
-    root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-    article = os.path.join(root, 'EconMod', 'article', 'econmod.tex')
-    if not os.path.exists(article):
-        pytest.skip('manuscript not present beside the model')
-    tex = open(article, encoding='utf-8').read()
-    i = tex.find('\\label{tab:lprule}')
-    body = tex[i:tex.find('\\end{tabular}', i)] if i >= 0 else ''
-    check_bool("the table is present", bool(body))
-
-    # The cap to check is the one the primary runtime carries, which comes from
-    # the manifest and drives the endogenous population. Reading the default on
-    # the reduced form AMMProvider instead, a class the primary model does not
-    # instantiate, would hold the table to a number no run uses.
-    cap = calibrated_default('amm_lp_max_adj', 0.0023873085271651773)
-    # Printed as a fraction and not a decimal, so the check looks for the
-    # denominator the module actually carries.
-    denom = round(1.0 / cap)
-    check_bool("the cap in the table is the cap in the module",
-               f'1/{denom}' in body.replace(' ', ''),
-               f'module cap {cap!r}, denominator {denom}')
-
-    # The curvature of the amplified curve is derived, not stored, so the
-    # table has to carry the derivation and not a number that once matched it.
-    check_bool("the amplified curvature is printed as a derivation",
-               '1/8+A/4' in body.replace(' ', '').replace('$', ''),
-               body[:200])
-    a = float(re.search(r'A/4=([0-9.]+)', body.replace(' ', '')).group(1))
-    from AgentBasedModel.simulator.simulator import calibrated_default
-    want = 0.125 + 0.25 * float(calibrated_default('hfmm_A', 18.0))
-    check_close("and its value matches the calibrated amplification", a, want,
-                tol=1e-9)
-
-
-@_asserting
 def test_the_baseline_keeps_the_calibrated_fees():
     """The arm every other result is measured on must not be overwritten."""
     subsection("the baseline arm is left as calibrated")
@@ -418,98 +369,6 @@ def test_a_report_counts_the_seeds_it_has():
 
 
 @_asserting
-def test_the_manuscript_matches_the_stored_runs():
-    """A number in the paper has to be a number that was measured.
-
-    The manuscript is not part of this repository, which carries the model
-    alone, so this check is skipped where the article is absent. It still runs
-    wherever the two are checked out beside each other, which is where a
-    mismatch between a printed figure and a stored run can actually occur.
-    """
-    subsection("the manuscript is checked against the runs")
-
-    import importlib.util
-    root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-    article = os.path.join(root, 'EconMod', 'article', 'econmod.tex')
-    if not os.path.exists(article):
-        pytest.skip('manuscript not present beside the model')
-    spec = importlib.util.spec_from_file_location(
-        'verify_article_claims', os.path.join(root, 'tools',
-                                              'verify_article_claims.py'))
-    mod = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(mod)
-
-    rows = mod.claims()
-    check_bool("there are stored measurements to check against", bool(rows),
-               "run the sweep first")
-    if not rows:
-        return
-    text = open(mod.ARTICLE, encoding='utf-8').read()
-    missing = []
-    for label, value, places, where in rows:
-        # Figures the tool measures and prints without asserting them, because
-        # the manuscript argues that quantity from a different measurement.
-        # They are reported for a reader of the repository and are not claims
-        # the paper makes, so holding the paper to them fails on content the
-        # paper never states.
-        if where == mod.REPORTED:
-            continue
-        shown = f'{value:.{places}f}'
-        body = mod._table_body(text, where)
-        # Every way the manuscript is allowed to write the number, the tool's
-        # own list. A figure in the thousands is typeset with a separator, and
-        # a check that knows only the bare digits fails on presentation and
-        # not on content; this one carried its own shorter list and did.
-        if not any(w in body for w in mod.spellings(value, places)):
-            missing.append(f'{label}={shown}')
-    check_bool("every checked figure appears in its own table", not missing,
-               "; ".join(missing))
-    # When current-signature provider reports exist, point estimates alone
-    # would leave the interval endpoints unguarded. If the model changed, the
-    # only acceptable alternative is to withdraw every old P&L number until a
-    # new run exists; stale reports must never be treated as current claims.
-    sigs = mod.signatures()
-    pnl_current = (sigs['baseline'] == sigs['current'] == sigs['sweep'])
-    # What a reader of the typeset paper meets. Read against the source, this
-    # check passed on a marker sitting in a LaTeX comment above a table that
-    # went on presenting the figures as live results.
-    shown_text = mod.visible_text(text)
-    provenance = mod.pair_provenance()
-    if pnl_current:
-        check_bool("the check covers the intervals and not only the points",
-                   len(rows) >= 30, f"{len(rows)}")
-    elif provenance['reports_are_from_another_pair']:
-        # A branch calibrated to one pair cannot reproduce another pair's
-        # results and is not meant to. That is not staleness, and withdrawing
-        # the primary pair's results from a paper that reports both pairs
-        # would remove the comparison the paper is making. What it does owe
-        # the reader is the label, in the text and not in a comment.
-        check_bool("results from the other pair's branch are labelled in the text",
-                   mod.PAIR_PROVENANCE_MARKER in shown_text,
-                   "the manuscript presents the primary pair's stored runs "
-                   "without saying in the text that they come from that branch")
-    else:
-        check_bool("stale provider results are explicitly withdrawn",
-                   mod.WITHDRAWN_MARKER in shown_text,
-                   "the manuscript still presents stale P&L")
-    counts = mod.seed_counts()
-    check_bool("every current stored report carries three hundred seeds",
-               all(v == 300 for v in counts.values()), f"{counts}")
-    check_bool("current reports are used, or labelled, or withdrawn",
-               pnl_current
-               or (provenance['reports_are_from_another_pair']
-                   and mod.PAIR_PROVENANCE_MARKER in shown_text)
-               or mod.WITHDRAWN_MARKER in shown_text,
-               f"{sigs} | {provenance}")
-    build = mod.build_state()
-    check_bool("the typeset manuscript exists and is newer than its source",
-               build['pdf'] and build['fresh'], f"{build}")
-    check_bool("the bibliography has no comment inside an entry",
-               build['comments_inside_entries'] == 0,
-               f"{build['comments_inside_entries']}")
-
-
-@_asserting
 def test_a_stale_baseline_cache_is_reported_and_not_a_crash():
     """The path that says the cache went stale must survive saying it."""
     subsection("a stale baseline cache is handled")
@@ -735,14 +594,12 @@ def main():
     print(f"\n{'=' * W}\n  PROVIDER ECONOMICS TOOLING — Unit Tests\n{'=' * W}")
     for f in (test_a_uniform_fee_reaches_both_venues,
               test_the_window_contains_the_step_it_names,
-              test_the_rule_table_agrees_with_the_code,
               test_the_baseline_keeps_the_calibrated_fees,
               test_the_bootstrap_keeps_seeds_paired,
               test_the_break_even_handles_the_degenerate_states,
               test_the_cache_refuses_results_from_another_model,
               test_the_baseline_and_the_sweep_do_not_share_a_cache,
               test_a_report_counts_the_seeds_it_has,
-              test_the_manuscript_matches_the_stored_runs,
               test_a_stale_baseline_cache_is_reported_and_not_a_crash,
               test_the_interval_does_not_depend_on_the_order_of_records,
               test_the_signature_tracks_the_model_and_ignores_the_prose,

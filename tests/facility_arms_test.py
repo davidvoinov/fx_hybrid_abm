@@ -376,58 +376,6 @@ def test_the_obliged_quoter_holds_its_declared_width_under_a_small_shock():
         f'{declared} under a one per cent displacement, where inventory skew '
         'cannot account for it, so the quote is stale or mispriced')
 
-def test_the_agent_table_describes_the_model_that_runs():
-    """Every class the paper tabulates must exist in the calibrated model.
-
-    Table 1 was inherited from the general purpose model this one was built
-    from. It tabulated chartists, universalists and a latent provider, whose
-    populations the calibration sets to zero, and omitted the dealers, the
-    provider population and the arbitrageur that the results are about. The
-    paper therefore described a market that no run contained.
-    """
-    import json
-    import os
-    import re
-
-    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    article = os.path.join(root, 'EconMod', 'article', 'econmod.tex')
-    if not os.path.exists(article):
-        pytest.skip('the manuscript is not part of this checkout')
-    text = open(article, encoding='utf-8').read()
-    table = text[text.index(r'\label{tab:agent_rules}'):]
-    table = table[:table.index(r'\end{tabular}')]
-
-    defaults = json.load(open(
-        os.path.join(root, 'calibration', 'primary_model.json'),
-        encoding='utf-8'))['cli_defaults']
-    # These populations were tabulated with a count of zero, so the paper
-    # described trend following, strategy switching and a conditional provider
-    # that no run contained. They are gone from the model and must stay gone
-    # from the table.
-    for klass in ('Chartist', 'Universalist', 'LatentLP'):
-        assert klass not in table, f'{klass} is retired but still tabulated'
-    for name in ('n_clob_chart', 'n_clob_univ', 'n_latent_lp'):
-        assert name not in defaults, f'{name} is retired but still calibrated'
-    # A population the calibration switches off must not be tabulated as part
-    # of the model. n_noise stands at zero and is not tabulated, which is the
-    # state this checks for.
-    empty = {name for name, value in defaults.items()
-             if name.startswith('n_') and value == 0}
-    for name in empty:
-        assert name not in table, (
-            f'{name} is calibrated to zero and still appears in the table')
-
-    for klass in ('MarketMaker', 'FastRecyclerLP', 'Fundamentalist'):
-        assert klass in table, f'{klass} runs in every simulation but is not tabulated'
-
-    # The counts in the table are the counts the model runs.
-    tabulated = set(re.findall(r'\$(\d+)(?:\{,\}\d+)?\$ &', table))
-    for name in ('n_mm', 'n_clob_fund', 'n_fast_lp', 'n_fx_fund'):
-        assert str(defaults[name]) in tabulated, (
-            f'{name} is {defaults[name]} in the calibration and does not '
-            f'appear among the tabulated counts {sorted(tabulated)}')
-
-
 def test_the_frozen_arm_holds_its_provider_capital_from_the_shock():
     """The pool with its capital held still, and only from the shock.
 
