@@ -23,7 +23,7 @@ import numpy as np
 from matplotlib.ticker import FuncFormatter, LogLocator, MaxNLocator, NullLocator
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-FIGURES = os.path.join(ROOT, 'EconMod', 'figures')
+FIGURES = os.path.join(ROOT, 'output', 'figures')
 
 ARM_LABEL = {
     'none': 'Dealer only',

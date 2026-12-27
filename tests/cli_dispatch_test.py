@@ -55,7 +55,7 @@ def test_figures_reports_a_partial_set_as_a_failure(monkeypatch, capsys):
     from AgentBasedModel.visualization import paper_figures
 
     monkeypatch.setattr(paper_figures, 'draw_all',
-                        lambda: ['EconMod/figures/one.pdf'])
+                        lambda: ['output/figures/one.pdf'])
     assert entry.main(['figures']) == 1
     assert 'were not drawn' in capsys.readouterr().err
 
