@@ -131,4 +131,5 @@ value changes the signature, and a new acceptance run is then needed.
 | `AgentBasedModel/` | the model: agents, venues, environment, simulator, metrics, plots |
 | `calibration/` | calibrated values, targets, the acceptance protocol and its runner |
 | `tools/robustness/` | the runners behind the commands and the robustness checks |
+| `replication/` | the runs of the paper and their full result tables, with a guide in its README |
 | `tests/` | the test suite and the regression baseline |

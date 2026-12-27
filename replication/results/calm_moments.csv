@@ -1,0 +1,65 @@
+pair,moment,published,market,seeds,mean,low95,high95
+EUR/USD,"Amount at the best bid, base units (mean)",USD 7.19 million,none,100,3.37393,3.2518,3.49606
+EUR/USD,"Amount at the best bid, base units (mean)",USD 7.19 million,reserve,100,3.45743,3.32567,3.58918
+EUR/USD,"Amount at the best bid, base units (median)",,none,100,2.15,2.07966,2.22034
+EUR/USD,"Amount at the best bid, base units (median)",,reserve,100,2.2,2.1076,2.2924
+EUR/USD,"Impact of net flow over one minute, bps per unit","0.055 (Berger et al.), 0.0243 (Hasbrouck and Levich)",none,100,0.00199576,0.00154301,0.0024485
+EUR/USD,"Impact of net flow over one minute, bps per unit","0.055 (Berger et al.), 0.0243 (Hasbrouck and Levich)",reserve,100,0.00166716,0.00124426,0.00209007
+EUR/USD,R squared of that regression,,none,100,0.0432091,0.0341198,0.0522984
+EUR/USD,R squared of that regression,,reserve,100,0.0362742,0.0280156,0.0445328
+EUR/USD,"Permanent impact of one unit, bps",about 0.1 (Chaboud et al.),none,100,0.00225736,0.00191687,0.00259785
+EUR/USD,"Permanent impact of one unit, bps",about 0.1 (Chaboud et al.),reserve,100,0.00215366,0.0018603,0.00244702
+EUR/USD,"Order flow autocorrelation, one minute",0.196 (Berger et al.),none,100,0.00781948,-0.0160816,0.0317206
+EUR/USD,"Order flow autocorrelation, one minute",0.196 (Berger et al.),reserve,100,0.00982501,-0.0144996,0.0341497
+EUR/USD,"Order flow autocorrelation, one second",,none,100,0.00436958,0.00142061,0.00731855
+EUR/USD,"Order flow autocorrelation, one second",,reserve,100,0.00302784,0.000241936,0.00581375
+EUR/USD,"Order sign autocorrelation, trade to trade",,none,100,0.0521809,0.0428198,0.061542
+EUR/USD,"Order sign autocorrelation, trade to trade",,reserve,100,0.0595209,0.0477766,0.0712653
+EUR/USD,"Return autocorrelation, one second",,none,100,-0.370507,-0.378318,-0.362695
+EUR/USD,"Return autocorrelation, one second",,reserve,100,-0.383615,-0.391611,-0.37562
+EUR/USD,"Return autocorrelation, one minute",,none,100,-0.414666,-0.436989,-0.392343
+EUR/USD,"Return autocorrelation, one minute",,reserve,100,-0.438302,-0.457012,-0.419592
+EUR/USD,"Quoted spread, bps",,none,100,0.918092,0.912721,0.923463
+EUR/USD,"Quoted spread, bps",,reserve,100,0.912634,0.907622,0.917645
+EUR/USD,"Volatility of the mid over one minute, bps",,none,100,0.30714,0.291668,0.322612
+EUR/USD,"Volatility of the mid over one minute, bps",,reserve,100,0.290544,0.278468,0.302621
+EUR/USD,"Volatility of the latent price over one minute, bps",,none,100,0.375769,0.367545,0.383992
+EUR/USD,"Volatility of the latent price over one minute, bps",,reserve,100,0.375769,0.367545,0.383992
+EUR/USD,"Volatility of the latent price over one second, bps",,none,100,0.132558,0.132235,0.132882
+EUR/USD,"Volatility of the latent price over one second, bps",,reserve,100,0.132558,0.132235,0.132882
+EUR/USD,"Volume traded, units a second",,none,100,0.477633,0.467162,0.488105
+EUR/USD,"Volume traded, units a second",,reserve,100,0.387664,0.377989,0.397339
+EUR/USD,"Volume over a full day, EUR billion","below 77, all pairs (EBS)",none,100,41.2675,40.3628,42.1723
+EUR/USD,"Volume over a full day, EUR billion","below 77, all pairs (EBS)",reserve,100,33.4942,32.6582,34.3301
+EUR/CHF,"Amount at the best bid, base units (mean)",USD 4.38 million,none,100,3.81067,3.72094,3.9004
+EUR/CHF,"Amount at the best bid, base units (mean)",USD 4.38 million,reserve,100,4.11946,4.01321,4.2257
+EUR/CHF,"Amount at the best bid, base units (median)",,none,100,2.125,2.0606,2.1894
+EUR/CHF,"Amount at the best bid, base units (median)",,reserve,100,2.35,2.23388,2.46612
+EUR/CHF,"Impact of net flow over one minute, bps per unit",0.0391 (Hasbrouck and Levich),none,100,0.00375098,0.00327758,0.00422438
+EUR/CHF,"Impact of net flow over one minute, bps per unit",0.0391 (Hasbrouck and Levich),reserve,100,0.00365273,0.00318629,0.00411916
+EUR/CHF,R squared of that regression,,none,100,0.087294,0.0731661,0.101422
+EUR/CHF,R squared of that regression,,reserve,100,0.0876391,0.073583,0.101695
+EUR/CHF,"Permanent impact of one unit, bps",,none,100,0.00415897,0.00386383,0.0044541
+EUR/CHF,"Permanent impact of one unit, bps",,reserve,100,0.00411476,0.00383052,0.004399
+EUR/CHF,"Order flow autocorrelation, one minute",,none,100,-0.012071,-0.0349194,0.0107773
+EUR/CHF,"Order flow autocorrelation, one minute",,reserve,100,-0.00802908,-0.0296923,0.0136342
+EUR/CHF,"Order flow autocorrelation, one second",,none,100,0.00363548,0.000563142,0.00670782
+EUR/CHF,"Order flow autocorrelation, one second",,reserve,100,0.0031017,0.00061366,0.00558974
+EUR/CHF,"Order sign autocorrelation, trade to trade",,none,100,0.0573226,0.0487304,0.0659147
+EUR/CHF,"Order sign autocorrelation, trade to trade",,reserve,100,0.0651185,0.0542703,0.0759666
+EUR/CHF,"Return autocorrelation, one second",,none,100,-0.329888,-0.33611,-0.323665
+EUR/CHF,"Return autocorrelation, one second",,reserve,100,-0.338863,-0.345591,-0.332135
+EUR/CHF,"Return autocorrelation, one minute",,none,100,-0.35348,-0.377483,-0.329477
+EUR/CHF,"Return autocorrelation, one minute",,reserve,100,-0.319606,-0.343659,-0.295553
+EUR/CHF,"Quoted spread, bps",,none,100,0.995367,0.974174,1.01656
+EUR/CHF,"Quoted spread, bps",,reserve,100,0.940831,0.922945,0.958716
+EUR/CHF,"Volatility of the mid over one minute, bps",,none,100,0.354022,0.336114,0.37193
+EUR/CHF,"Volatility of the mid over one minute, bps",,reserve,100,0.30544,0.290995,0.319884
+EUR/CHF,"Volatility of the latent price over one minute, bps",,none,100,0.210429,0.205824,0.215034
+EUR/CHF,"Volatility of the latent price over one minute, bps",,reserve,100,0.210429,0.205824,0.215034
+EUR/CHF,"Volatility of the latent price over one second, bps",,none,100,0.0742322,0.0740512,0.0744132
+EUR/CHF,"Volatility of the latent price over one second, bps",,reserve,100,0.0742322,0.0740512,0.0744132
+EUR/CHF,"Volume traded, units a second",,none,100,0.484856,0.474141,0.49557
+EUR/CHF,"Volume traded, units a second",,reserve,100,0.365197,0.355819,0.374576
+EUR/CHF,"Volume over a full day, EUR billion",,none,100,41.8915,40.9658,42.8172
+EUR/CHF,"Volume over a full day, EUR billion",,reserve,100,31.553,30.7427,32.3633

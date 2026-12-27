@@ -1,0 +1,88 @@
+EUR/USD 1.2 dealer_of_last_r rt2 cost by window 1.15 1.15 1.13 1.13 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.9 1.2 1.2 1.2 1.2 1.2 1.2 1.1 1.1 1.1 1.1 1.0
+EUR/USD 1.2 dealer_of_last_r rt20 cost by window 1.19 1.15 1.15 1.15 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.4 1.2 1.2 1.2 1.2 1.2 1.2 1.1 1.1 1.1 1.2 1.1
+     withdrawal median 0.30
+EUR/USD 1.2 none             rt2 cost by window 6.78 2.83 1.98 1.36 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.1 4.5 8.1 12.0 3.5 3.4 3.0 2.7 2.3 1.7 1.3 1.2
+EUR/USD 1.2 none             rt20 cost by window 13.90 10.89 9.00 6.11 | empty %  1 1 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 2.2 5.6 9.9 21.4 15.4 12.5 10.7 10.6 10.2 7.7 5.8 5.0
+     withdrawal median 0.68
+EUR/USD 1.2 passive_book     rt2 cost by window 1.27 1.15 1.08 1.10 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.3 1.2 1.3 1.3 1.2 1.2 1.2 1.1 1.0 1.1 1.1 1.0
+EUR/USD 1.2 passive_book     rt20 cost by window 1.38 1.36 1.33 1.32 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.5 1.3 1.4 1.4 1.4 1.4 1.4 1.3 1.3 1.3 1.3 1.3
+     withdrawal median 0.33
+EUR/USD 1.2 passive_book_ful rt2 cost by window 1.15 1.15 1.13 1.15 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.3 1.2 1.2 1.2 1.2 1.2 1.2 1.1 1.1 1.1 1.2 1.0
+EUR/USD 1.2 passive_book_ful rt20 cost by window 1.15 1.15 1.15 1.15 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.4 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.1 1.1 1.2 1.1
+     withdrawal median 0.27
+EUR/USD 1.2 reserve          rt2 cost by window 1.17 1.21 1.37 1.38 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.0 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.5 1.4 1.1
+EUR/USD 1.2 reserve          rt20 cost by window 2.71 3.08 5.05 7.65 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.9 2.6 2.7 2.8 2.8 2.9 3.0 3.1 3.4 7.4 7.9 6.9
+     exits by 150 median 0.0 mean 0.80 {'opening': 669171.6, 'loss': {'customer': 174.2, 'arbitrage': 383.3, 'unattributed': 0.0}, 'fees': {'customer': 2.6, 'arbitrage': 9.7}, 'change': {'trading': -174.2, 'arbitrage': -383.3, 'unattributed': -0.0, 'withdrawals': -240615.3, 'repricing': -4034.3}, 'deployed': 0.7}
+     exits by 600 median 4.0 mean 4.21 {'opening': 669171.6, 'loss': {'customer': 164.4, 'arbitrage': 394.0, 'unattributed': 0.0}, 'fees': {'customer': 3.2, 'arbitrage': 10.6}, 'change': {'trading': -164.4, 'arbitrage': -394.0, 'unattributed': -0.0, 'withdrawals': -627922.3, 'repricing': -4039.4}, 'deployed': 0.0}
+     withdrawal median 0.85
+EUR/USD 1.2 reserve_frozen   rt2 cost by window 1.16 1.16 1.16 1.14 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.0 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.1 1.1
+EUR/USD 1.2 reserve_frozen   rt20 cost by window 2.65 2.63 2.61 2.60 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.9 2.6 2.6 2.7 2.7 2.7 2.7 2.6 2.6 2.6 2.6 2.6
+     exits by 150 median 0.0 mean 0.00 {'opening': 669171.6, 'loss': {'customer': 180.2, 'arbitrage': 436.6, 'unattributed': 0.0}, 'fees': {'customer': 2.6, 'arbitrage': 11.0}, 'change': {'trading': -180.2, 'arbitrage': -436.6, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -4035.7}, 'deployed': 1.0}
+     exits by 600 median 0.0 mean 0.00 {'opening': 669171.6, 'loss': {'customer': 174.8, 'arbitrage': 437.9, 'unattributed': 0.0}, 'fees': {'customer': 4.0, 'arbitrage': 12.8}, 'change': {'trading': -174.8, 'arbitrage': -437.9, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -4040.5}, 'deployed': 1.0}
+     withdrawal median 0.85
+EUR/USD 14.4 dealer_of_last_r rt2 cost by window 13.17 1.17 1.17 1.17 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 14.1 11.3 14.3 13.3 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.1
+EUR/USD 14.4 dealer_of_last_r rt20 cost by window 16.20 82.90 297.51 285.13 | empty %  2 81 98 100 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 15.0 12.0 15.3 29.5 11.7 135.4 inf inf inf inf inf inf
+     withdrawal median 1.00
+EUR/USD 14.4 none             rt2 cost by window 4.69 2.92 2.18 1.59 | empty %  1 2 8 34 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 18.3 25.3 3.7 3.3 3.2 3.1 3.1 2.7 2.5 2.2 4.4 9.1
+EUR/USD 14.4 none             rt20 cost by window 21.11 18.03 32.46 nan | empty %  52 94 100 100 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 19.5 32.0 inf inf inf inf inf inf inf inf inf inf
+     withdrawal median 1.00
+EUR/USD 14.4 passive_book     rt2 cost by window 14.31 1.27 1.22 1.19 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 13.8 13.1 18.9 8.1 1.6 1.3 1.3 1.3 1.2 1.2 1.2 1.1
+EUR/USD 14.4 passive_book     rt20 cost by window 18.93 2.14 2.08 2.03 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 15.2 14.1 20.0 29.9 7.9 2.3 2.1 2.1 2.1 2.1 2.0 2.0
+     withdrawal median 1.00
+EUR/USD 14.4 passive_book_ful rt2 cost by window 8.97 2.76 1.17 1.17 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 11.8 10.4 8.2 9.4 7.5 6.5 4.9 2.7 1.2 1.2 1.2 1.2
+EUR/USD 14.4 passive_book_ful rt20 cost by window 9.29 3.24 1.17 1.17 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 12.5 10.7 8.5 9.6 8.0 6.9 5.0 2.7 1.2 1.2 1.2 1.2
+     withdrawal median 1.00
+EUR/USD 14.4 reserve          rt2 cost by window 1.17 1.19 1.43 1.73 | empty %  0 0 1 17 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.3 1.8 2.4 2.0
+EUR/USD 14.4 reserve          rt20 cost by window 2.77 2.94 5.15 16.06 | empty %  0 0 8 65 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 3.0 3.1 3.1 2.6 2.6 2.7 2.8 3.0 3.5 14.6 inf inf
+     exits by 150 median 0.0 mean 0.80 {'opening': 624792.9, 'loss': {'customer': 2568.4, 'arbitrage': 9563.2, 'unattributed': -0.0}, 'fees': {'customer': 2.5, 'arbitrage': 26.6}, 'change': {'trading': -2568.4, 'arbitrage': -9563.2, 'unattributed': 0.0, 'withdrawals': -220085.9, 'repricing': -48420.2}, 'deployed': 0.7}
+     exits by 600 median 5.0 mean 4.62 {'opening': 624792.9, 'loss': {'customer': 2556.3, 'arbitrage': 9572.8, 'unattributed': -0.0}, 'fees': {'customer': 3.3, 'arbitrage': 28.3}, 'change': {'trading': -2556.3, 'arbitrage': -9572.8, 'unattributed': 0.0, 'withdrawals': -602571.5, 'repricing': -48422.8}, 'deployed': 0.0}
+     withdrawal median 1.00
+EUR/USD 14.4 reserve_frozen   rt2 cost by window 1.16 1.15 1.15 1.15 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.1
+EUR/USD 14.4 reserve_frozen   rt20 cost by window 2.67 2.52 2.52 2.52 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 3.0 3.0 3.0 2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5 2.5
+     exits by 150 median 0.0 mean 0.00 {'opening': 624792.9, 'loss': {'customer': 2568.8, 'arbitrage': 9692.4, 'unattributed': 0.0}, 'fees': {'customer': 2.5, 'arbitrage': 27.6}, 'change': {'trading': -2568.8, 'arbitrage': -9692.4, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -48421.6}, 'deployed': 1.0}
+     exits by 600 median 0.0 mean 0.00 {'opening': 624792.9, 'loss': {'customer': 2564.9, 'arbitrage': 9698.1, 'unattributed': 0.0}, 'fees': {'customer': 4.1, 'arbitrage': 36.2}, 'change': {'trading': -2564.9, 'arbitrage': -9698.1, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -48428.7}, 'deployed': 1.0}
+     withdrawal median 1.00
+EUR/CHF 1.2 dealer_of_last_r rt2 cost by window 1.18 1.14 1.12 1.12 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.8 1.2 1.2 1.2 1.2 1.1 1.1 1.1 1.1 1.1 1.1 1.1
+EUR/CHF 1.2 dealer_of_last_r rt20 cost by window 1.18 1.14 1.14 1.14 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.3 2.2 1.2 1.2 1.2 1.1 1.1 1.1 1.1 1.1 1.1 1.1
+     withdrawal median 0.00
+EUR/CHF 1.2 none             rt2 cost by window 8.81 2.51 0.97 0.97 | empty %  0 1 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.9 4.2 6.4 12.3 11.6 8.8 5.8 1.5 1.2 0.9 0.9 1.1
+EUR/CHF 1.2 none             rt20 cost by window 10.73 4.84 2.29 2.06 | empty %  1 6 2 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 2.2 4.9 7.8 16.4 15.7 11.9 9.0 3.4 3.2 2.1 2.0 2.2
+     withdrawal median 0.00
+EUR/CHF 1.2 passive_book     rt2 cost by window 1.22 1.14 1.03 1.10 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.3 0.9 1.2 1.2 1.2 1.2 1.2 1.1 1.0 1.1 1.1 1.1
+EUR/CHF 1.2 passive_book     rt20 cost by window 1.31 1.29 1.26 1.26 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.5 1.2 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.3 1.2
+     withdrawal median 0.00
+EUR/CHF 1.2 passive_book_ful rt2 cost by window 1.14 1.14 1.12 1.14 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.3 1.1 1.2 1.2 1.2 1.1 1.1 1.1 1.1 1.1 1.1 1.0
+EUR/CHF 1.2 passive_book_ful rt20 cost by window 1.14 1.14 1.14 1.14 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.4 1.1 1.2 1.2 1.2 1.1 1.1 1.1 1.1 1.1 1.1 1.1
+     withdrawal median 0.00
+EUR/CHF 1.2 reserve          rt2 cost by window 1.15 1.19 1.20 0.95 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.8 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.0 0.9 1.1
+EUR/CHF 1.2 reserve          rt20 cost by window 2.54 2.87 2.80 2.03 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.8 2.5 2.5 2.6 2.6 2.7 2.8 3.0 3.3 2.3 2.0 2.1
+     exits by 150 median 0.0 mean 0.10 {'opening': 734865.6, 'loss': {'customer': 239.9, 'arbitrage': 189.4, 'unattributed': 0.0}, 'fees': {'customer': 3.4, 'arbitrage': 3.3}, 'change': {'trading': -239.9, 'arbitrage': -189.4, 'unattributed': -0.0, 'withdrawals': -221982.2, 'repricing': -4431.4}, 'deployed': 0.8}
+     exits by 600 median 5.0 mean 4.93 {'opening': 734865.6, 'loss': {'customer': 240.3, 'arbitrage': 284.1, 'unattributed': 0.0}, 'fees': {'customer': 3.7, 'arbitrage': 6.9}, 'change': {'trading': -240.3, 'arbitrage': -284.1, 'unattributed': -0.0, 'withdrawals': -732694.5, 'repricing': -4434.1}, 'deployed': 0.0}
+     withdrawal median 0.00
+EUR/CHF 1.2 reserve_frozen   rt2 cost by window 1.15 1.16 1.12 0.93 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 0.8 1.1 1.1 1.1 1.2 1.2 1.2 1.2 1.2 1.0 0.9 1.1
+EUR/CHF 1.2 reserve_frozen   rt20 cost by window 2.49 2.59 2.38 2.03 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.8 2.5 2.5 2.5 2.5 2.6 2.6 2.6 2.7 2.0 2.0 2.0
+     exits by 150 median 0.0 mean 0.00 {'opening': 734865.6, 'loss': {'customer': 239.6, 'arbitrage': 220.6, 'unattributed': 0.0}, 'fees': {'customer': 3.5, 'arbitrage': 3.7}, 'change': {'trading': -239.6, 'arbitrage': -220.6, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -4431.7}, 'deployed': 1.1}
+     exits by 600 median 0.0 mean 0.00 {'opening': 734865.6, 'loss': {'customer': 238.3, 'arbitrage': 422.1, 'unattributed': 0.0}, 'fees': {'customer': 4.2, 'arbitrage': 12.0}, 'change': {'trading': -238.3, 'arbitrage': -422.1, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -4430.6}, 'deployed': 1.1}
+     withdrawal median 0.00
+EUR/CHF 14.4 dealer_of_last_r rt2 cost by window 8.41 2.50 1.17 1.12 | empty %  0 1 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 14.2 10.4 10.4 5.1 3.9 2.2 2.3 2.7 2.9 1.1 1.1 1.0
+EUR/CHF 14.4 dealer_of_last_r rt20 cost by window 9.59 5.72 6.47 3.16 | empty %  0 4 3 1 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 14.9 10.9 11.2 7.3 5.5 4.2 4.3 7.2 8.8 4.3 3.1 2.8
+     withdrawal median 0.60
+EUR/CHF 14.4 none             rt2 cost by window 21.01 7.22 9.37 14.07 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 17.7 17.3 19.5 28.7 13.6 9.4 9.4 5.5 7.9 11.3 14.2 14.5
+EUR/CHF 14.4 none             rt20 cost by window 22.91 10.65 15.50 20.12 | empty %  1 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 18.7 18.0 20.2 39.9 16.3 13.0 12.8 9.0 11.6 19.8 20.2 19.9
+     withdrawal median 0.73
+EUR/CHF 14.4 passive_book     rt2 cost by window 10.02 0.49 0.61 1.12 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 12.5 10.6 13.0 8.1 4.6 1.1 0.6 0.4 0.4 1.1 1.1 1.0
+EUR/CHF 14.4 passive_book     rt20 cost by window 11.97 1.99 1.89 1.53 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 13.3 11.4 14.4 10.3 6.7 2.3 1.7 1.8 2.1 1.7 1.6 1.4
+     withdrawal median 0.48
+EUR/CHF 14.4 passive_book_ful rt2 cost by window 6.98 0.49 0.39 1.02 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 12.2 10.0 8.9 4.4 3.8 1.5 0.9 0.4 0.4 0.4 1.0 1.1
+EUR/CHF 14.4 passive_book_ful rt20 cost by window 7.68 2.01 1.78 1.17 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 12.2 10.5 9.1 5.2 4.9 2.7 2.5 1.9 1.9 1.5 1.2 1.2
+     withdrawal median 0.34
+EUR/CHF 14.4 reserve          rt2 cost by window 1.18 1.18 1.33 3.96 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.2 1.7 6.5 8.0
+EUR/CHF 14.4 reserve          rt20 cost by window 2.82 2.81 4.26 14.52 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 2.8 2.9 2.9 2.8 2.7 2.7 2.7 2.8 3.1 7.7 15.8 16.3
+     exits by 150 median 0.0 mean 0.10 {'opening': 686072.4, 'loss': {'customer': 1686.2, 'arbitrage': 9401.7, 'unattributed': -0.0}, 'fees': {'customer': 1.6, 'arbitrage': 84.4}, 'change': {'trading': -1686.2, 'arbitrage': -9401.7, 'unattributed': 0.0, 'withdrawals': -204182.9, 'repricing': -53206.3}, 'deployed': 0.8}
+     exits by 600 median 5.0 mean 4.70 {'opening': 686072.4, 'loss': {'customer': 1671.7, 'arbitrage': 9420.7, 'unattributed': -0.0}, 'fees': {'customer': 2.5, 'arbitrage': 86.8}, 'change': {'trading': -1671.7, 'arbitrage': -9420.7, 'unattributed': 0.0, 'withdrawals': -665780.1, 'repricing': -53210.0}, 'deployed': 0.0}
+     withdrawal median 0.73
+EUR/CHF 14.4 reserve_frozen   rt2 cost by window 1.18 1.15 1.14 1.14 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 1.2 1.2 1.2 1.2 1.2 1.2 1.1 1.1 1.1 1.1 1.1 1.1
+EUR/CHF 14.4 reserve_frozen   rt20 cost by window 2.75 2.47 2.44 2.44 | empty %  0 0 0 0 | median path at 1,5,10,20,30,40,60,100,150,300,450,599: 2.8 2.9 2.8 2.7 2.6 2.5 2.5 2.4 2.4 2.4 2.4 2.4
+     exits by 150 median 0.0 mean 0.00 {'opening': 686072.4, 'loss': {'customer': 1688.3, 'arbitrage': 9651.1, 'unattributed': 0.0}, 'fees': {'customer': 1.6, 'arbitrage': 91.9}, 'change': {'trading': -1688.3, 'arbitrage': -9651.1, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -53200.4}, 'deployed': 1.1}
+     exits by 600 median 0.0 mean 0.00 {'opening': 686072.4, 'loss': {'customer': 1686.1, 'arbitrage': 9677.5, 'unattributed': 0.0}, 'fees': {'customer': 3.4, 'arbitrage': 100.6}, 'change': {'trading': -1686.1, 'arbitrage': -9677.5, 'unattributed': -0.0, 'withdrawals': 0.0, 'repricing': -53202.1}, 'deployed': 1.1}
+     withdrawal median 0.73

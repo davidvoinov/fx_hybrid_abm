@@ -1,0 +1,36 @@
+
+## impact_chf.jsonl 1.2% window 0-600 seeds 300
+  pool_x0.125    loss 73 [72, 73]  saving 2: 0.73 [0.69, 0.76]  20: -0.36 [-0.44, -0.25]
+  pool_x0.25     loss 146 [146, 147]  saving 2: 0.88 [0.84, 0.91]  20: 0.05 [-0.05, 0.11]
+  pool_x0.5      loss 288 [283, 291]  saving 2: 0.98 [0.94, 1.04]  20: 0.70 [0.62, 0.75]
+  reserve        loss 543 [540, 550]  saving 2: 1.05 [1.01, 1.08]  20: 1.09 [1.03, 1.16]
+  ladder_d12     loss 57 [56, 59]  saving 2: 1.20 [1.15, 1.24]  20: 0.88 [0.82, 0.94]
+  ladder_d25     loss 343 [341, 346]  saving 2: 1.12 [1.08, 1.17]  20: 1.41 [1.34, 1.46]
+  ladder_d60     loss 513 [505, 519]  saving 2: 1.01 [0.97, 1.04]  20: 2.15 [2.10, 2.22]
+  passive_book   loss 564 [557, 569]  saving 2: 1.02 [1.00, 1.06]  20: 2.09 [2.03, 2.15]
+    rt2 pool_x0.125 pool minus ladder at equal loss -0.46 bp [-0.50, -0.42] ladder
+    rt2 pool_x0.25  pool minus ladder at equal loss -0.28 bp [-0.32, -0.25] ladder
+    rt2 pool_x0.5   pool minus ladder at equal loss -0.15 bp [-0.19, -0.10] ladder
+    rt2 reserve     pool minus ladder at equal loss 0.03 bp [-0.01, 0.05] level
+    rt20 pool_x0.125 pool minus ladder at equal loss -1.31 bp [-1.39, -1.21] ladder
+    rt20 pool_x0.25  pool minus ladder at equal loss -1.11 bp [-1.19, -1.04] ladder
+    rt20 pool_x0.5   pool minus ladder at equal loss -0.66 bp [-0.73, -0.60] ladder
+    rt20 reserve     pool minus ladder at equal loss -1.02 bp [-1.08, -0.97] ladder
+
+## impact_chf.jsonl 14.4% window 0-600 seeds 300
+  pool_x0.125    loss 1585 [1575, 1591]  saving 2: 5.80 [5.28, 6.18]  20: 1.80 [1.41, 2.15]
+  pool_x0.25     loss 3117 [3098, 3137]  saving 2: 7.04 [6.69, 7.44]  20: 3.74 [3.26, 4.28]
+  pool_x0.5      loss 5910 [5844, 5974]  saving 2: 7.57 [7.12, 8.01]  20: 6.06 [5.73, 6.52]
+  reserve        loss 10958 [10863, 11008]  saving 2: 7.49 [7.12, 7.82]  20: 8.09 [7.59, 8.40]
+  ladder_d12     loss 693 [686, 702]  saving 2: 9.79 [9.49, 10.23]  20: 10.88 [10.58, 11.27]
+  ladder_d25     loss 4875 [4805, 4927]  saving 2: 10.05 [9.71, 10.44]  20: 14.40 [13.94, 14.86]
+  ladder_d60     loss 9656 [9531, 9790]  saving 2: 10.40 [10.02, 10.79]  20: 15.28 [14.79, 15.58]
+  passive_book   loss 9843 [9695, 9970]  saving 2: 10.32 [9.98, 10.72]  20: 15.11 [14.60, 15.39]
+    rt2 pool_x0.125 pool minus ladder at equal loss -4.10 bp [-4.54, -3.78] ladder
+    rt2 pool_x0.25  pool minus ladder at equal loss -2.95 bp [-3.36, -2.56] ladder
+    rt2 pool_x0.5   pool minus ladder at equal loss -2.58 bp [-3.04, -2.12] ladder
+    rt2 reserve outside the losses of the ladders
+    rt20 pool_x0.125 pool minus ladder at equal loss -10.57 bp [-10.99, -10.20] ladder
+    rt20 pool_x0.25  pool minus ladder at equal loss -9.85 bp [-10.27, -9.35] ladder
+    rt20 pool_x0.5   pool minus ladder at equal loss -8.59 bp [-8.90, -8.16] ladder
+    rt20 reserve outside the losses of the ladders

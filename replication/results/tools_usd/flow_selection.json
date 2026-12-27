@@ -1,0 +1,54 @@
+{
+  "calm": {
+    "facility": {
+      "mean": 1.0305450764266801,
+      "ci": [
+        0.9979124903235158,
+        1.064582567428558
+      ]
+    },
+    "book": {
+      "mean": 0.48498806014857254,
+      "ci": [
+        0.47029930260470465,
+        0.499939487297083
+      ]
+    },
+    "median_facility_fills": 6
+  },
+  "dash_for_cash_2020": {
+    "facility": {
+      "mean": -71.72809110933828,
+      "ci": [
+        -72.36260305111472,
+        -71.09393964856805
+      ]
+    },
+    "book": {
+      "mean": -85.31188569295331,
+      "ci": [
+        -86.18657301089654,
+        -84.46775510784195
+      ]
+    },
+    "median_facility_fills": 155
+  },
+  "crisis_less_calm": {
+    "mean": -72.80583286308723,
+    "ci": [
+      -73.44785837542507,
+      -72.18835170319316
+    ],
+    "n": 300
+  },
+  "provenance": {
+    "preset": "dash_for_cash_2020",
+    "n_iter": 1000,
+    "window": 150,
+    "horizon": 30,
+    "seed_start": 40042,
+    "seed_count": 300,
+    "simulation_model_signature": "7a8056b069825acb",
+    "measurement_signature": "24316c31fbcbc60e"
+  }
+}

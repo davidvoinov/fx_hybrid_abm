@@ -1,0 +1,568 @@
+pair,fall,window,measure,design,seeds,saving,low,high,loss,loss_low,loss_high,pool,against,ratio,low95,high95
+EUR/USD,14.4,0-150,"round trip, 2 units",obliged quoter,100,2.03,1.724,2.405,12196.2,12127.6,12291.2,pool,obliged quoter,0.363,0.317,0.419
+EUR/USD,14.4,0-150,"round trip, 2 units",passive ladder,100,1.95,1.539,2.344,11604.6,11416.7,11856.7,pool,passive ladder,0.367,0.296,0.429
+EUR/USD,14.4,0-150,"round trip, 2 units",pool,100,5.604,5.177,5.882,12228.8,11916.7,12489.4,,,,,
+EUR/USD,14.4,0-150,"round trip, 20 units",obliged quoter,100,51.111,23.882,63.239,12196.2,12127.6,12291.2,pool,obliged quoter,0.825,0.524,0.874
+EUR/USD,14.4,0-150,"round trip, 20 units",passive ladder,100,49.421,27.042,61.56,11604.6,11416.7,11856.7,pool,passive ladder,0.839,0.603,0.91
+EUR/USD,14.4,0-150,"round trip, 20 units",pool,100,62.104,46.28,72.0,12228.8,11916.7,12489.4,,,,,
+EUR/USD,14.4,0-150,latent price,obliged quoter,100,107.865,88.001,126.675,12196.2,12127.6,12291.2,pool,obliged quoter,1.24,0.922,1.535
+EUR/USD,14.4,0-150,latent price,passive ladder,100,68.222,44.291,87.419,11604.6,11416.7,11856.7,pool,passive ladder,0.824,0.532,1.107
+EUR/USD,14.4,0-150,latent price,pool,100,87.206,70.688,113.522,12228.8,11916.7,12489.4,,,,,
+EUR/USD,14.4,0-150,"round trip, 2 units, filled",obliged quoter,100,2.581,2.068,3.562,12196.2,12127.6,12291.2,pool,obliged quoter,0.406,0.339,0.523
+EUR/USD,14.4,0-150,"round trip, 2 units, filled",passive ladder,100,2.867,2.481,3.329,11604.6,11416.7,11856.7,pool,passive ladder,0.474,0.418,0.534
+EUR/USD,14.4,0-150,"round trip, 2 units, filled",pool,100,6.368,5.841,6.972,12228.8,11916.7,12489.4,,,,,
+EUR/USD,14.4,0-150,"round trip, 20 units, filled",obliged quoter,100,92.859,78.519,100.671,12196.2,12127.6,12291.2,pool,obliged quoter,0.246,0.214,0.298
+EUR/USD,14.4,0-150,"round trip, 20 units, filled",passive ladder,100,379.44,353.8,395.383,11604.6,11416.7,11856.7,pool,passive ladder,1.056,1.005,1.271
+EUR/USD,14.4,0-150,"round trip, 20 units, filled",pool,100,378.537,307.919,401.575,12228.8,11916.7,12489.4,,,,,
+EUR/USD,14.4,0-150,own book mid,obliged quoter,100,69.51,59.311,79.759,12196.2,12127.6,12291.2,pool,obliged quoter,0.748,0.643,0.831
+EUR/USD,14.4,0-150,own book mid,passive ladder,100,68.628,54.689,79.197,11604.6,11416.7,11856.7,pool,passive ladder,0.776,0.648,0.872
+EUR/USD,14.4,0-150,own book mid,pool,100,93.186,85.749,105.234,12228.8,11916.7,12489.4,,,,,
+EUR/USD,14.4,0-150,round trip at customer trades,obliged quoter,100,60.018,48.768,68.567,12196.2,12127.6,12291.2,pool,obliged quoter,0.873,0.832,0.9
+EUR/USD,14.4,0-150,round trip at customer trades,passive ladder,100,58.518,48.989,68.192,11604.6,11416.7,11856.7,pool,passive ladder,0.894,0.853,0.941
+EUR/USD,14.4,0-150,round trip at customer trades,pool,100,68.967,59.734,79.501,12228.8,11916.7,12489.4,,,,,
+EUR/USD,14.4,150-600,"round trip, 2 units",obliged quoter,100,2.266,1.944,2.648,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 2 units",passive ladder,100,2.263,1.92,2.652,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 2 units",pool,100,0.658,0.341,1.105,-1.9,-2.3,-1.4,,,,,
+EUR/USD,14.4,150-600,"round trip, 20 units",obliged quoter,100,nan,nan,nan,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 20 units",passive ladder,100,38.594,38.594,38.594,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 20 units",pool,100,36.931,36.931,36.931,-1.9,-2.3,-1.4,,,,,
+EUR/USD,14.4,150-600,latent price,obliged quoter,100,2.629,1.967,3.017,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4,150-600,latent price,passive ladder,100,2.683,2.102,3.226,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4,150-600,latent price,pool,100,1.392,0.88,2.359,-1.9,-2.3,-1.4,,,,,
+EUR/USD,14.4,150-600,"round trip, 2 units, filled",obliged quoter,100,8.997,7.938,10.385,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 2 units, filled",passive ladder,100,8.781,7.578,9.619,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 2 units, filled",pool,100,4.082,2.976,5.787,-1.9,-2.3,-1.4,,,,,
+EUR/USD,14.4,150-600,"round trip, 20 units, filled",obliged quoter,100,0.439,-0.946,23.163,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 20 units, filled",passive ladder,100,14.019,7.843,24.421,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4,150-600,"round trip, 20 units, filled",pool,100,4.811,3.837,5.841,-1.9,-2.3,-1.4,,,,,
+EUR/USD,14.4,150-600,own book mid,obliged quoter,100,2.012,1.342,3.148,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4,150-600,own book mid,passive ladder,100,3.981,2.679,5.395,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4,150-600,own book mid,pool,100,1.677,0.502,2.943,-1.9,-2.3,-1.4,,,,,
+EUR/USD,14.4,150-600,round trip at customer trades,obliged quoter,100,4.044,3.532,4.447,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4,150-600,round trip at customer trades,passive ladder,100,4.079,3.601,4.461,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4,150-600,round trip at customer trades,pool,100,1.759,1.342,2.193,-1.9,-2.3,-1.4,,,,,
+EUR/USD,14.4,0-600,"round trip, 2 units",obliged quoter,100,2.345,2.052,2.467,12194.5,12128.7,12288.5,pool,obliged quoter,1.006,0.886,1.098
+EUR/USD,14.4,0-600,"round trip, 2 units",passive ladder,100,2.233,2.004,2.455,11602.4,11412.6,11854.5,pool,passive ladder,1.007,0.918,1.12
+EUR/USD,14.4,0-600,"round trip, 2 units",pool,100,2.336,2.101,2.473,12226.3,11914.2,12483.1,,,,,
+EUR/USD,14.4,0-600,"round trip, 20 units",obliged quoter,100,51.111,23.882,63.239,12194.5,12128.7,12288.5,pool,obliged quoter,0.825,0.534,0.874
+EUR/USD,14.4,0-600,"round trip, 20 units",passive ladder,100,49.421,27.042,61.56,11602.4,11412.6,11854.5,pool,passive ladder,0.839,0.612,0.91
+EUR/USD,14.4,0-600,"round trip, 20 units",pool,100,62.104,46.273,72.0,12226.3,11914.2,12483.1,,,,,
+EUR/USD,14.4,0-600,latent price,obliged quoter,100,96.192,77.917,111.884,12194.5,12128.7,12288.5,pool,obliged quoter,1.326,0.999,1.654
+EUR/USD,14.4,0-600,latent price,passive ladder,100,62.604,40.493,80.138,11602.4,11412.6,11854.5,pool,passive ladder,0.907,0.58,1.184
+EUR/USD,14.4,0-600,latent price,pool,100,72.734,59.085,91.761,12226.3,11914.2,12483.1,,,,,
+EUR/USD,14.4,0-600,"round trip, 2 units, filled",obliged quoter,100,33.255,30.551,39.622,12194.5,12128.7,12288.5,pool,obliged quoter,2.177,1.648,3.224
+EUR/USD,14.4,0-600,"round trip, 2 units, filled",passive ladder,100,33.618,29.663,40.717,11602.4,11412.6,11854.5,pool,passive ladder,2.313,1.75,3.401
+EUR/USD,14.4,0-600,"round trip, 2 units, filled",pool,100,15.315,10.349,21.092,12226.3,11914.2,12483.1,,,,,
+EUR/USD,14.4,0-600,"round trip, 20 units, filled",obliged quoter,100,23.128,19.326,25.168,12194.5,12128.7,12288.5,pool,obliged quoter,0.096,0.08,0.129
+EUR/USD,14.4,0-600,"round trip, 20 units, filled",passive ladder,100,411.059,392.628,434.399,11602.4,11412.6,11854.5,pool,passive ladder,1.79,1.684,2.436
+EUR/USD,14.4,0-600,"round trip, 20 units, filled",pool,100,241.964,174.468,258.719,12226.3,11914.2,12483.1,,,,,
+EUR/USD,14.4,0-600,own book mid,obliged quoter,100,58.735,46.099,67.301,12194.5,12128.7,12288.5,pool,obliged quoter,0.747,0.611,0.823
+EUR/USD,14.4,0-600,own book mid,passive ladder,100,59.332,46.29,68.704,11602.4,11412.6,11854.5,pool,passive ladder,0.793,0.648,0.883
+EUR/USD,14.4,0-600,own book mid,pool,100,78.835,71.925,86.114,12226.3,11914.2,12483.1,,,,,
+EUR/USD,14.4,0-600,round trip at customer trades,obliged quoter,100,53.059,43.208,61.314,12194.5,12128.7,12288.5,pool,obliged quoter,0.872,0.827,0.897
+EUR/USD,14.4,0-600,round trip at customer trades,passive ladder,100,50.976,43.395,61.507,11602.4,11412.6,11854.5,pool,passive ladder,0.88,0.845,0.945
+EUR/USD,14.4,0-600,round trip at customer trades,pool,100,61.036,53.045,68.771,12226.3,11914.2,12483.1,,,,,
+EUR/USD,14.4+all,0-150,"round trip, 2 units",obliged quoter,100,5.85,5.395,6.397,10738.0,10466.6,11109.1,pool,obliged quoter,0.646,0.597,0.692
+EUR/USD,14.4+all,0-150,"round trip, 2 units",passive ladder,100,7.519,7.116,7.839,9846.7,9664.3,10029.8,pool,passive ladder,0.906,0.875,0.941
+EUR/USD,14.4+all,0-150,"round trip, 2 units",pool,100,9.26,9.001,9.658,10989.9,10844.8,11159.1,,,,,
+EUR/USD,14.4+all,0-150,"round trip, 20 units",obliged quoter,100,7.767,7.229,8.29,10738.0,10466.6,11109.1,pool,obliged quoter,0.663,0.625,0.71
+EUR/USD,14.4+all,0-150,"round trip, 20 units",passive ladder,100,10.503,9.836,11.153,9846.7,9664.3,10029.8,pool,passive ladder,0.978,0.956,1.028
+EUR/USD,14.4+all,0-150,"round trip, 20 units",pool,100,11.983,11.274,12.433,10989.9,10844.8,11159.1,,,,,
+EUR/USD,14.4+all,0-150,latent price,obliged quoter,100,99.998,94.019,114.798,10738.0,10466.6,11109.1,pool,obliged quoter,5.094,2.662,91.389
+EUR/USD,14.4+all,0-150,latent price,passive ladder,100,75.061,67.867,87.849,9846.7,9664.3,10029.8,pool,passive ladder,4.17,2.198,72.598
+EUR/USD,14.4+all,0-150,latent price,pool,100,20.091,0.824,36.506,10989.9,10844.8,11159.1,,,,,
+EUR/USD,14.4+all,0-150,"round trip, 2 units, filled",obliged quoter,100,5.648,5.284,6.086,10738.0,10466.6,11109.1,pool,obliged quoter,0.624,0.583,0.661
+EUR/USD,14.4+all,0-150,"round trip, 2 units, filled",passive ladder,100,7.584,7.116,7.839,9846.7,9664.3,10029.8,pool,passive ladder,0.914,0.876,0.945
+EUR/USD,14.4+all,0-150,"round trip, 2 units, filled",pool,100,9.26,9.001,9.68,10989.9,10844.8,11159.1,,,,,
+EUR/USD,14.4+all,0-150,"round trip, 20 units, filled",obliged quoter,100,5.995,5.14,6.743,10738.0,10466.6,11109.1,pool,obliged quoter,0.508,0.432,0.573
+EUR/USD,14.4+all,0-150,"round trip, 20 units, filled",passive ladder,100,10.478,10.013,11.224,9846.7,9664.3,10029.8,pool,passive ladder,0.969,0.944,1.028
+EUR/USD,14.4+all,0-150,"round trip, 20 units, filled",pool,100,12.067,11.505,12.977,10989.9,10844.8,11159.1,,,,,
+EUR/USD,14.4+all,0-150,own book mid,obliged quoter,100,6.066,5.224,6.571,10738.0,10466.6,11109.1,pool,obliged quoter,1.483,1.245,1.732
+EUR/USD,14.4+all,0-150,own book mid,passive ladder,100,4.956,4.542,5.833,9846.7,9664.3,10029.8,pool,passive ladder,1.321,1.164,1.648
+EUR/USD,14.4+all,0-150,own book mid,pool,100,4.187,3.257,4.798,10989.9,10844.8,11159.1,,,,,
+EUR/USD,14.4+all,0-150,round trip at customer trades,obliged quoter,100,9.28,8.353,9.829,10738.0,10466.6,11109.1,pool,obliged quoter,0.544,0.488,0.567
+EUR/USD,14.4+all,0-150,round trip at customer trades,passive ladder,100,7.268,6.286,7.965,9846.7,9664.3,10029.8,pool,passive ladder,0.464,0.409,0.502
+EUR/USD,14.4+all,0-150,round trip at customer trades,pool,100,17.465,16.75,18.376,10989.9,10844.8,11159.1,,,,,
+EUR/USD,14.4+all,150-600,"round trip, 2 units",obliged quoter,100,10.989,10.67,11.599,-6.6,-21.9,-1.3,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 2 units",passive ladder,100,11.746,11.128,12.112,-271.5,-355.0,-215.9,pool,passive ladder,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 2 units",pool,100,7.286,6.279,7.966,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+all,150-600,"round trip, 20 units",obliged quoter,100,13.925,12.682,15.085,-6.6,-21.9,-1.3,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 20 units",passive ladder,100,17.1,16.258,17.817,-271.5,-355.0,-215.9,pool,passive ladder,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 20 units",pool,100,7.309,6.384,8.099,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+all,150-600,latent price,obliged quoter,100,20.7,17.889,25.114,-6.6,-21.9,-1.3,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+all,150-600,latent price,passive ladder,100,40.544,28.835,50.226,-271.5,-355.0,-215.9,pool,passive ladder,no ratio,,
+EUR/USD,14.4+all,150-600,latent price,pool,100,7.982,5.804,8.822,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+all,150-600,"round trip, 2 units, filled",obliged quoter,100,10.94,10.655,11.65,-6.6,-21.9,-1.3,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 2 units, filled",passive ladder,100,11.754,11.128,12.185,-271.5,-355.0,-215.9,pool,passive ladder,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 2 units, filled",pool,100,7.286,6.299,8.022,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+all,150-600,"round trip, 20 units, filled",obliged quoter,100,13.616,12.529,14.837,-6.6,-21.9,-1.3,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 20 units, filled",passive ladder,100,17.072,16.258,17.817,-271.5,-355.0,-215.9,pool,passive ladder,no ratio,,
+EUR/USD,14.4+all,150-600,"round trip, 20 units, filled",pool,100,7.309,6.384,8.049,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+all,150-600,own book mid,obliged quoter,100,11.893,11.283,12.397,-6.6,-21.9,-1.3,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+all,150-600,own book mid,passive ladder,100,13.384,12.826,14.074,-271.5,-355.0,-215.9,pool,passive ladder,no ratio,,
+EUR/USD,14.4+all,150-600,own book mid,pool,100,6.829,5.988,7.975,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+all,150-600,round trip at customer trades,obliged quoter,100,14.753,13.912,15.861,-6.6,-21.9,-1.3,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+all,150-600,round trip at customer trades,passive ladder,100,16.292,15.28,17.378,-271.5,-355.0,-215.9,pool,passive ladder,no ratio,,
+EUR/USD,14.4+all,150-600,round trip at customer trades,pool,100,9.259,7.883,10.248,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+all,0-600,"round trip, 2 units",obliged quoter,100,9.836,9.369,10.165,10850.4,10529.4,11095.2,pool,obliged quoter,1.278,1.18,1.439
+EUR/USD,14.4+all,0-600,"round trip, 2 units",passive ladder,100,10.665,10.183,11.066,9385.1,9207.5,9721.7,pool,passive ladder,1.602,1.468,1.783
+EUR/USD,14.4+all,0-600,"round trip, 2 units",pool,100,7.794,6.762,8.526,10988.2,10842.1,11157.9,,,,,
+EUR/USD,14.4+all,0-600,"round trip, 20 units",obliged quoter,100,12.624,12.096,13.358,10850.4,10529.4,11095.2,pool,obliged quoter,1.507,1.394,1.682
+EUR/USD,14.4+all,0-600,"round trip, 20 units",passive ladder,100,15.58,14.715,16.228,9385.1,9207.5,9721.7,pool,passive ladder,2.15,2.002,2.353
+EUR/USD,14.4+all,0-600,"round trip, 20 units",pool,100,8.485,7.654,9.122,10988.2,10842.1,11157.9,,,,,
+EUR/USD,14.4+all,0-600,latent price,obliged quoter,100,96.271,90.75,108.297,10850.4,10529.4,11095.2,pool,obliged quoter,5.497,3.043,39.431
+EUR/USD,14.4+all,0-600,latent price,passive ladder,100,76.625,67.382,84.511,9385.1,9207.5,9721.7,pool,passive ladder,5.059,2.736,35.357
+EUR/USD,14.4+all,0-600,latent price,pool,100,17.734,2.149,32.015,10988.2,10842.1,11157.9,,,,,
+EUR/USD,14.4+all,0-600,"round trip, 2 units, filled",obliged quoter,100,9.734,9.304,10.145,10850.4,10529.4,11095.2,pool,obliged quoter,1.26,1.158,1.408
+EUR/USD,14.4+all,0-600,"round trip, 2 units, filled",passive ladder,100,10.725,10.205,11.071,9385.1,9207.5,9721.7,pool,passive ladder,1.605,1.465,1.767
+EUR/USD,14.4+all,0-600,"round trip, 2 units, filled",pool,100,7.823,6.955,8.526,10988.2,10842.1,11157.9,,,,,
+EUR/USD,14.4+all,0-600,"round trip, 20 units, filled",obliged quoter,100,11.276,10.15,12.165,10850.4,10529.4,11095.2,pool,obliged quoter,1.362,1.187,1.524
+EUR/USD,14.4+all,0-600,"round trip, 20 units, filled",passive ladder,100,15.543,14.837,16.303,9385.1,9207.5,9721.7,pool,passive ladder,2.17,1.979,2.355
+EUR/USD,14.4+all,0-600,"round trip, 20 units, filled",pool,100,8.387,7.654,9.189,10988.2,10842.1,11157.9,,,,,
+EUR/USD,14.4+all,0-600,own book mid,obliged quoter,100,7.07,6.159,7.694,10850.4,10529.4,11095.2,pool,obliged quoter,1.547,1.349,1.837
+EUR/USD,14.4+all,0-600,own book mid,passive ladder,100,6.448,5.92,7.361,9385.1,9207.5,9721.7,pool,passive ladder,1.631,1.429,1.954
+EUR/USD,14.4+all,0-600,own book mid,pool,100,4.629,3.911,5.309,10988.2,10842.1,11157.9,,,,,
+EUR/USD,14.4+all,0-600,round trip at customer trades,obliged quoter,100,10.464,9.519,11.17,10850.4,10529.4,11095.2,pool,obliged quoter,0.654,0.603,0.703
+EUR/USD,14.4+all,0-600,round trip at customer trades,passive ladder,100,8.93,8.197,9.501,9385.1,9207.5,9721.7,pool,passive ladder,0.645,0.59,0.695
+EUR/USD,14.4+all,0-600,round trip at customer trades,pool,100,16.204,15.503,16.982,10988.2,10842.1,11157.9,,,,,
+EUR/USD,14.4+grid,0-150,"round trip, 2 units",obliged quoter,100,2.003,1.641,2.218,12157.0,12025.3,12271.7,pool,obliged quoter,0.35,0.3,0.384
+EUR/USD,14.4+grid,0-150,"round trip, 2 units",passive ladder,100,1.504,1.229,1.88,11777.3,11502.7,11951.0,pool,passive ladder,0.271,0.229,0.336
+EUR/USD,14.4+grid,0-150,"round trip, 2 units",pool,100,5.44,5.046,5.589,11561.0,11095.8,12028.3,,,,,
+EUR/USD,14.4+grid,0-150,"round trip, 20 units",obliged quoter,100,44.25,24.55,64.015,12157.0,12025.3,12271.7,pool,obliged quoter,0.71,0.49,0.846
+EUR/USD,14.4+grid,0-150,"round trip, 20 units",passive ladder,100,45.718,25.745,63.125,11777.3,11502.7,11951.0,pool,passive ladder,0.757,0.541,0.861
+EUR/USD,14.4+grid,0-150,"round trip, 20 units",pool,100,59.306,47.15,73.024,11561.0,11095.8,12028.3,,,,,
+EUR/USD,14.4+grid,0-150,latent price,obliged quoter,100,104.25,82.292,123.836,12157.0,12025.3,12271.7,pool,obliged quoter,1.261,0.9,1.47
+EUR/USD,14.4+grid,0-150,latent price,passive ladder,100,61.226,47.265,79.365,11777.3,11502.7,11951.0,pool,passive ladder,0.765,0.547,0.98
+EUR/USD,14.4+grid,0-150,latent price,pool,100,78.604,69.32,109.977,11561.0,11095.8,12028.3,,,,,
+EUR/USD,14.4+grid,0-150,"round trip, 2 units, filled",obliged quoter,100,3.11,2.285,4.325,12157.0,12025.3,12271.7,pool,obliged quoter,0.441,0.355,0.571
+EUR/USD,14.4+grid,0-150,"round trip, 2 units, filled",passive ladder,100,3.308,2.766,4.724,11777.3,11502.7,11951.0,pool,passive ladder,0.485,0.44,0.612
+EUR/USD,14.4+grid,0-150,"round trip, 2 units, filled",pool,100,6.701,5.606,7.662,11561.0,11095.8,12028.3,,,,,
+EUR/USD,14.4+grid,0-150,"round trip, 20 units, filled",obliged quoter,100,93.149,80.596,113.017,12157.0,12025.3,12271.7,pool,obliged quoter,0.234,0.2,0.293
+EUR/USD,14.4+grid,0-150,"round trip, 20 units, filled",passive ladder,100,387.312,348.974,416.876,11777.3,11502.7,11951.0,pool,passive ladder,1.003,0.936,1.154
+EUR/USD,14.4+grid,0-150,"round trip, 20 units, filled",pool,100,379.221,323.58,425.152,11561.0,11095.8,12028.3,,,,,
+EUR/USD,14.4+grid,0-150,own book mid,obliged quoter,100,74.204,64.253,85.874,12157.0,12025.3,12271.7,pool,obliged quoter,0.705,0.615,0.811
+EUR/USD,14.4+grid,0-150,own book mid,passive ladder,100,70.529,61.0,83.371,11777.3,11502.7,11951.0,pool,passive ladder,0.692,0.615,0.815
+EUR/USD,14.4+grid,0-150,own book mid,pool,100,100.097,87.721,110.251,11561.0,11095.8,12028.3,,,,,
+EUR/USD,14.4+grid,0-150,round trip at customer trades,obliged quoter,100,64.293,53.791,81.799,12157.0,12025.3,12271.7,pool,obliged quoter,0.831,0.787,0.883
+EUR/USD,14.4+grid,0-150,round trip at customer trades,passive ladder,100,65.372,52.561,79.569,11777.3,11502.7,11951.0,pool,passive ladder,0.872,0.793,0.913
+EUR/USD,14.4+grid,0-150,round trip at customer trades,pool,100,73.604,63.492,89.481,11561.0,11095.8,12028.3,,,,,
+EUR/USD,14.4+grid,150-600,"round trip, 2 units",obliged quoter,100,2.043,1.692,2.565,-0.8,-0.9,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 2 units",passive ladder,100,2.065,1.721,2.548,-1.3,-1.6,-1.1,pool,passive ladder,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 2 units",pool,100,0.873,0.547,1.241,-2.1,-2.3,-1.8,,,,,
+EUR/USD,14.4+grid,150-600,"round trip, 20 units",obliged quoter,100,nan,nan,nan,-0.8,-0.9,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 20 units",passive ladder,100,24.619,24.619,24.619,-1.3,-1.6,-1.1,pool,passive ladder,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 20 units",pool,100,23.773,23.773,23.773,-2.1,-2.3,-1.8,,,,,
+EUR/USD,14.4+grid,150-600,latent price,obliged quoter,100,2.709,2.095,3.132,-0.8,-0.9,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+grid,150-600,latent price,passive ladder,100,2.714,2.223,3.405,-1.3,-1.6,-1.1,pool,passive ladder,no ratio,,
+EUR/USD,14.4+grid,150-600,latent price,pool,100,1.705,0.719,2.455,-2.1,-2.3,-1.8,,,,,
+EUR/USD,14.4+grid,150-600,"round trip, 2 units, filled",obliged quoter,100,9.857,8.945,10.393,-0.8,-0.9,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 2 units, filled",passive ladder,100,9.52,8.664,10.083,-1.3,-1.6,-1.1,pool,passive ladder,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 2 units, filled",pool,100,4.171,3.443,4.985,-2.1,-2.3,-1.8,,,,,
+EUR/USD,14.4+grid,150-600,"round trip, 20 units, filled",obliged quoter,100,4.245,0.021,46.556,-0.8,-0.9,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 20 units, filled",passive ladder,100,12.447,3.394,32.539,-1.3,-1.6,-1.1,pool,passive ladder,no ratio,,
+EUR/USD,14.4+grid,150-600,"round trip, 20 units, filled",pool,100,4.871,3.514,5.546,-2.1,-2.3,-1.8,,,,,
+EUR/USD,14.4+grid,150-600,own book mid,obliged quoter,100,2.72,1.543,3.683,-0.8,-0.9,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+grid,150-600,own book mid,passive ladder,100,4.043,3.477,5.161,-1.3,-1.6,-1.1,pool,passive ladder,no ratio,,
+EUR/USD,14.4+grid,150-600,own book mid,pool,100,1.788,0.778,2.502,-2.1,-2.3,-1.8,,,,,
+EUR/USD,14.4+grid,150-600,round trip at customer trades,obliged quoter,100,3.919,3.377,4.425,-0.8,-0.9,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+grid,150-600,round trip at customer trades,passive ladder,100,3.957,3.4,4.314,-1.3,-1.6,-1.1,pool,passive ladder,no ratio,,
+EUR/USD,14.4+grid,150-600,round trip at customer trades,pool,100,1.992,1.451,2.667,-2.1,-2.3,-1.8,,,,,
+EUR/USD,14.4+grid,0-600,"round trip, 2 units",obliged quoter,100,2.055,1.831,2.398,12156.3,12024.9,12271.1,pool,obliged quoter,0.79,0.709,0.912
+EUR/USD,14.4+grid,0-600,"round trip, 2 units",passive ladder,100,2.068,1.815,2.338,11773.8,11501.5,11949.5,pool,passive ladder,0.821,0.738,0.909
+EUR/USD,14.4+grid,0-600,"round trip, 2 units",pool,100,2.473,2.329,2.7,11557.8,11094.5,12025.9,,,,,
+EUR/USD,14.4+grid,0-600,"round trip, 20 units",obliged quoter,100,44.25,24.55,64.015,12156.3,12024.9,12271.1,pool,obliged quoter,0.709,0.49,0.846
+EUR/USD,14.4+grid,0-600,"round trip, 20 units",passive ladder,100,45.718,25.745,63.125,11773.8,11501.5,11949.5,pool,passive ladder,0.757,0.54,0.861
+EUR/USD,14.4+grid,0-600,"round trip, 20 units",pool,100,59.306,47.15,73.024,11557.8,11094.5,12025.9,,,,,
+EUR/USD,14.4+grid,0-600,latent price,obliged quoter,100,92.086,75.048,109.539,12156.3,12024.9,12271.1,pool,obliged quoter,1.338,0.991,1.539
+EUR/USD,14.4+grid,0-600,latent price,passive ladder,100,55.899,42.456,72.323,11773.8,11501.5,11949.5,pool,passive ladder,0.838,0.606,1.059
+EUR/USD,14.4+grid,0-600,latent price,pool,100,65.445,57.94,90.079,11557.8,11094.5,12025.9,,,,,
+EUR/USD,14.4+grid,0-600,"round trip, 2 units, filled",obliged quoter,100,30.635,27.983,40.972,12156.3,12024.9,12271.1,pool,obliged quoter,1.921,1.636,2.608
+EUR/USD,14.4+grid,0-600,"round trip, 2 units, filled",passive ladder,100,34.272,28.901,39.677,11773.8,11501.5,11949.5,pool,passive ladder,2.219,1.805,2.814
+EUR/USD,14.4+grid,0-600,"round trip, 2 units, filled",pool,100,15.158,11.816,19.284,11557.8,11094.5,12025.9,,,,,
+EUR/USD,14.4+grid,0-600,"round trip, 20 units, filled",obliged quoter,100,23.287,20.149,28.254,12156.3,12024.9,12271.1,pool,obliged quoter,0.091,0.076,0.121
+EUR/USD,14.4+grid,0-600,"round trip, 20 units, filled",passive ladder,100,436.507,416.695,474.792,11773.8,11501.5,11949.5,pool,passive ladder,1.768,1.586,2.165
+EUR/USD,14.4+grid,0-600,"round trip, 20 units, filled",pool,100,242.424,192.709,271.179,11557.8,11094.5,12025.9,,,,,
+EUR/USD,14.4+grid,0-600,own book mid,obliged quoter,100,59.118,51.414,68.784,12156.3,12024.9,12271.1,pool,obliged quoter,0.688,0.604,0.783
+EUR/USD,14.4+grid,0-600,own book mid,passive ladder,100,59.643,50.82,69.351,11773.8,11501.5,11949.5,pool,passive ladder,0.717,0.631,0.826
+EUR/USD,14.4+grid,0-600,own book mid,pool,100,81.651,72.919,93.042,11557.8,11094.5,12025.9,,,,,
+EUR/USD,14.4+grid,0-600,round trip at customer trades,obliged quoter,100,57.049,48.139,70.933,12156.3,12024.9,12271.1,pool,obliged quoter,0.841,0.788,0.883
+EUR/USD,14.4+grid,0-600,round trip at customer trades,passive ladder,100,57.07,47.112,69.158,11773.8,11501.5,11949.5,pool,passive ladder,0.869,0.788,0.908
+EUR/USD,14.4+grid,0-600,round trip at customer trades,pool,100,64.501,55.648,77.352,11557.8,11094.5,12025.9,,,,,
+EUR/USD,14.4+liq,0-150,"round trip, 2 units",obliged quoter,100,2.085,1.711,2.261,12200.4,11959.2,12326.3,pool,obliged quoter,0.349,0.288,0.385
+EUR/USD,14.4+liq,0-150,"round trip, 2 units",passive ladder,100,2.182,1.821,2.327,11615.7,11380.8,11774.3,pool,passive ladder,0.384,0.327,0.414
+EUR/USD,14.4+liq,0-150,"round trip, 2 units",pool,100,5.81,5.592,6.01,11867.5,11509.7,12330.8,,,,,
+EUR/USD,14.4+liq,0-150,"round trip, 20 units",obliged quoter,100,45.064,30.671,57.849,12200.4,11959.2,12326.3,pool,obliged quoter,0.71,0.547,0.814
+EUR/USD,14.4+liq,0-150,"round trip, 20 units",passive ladder,100,48.08,31.419,60.17,11615.7,11380.8,11774.3,pool,passive ladder,0.796,0.592,0.875
+EUR/USD,14.4+liq,0-150,"round trip, 20 units",pool,100,61.702,51.492,73.379,11867.5,11509.7,12330.8,,,,,
+EUR/USD,14.4+liq,0-150,latent price,obliged quoter,100,99.549,78.771,118.122,12200.4,11959.2,12326.3,pool,obliged quoter,1.214,0.956,1.579
+EUR/USD,14.4+liq,0-150,latent price,passive ladder,100,61.996,45.708,93.614,11615.7,11380.8,11774.3,pool,passive ladder,0.794,0.613,1.218
+EUR/USD,14.4+liq,0-150,latent price,pool,100,79.776,60.199,104.817,11867.5,11509.7,12330.8,,,,,
+EUR/USD,14.4+liq,0-150,"round trip, 2 units, filled",obliged quoter,100,2.655,2.21,3.56,12200.4,11959.2,12326.3,pool,obliged quoter,0.418,0.35,0.54
+EUR/USD,14.4+liq,0-150,"round trip, 2 units, filled",passive ladder,100,2.792,2.356,3.527,11615.7,11380.8,11774.3,pool,passive ladder,0.462,0.4,0.538
+EUR/USD,14.4+liq,0-150,"round trip, 2 units, filled",pool,100,6.178,5.908,6.783,11867.5,11509.7,12330.8,,,,,
+EUR/USD,14.4+liq,0-150,"round trip, 20 units, filled",obliged quoter,100,91.207,83.098,103.222,12200.4,11959.2,12326.3,pool,obliged quoter,0.23,0.208,0.285
+EUR/USD,14.4+liq,0-150,"round trip, 20 units, filled",passive ladder,100,384.991,358.289,408.261,11615.7,11380.8,11774.3,pool,passive ladder,1.019,0.969,1.226
+EUR/USD,14.4+liq,0-150,"round trip, 20 units, filled",pool,100,385.844,315.096,409.149,11867.5,11509.7,12330.8,,,,,
+EUR/USD,14.4+liq,0-150,own book mid,obliged quoter,100,66.771,58.992,84.848,12200.4,11959.2,12326.3,pool,obliged quoter,0.685,0.615,0.819
+EUR/USD,14.4+liq,0-150,own book mid,passive ladder,100,69.259,57.697,84.163,11615.7,11380.8,11774.3,pool,passive ladder,0.747,0.651,0.867
+EUR/USD,14.4+liq,0-150,own book mid,pool,100,94.774,79.587,106.83,11867.5,11509.7,12330.8,,,,,
+EUR/USD,14.4+liq,0-150,round trip at customer trades,obliged quoter,100,60.945,47.749,72.203,12200.4,11959.2,12326.3,pool,obliged quoter,0.835,0.8,0.902
+EUR/USD,14.4+liq,0-150,round trip at customer trades,passive ladder,100,59.653,50.54,70.562,11615.7,11380.8,11774.3,pool,passive ladder,0.858,0.827,0.938
+EUR/USD,14.4+liq,0-150,round trip at customer trades,pool,100,71.0,59.043,80.806,11867.5,11509.7,12330.8,,,,,
+EUR/USD,14.4+liq,150-600,"round trip, 2 units",obliged quoter,100,2.442,2.114,2.636,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 2 units",passive ladder,100,2.391,2.106,2.642,-1.9,-2.3,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 2 units",pool,100,0.681,0.415,1.258,-1.8,-2.2,-1.4,,,,,
+EUR/USD,14.4+liq,150-600,"round trip, 20 units",obliged quoter,100,38.274,38.274,38.274,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 20 units",passive ladder,100,21.064,4.805,37.324,-1.9,-2.3,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 20 units",pool,100,18.156,0.705,35.606,-1.8,-2.2,-1.4,,,,,
+EUR/USD,14.4+liq,150-600,latent price,obliged quoter,100,2.48,1.996,3.021,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+liq,150-600,latent price,passive ladder,100,2.769,2.112,3.156,-1.9,-2.3,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+liq,150-600,latent price,pool,100,1.84,0.987,2.389,-1.8,-2.2,-1.4,,,,,
+EUR/USD,14.4+liq,150-600,"round trip, 2 units, filled",obliged quoter,100,9.992,9.115,10.866,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 2 units, filled",passive ladder,100,9.663,8.439,10.381,-1.9,-2.3,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 2 units, filled",pool,100,5.374,4.524,6.481,-1.8,-2.2,-1.4,,,,,
+EUR/USD,14.4+liq,150-600,"round trip, 20 units, filled",obliged quoter,100,0.174,-0.083,49.267,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 20 units, filled",passive ladder,100,14.067,7.901,34.801,-1.9,-2.3,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+liq,150-600,"round trip, 20 units, filled",pool,100,4.731,3.861,5.737,-1.8,-2.2,-1.4,,,,,
+EUR/USD,14.4+liq,150-600,own book mid,obliged quoter,100,2.895,1.93,3.758,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+liq,150-600,own book mid,passive ladder,100,3.91,3.114,5.287,-1.9,-2.3,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+liq,150-600,own book mid,pool,100,1.879,0.904,2.768,-1.8,-2.2,-1.4,,,,,
+EUR/USD,14.4+liq,150-600,round trip at customer trades,obliged quoter,100,4.216,3.729,4.765,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+liq,150-600,round trip at customer trades,passive ladder,100,4.177,3.794,4.712,-1.9,-2.3,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+liq,150-600,round trip at customer trades,pool,100,2.174,2.021,2.863,-1.8,-2.2,-1.4,,,,,
+EUR/USD,14.4+liq,0-600,"round trip, 2 units",obliged quoter,100,2.315,2.047,2.583,12199.5,11958.2,12324.9,pool,obliged quoter,0.875,0.784,1.002
+EUR/USD,14.4+liq,0-600,"round trip, 2 units",passive ladder,100,2.362,2.112,2.523,11613.0,11378.8,11771.5,pool,passive ladder,0.938,0.845,1.033
+EUR/USD,14.4+liq,0-600,"round trip, 2 units",pool,100,2.573,2.329,2.755,11866.9,11507.0,12327.4,,,,,
+EUR/USD,14.4+liq,0-600,"round trip, 20 units",obliged quoter,100,44.685,30.671,57.849,12199.5,11958.2,12324.9,pool,obliged quoter,0.72,0.559,0.818
+EUR/USD,14.4+liq,0-600,"round trip, 20 units",passive ladder,100,48.08,31.419,60.17,11613.0,11378.8,11771.5,pool,passive ladder,0.813,0.601,0.881
+EUR/USD,14.4+liq,0-600,"round trip, 20 units",pool,100,60.408,50.892,72.975,11866.9,11507.0,12327.4,,,,,
+EUR/USD,14.4+liq,0-600,latent price,obliged quoter,100,89.717,69.614,107.493,12199.5,11958.2,12324.9,pool,obliged quoter,1.327,1.02,1.669
+EUR/USD,14.4+liq,0-600,latent price,passive ladder,100,57.052,41.083,83.761,11613.0,11378.8,11771.5,pool,passive ladder,0.887,0.651,1.285
+EUR/USD,14.4+liq,0-600,latent price,pool,100,65.74,51.416,83.395,11866.9,11507.0,12327.4,,,,,
+EUR/USD,14.4+liq,0-600,"round trip, 2 units, filled",obliged quoter,100,37.155,31.207,40.657,12199.5,11958.2,12324.9,pool,obliged quoter,2.104,1.711,2.705
+EUR/USD,14.4+liq,0-600,"round trip, 2 units, filled",passive ladder,100,33.612,30.609,37.113,11613.0,11378.8,11771.5,pool,passive ladder,1.999,1.655,2.576
+EUR/USD,14.4+liq,0-600,"round trip, 2 units, filled",pool,100,17.181,13.723,21.528,11866.9,11507.0,12327.4,,,,,
+EUR/USD,14.4+liq,0-600,"round trip, 20 units, filled",obliged quoter,100,22.802,20.775,25.805,12199.5,11958.2,12324.9,pool,obliged quoter,0.108,0.09,0.126
+EUR/USD,14.4+liq,0-600,"round trip, 20 units, filled",passive ladder,100,430.077,400.974,454.007,11613.0,11378.8,11771.5,pool,passive ladder,2.132,1.845,2.349
+EUR/USD,14.4+liq,0-600,"round trip, 20 units, filled",pool,100,206.173,185.732,237.483,11866.9,11507.0,12327.4,,,,,
+EUR/USD,14.4+liq,0-600,own book mid,obliged quoter,100,56.107,47.33,71.249,12199.5,11958.2,12324.9,pool,obliged quoter,0.702,0.631,0.826
+EUR/USD,14.4+liq,0-600,own book mid,passive ladder,100,58.406,49.514,70.462,11613.0,11378.8,11771.5,pool,passive ladder,0.768,0.694,0.89
+EUR/USD,14.4+liq,0-600,own book mid,pool,100,77.706,67.478,88.651,11866.9,11507.0,12327.4,,,,,
+EUR/USD,14.4+liq,0-600,round trip at customer trades,obliged quoter,100,53.092,43.437,62.568,12199.5,11958.2,12324.9,pool,obliged quoter,0.839,0.796,0.901
+EUR/USD,14.4+liq,0-600,round trip at customer trades,passive ladder,100,51.319,45.526,61.255,11613.0,11378.8,11771.5,pool,passive ladder,0.852,0.822,0.929
+EUR/USD,14.4+liq,0-600,round trip at customer trades,pool,100,61.533,53.263,71.264,11866.9,11507.0,12327.4,,,,,
+EUR/USD,14.4+lp,0-150,"round trip, 2 units",obliged quoter,100,12.736,11.207,13.964,12087.4,11891.1,12248.6,pool,obliged quoter,0.622,0.561,0.673
+EUR/USD,14.4+lp,0-150,"round trip, 2 units",passive ladder,100,13.252,12.24,14.426,11600.7,11395.4,11831.5,pool,passive ladder,0.674,0.621,0.727
+EUR/USD,14.4+lp,0-150,"round trip, 2 units",pool,100,20.463,19.039,21.664,12075.7,11651.4,12383.1,,,,,
+EUR/USD,14.4+lp,0-150,"round trip, 20 units",obliged quoter,100,34.768,20.486,57.157,12087.4,11891.1,12248.6,pool,obliged quoter,0.675,0.466,0.866
+EUR/USD,14.4+lp,0-150,"round trip, 20 units",passive ladder,100,36.689,23.694,56.14,11600.7,11395.4,11831.5,pool,passive ladder,0.742,0.566,0.886
+EUR/USD,14.4+lp,0-150,"round trip, 20 units",pool,100,51.456,39.326,65.644,12075.7,11651.4,12383.1,,,,,
+EUR/USD,14.4+lp,0-150,latent price,obliged quoter,100,108.504,93.9,128.411,12087.4,11891.1,12248.6,pool,obliged quoter,1.255,0.951,1.559
+EUR/USD,14.4+lp,0-150,latent price,passive ladder,100,70.725,45.478,88.758,11600.7,11395.4,11831.5,pool,passive ladder,0.852,0.551,1.108
+EUR/USD,14.4+lp,0-150,latent price,pool,100,86.383,71.461,115.736,12075.7,11651.4,12383.1,,,,,
+EUR/USD,14.4+lp,0-150,"round trip, 2 units, filled",obliged quoter,100,135.147,110.181,159.137,12087.4,11891.1,12248.6,pool,obliged quoter,0.977,0.897,1.141
+EUR/USD,14.4+lp,0-150,"round trip, 2 units, filled",passive ladder,100,136.855,110.284,162.489,11600.7,11395.4,11831.5,pool,passive ladder,1.031,0.981,1.177
+EUR/USD,14.4+lp,0-150,"round trip, 2 units, filled",pool,100,138.152,109.741,160.077,12075.7,11651.4,12383.1,,,,,
+EUR/USD,14.4+lp,0-150,"round trip, 20 units, filled",obliged quoter,100,88.307,79.671,106.789,12087.4,11891.1,12248.6,pool,obliged quoter,0.244,0.209,0.335
+EUR/USD,14.4+lp,0-150,"round trip, 20 units, filled",passive ladder,100,364.09,339.604,412.711,11600.7,11395.4,11831.5,pool,passive ladder,1.049,0.983,1.381
+EUR/USD,14.4+lp,0-150,"round trip, 20 units, filled",pool,100,361.442,266.644,420.772,12075.7,11651.4,12383.1,,,,,
+EUR/USD,14.4+lp,0-150,own book mid,obliged quoter,100,70.046,62.146,75.644,12087.4,11891.1,12248.6,pool,obliged quoter,0.786,0.703,0.864
+EUR/USD,14.4+lp,0-150,own book mid,passive ladder,100,67.18,60.652,74.827,11600.7,11395.4,11831.5,pool,passive ladder,0.786,0.716,0.883
+EUR/USD,14.4+lp,0-150,own book mid,pool,100,88.978,80.026,97.185,12075.7,11651.4,12383.1,,,,,
+EUR/USD,14.4+lp,0-150,round trip at customer trades,obliged quoter,100,67.25,50.722,82.802,12087.4,11891.1,12248.6,pool,obliged quoter,0.866,0.833,0.934
+EUR/USD,14.4+lp,0-150,round trip at customer trades,passive ladder,100,66.117,48.787,82.943,11600.7,11395.4,11831.5,pool,passive ladder,0.888,0.849,0.952
+EUR/USD,14.4+lp,0-150,round trip at customer trades,pool,100,77.545,58.365,92.246,12075.7,11651.4,12383.1,,,,,
+EUR/USD,14.4+lp,150-600,"round trip, 2 units",obliged quoter,100,10.645,10.148,11.114,-0.9,-1.2,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 2 units",passive ladder,100,11.055,10.573,11.456,-2.0,-2.2,-1.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 2 units",pool,100,9.487,8.369,10.138,-3.5,-4.2,-2.8,,,,,
+EUR/USD,14.4+lp,150-600,"round trip, 20 units",obliged quoter,100,nan,nan,nan,-0.9,-1.2,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 20 units",passive ladder,100,nan,nan,nan,-2.0,-2.2,-1.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 20 units",pool,100,nan,nan,nan,-3.5,-4.2,-2.8,,,,,
+EUR/USD,14.4+lp,150-600,latent price,obliged quoter,100,9.547,8.967,10.026,-0.9,-1.2,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+lp,150-600,latent price,passive ladder,100,9.209,8.223,9.738,-2.0,-2.2,-1.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+lp,150-600,latent price,pool,100,3.461,1.953,5.378,-3.5,-4.2,-2.8,,,,,
+EUR/USD,14.4+lp,150-600,"round trip, 2 units, filled",obliged quoter,100,26.846,22.634,45.722,-0.9,-1.2,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 2 units, filled",passive ladder,100,23.996,20.817,27.816,-2.0,-2.2,-1.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 2 units, filled",pool,100,11.199,10.381,13.014,-3.5,-4.2,-2.8,,,,,
+EUR/USD,14.4+lp,150-600,"round trip, 20 units, filled",obliged quoter,100,2.601,0.609,12.947,-0.9,-1.2,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 20 units, filled",passive ladder,100,11.529,5.667,30.696,-2.0,-2.2,-1.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+lp,150-600,"round trip, 20 units, filled",pool,100,4.484,3.935,5.61,-3.5,-4.2,-2.8,,,,,
+EUR/USD,14.4+lp,150-600,own book mid,obliged quoter,100,8.052,7.273,8.621,-0.9,-1.2,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+lp,150-600,own book mid,passive ladder,100,9.458,8.798,10.192,-2.0,-2.2,-1.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+lp,150-600,own book mid,pool,100,4.436,3.47,5.231,-3.5,-4.2,-2.8,,,,,
+EUR/USD,14.4+lp,150-600,round trip at customer trades,obliged quoter,100,11.747,10.811,12.916,-0.9,-1.2,-0.6,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+lp,150-600,round trip at customer trades,passive ladder,100,12.208,11.209,12.975,-2.0,-2.2,-1.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+lp,150-600,round trip at customer trades,pool,100,9.885,9.274,11.301,-3.5,-4.2,-2.8,,,,,
+EUR/USD,14.4+lp,0-600,"round trip, 2 units",obliged quoter,100,11.997,11.015,12.71,12083.8,11890.1,12247.1,pool,obliged quoter,0.66,0.605,0.713
+EUR/USD,14.4+lp,0-600,"round trip, 2 units",passive ladder,100,12.64,11.917,13.454,11598.2,11393.1,11854.3,pool,passive ladder,0.725,0.676,0.783
+EUR/USD,14.4+lp,0-600,"round trip, 2 units",pool,100,18.148,16.486,19.136,12073.4,11648.1,12381.2,,,,,
+EUR/USD,14.4+lp,0-600,"round trip, 20 units",obliged quoter,100,34.768,20.486,57.157,12083.8,11890.1,12247.1,pool,obliged quoter,0.675,0.466,0.866
+EUR/USD,14.4+lp,0-600,"round trip, 20 units",passive ladder,100,36.689,23.694,56.14,11598.2,11393.1,11854.3,pool,passive ladder,0.742,0.566,0.885
+EUR/USD,14.4+lp,0-600,"round trip, 20 units",pool,100,51.456,39.326,65.644,12073.4,11648.1,12381.2,,,,,
+EUR/USD,14.4+lp,0-600,latent price,obliged quoter,100,101.831,85.176,121.499,12083.8,11890.1,12247.1,pool,obliged quoter,1.415,1.029,1.783
+EUR/USD,14.4+lp,0-600,latent price,passive ladder,100,67.09,43.204,83.167,11598.2,11393.1,11854.3,pool,passive ladder,0.971,0.608,1.267
+EUR/USD,14.4+lp,0-600,latent price,pool,100,71.925,56.648,96.492,12073.4,11648.1,12381.2,,,,,
+EUR/USD,14.4+lp,0-600,"round trip, 2 units, filled",obliged quoter,100,213.939,199.485,225.291,12083.8,11890.1,12247.1,pool,obliged quoter,1.692,1.457,1.922
+EUR/USD,14.4+lp,0-600,"round trip, 2 units, filled",passive ladder,100,210.632,190.723,224.162,11598.2,11393.1,11854.3,pool,passive ladder,1.736,1.502,1.966
+EUR/USD,14.4+lp,0-600,"round trip, 2 units, filled",pool,100,126.301,111.405,147.697,12073.4,11648.1,12381.2,,,,,
+EUR/USD,14.4+lp,0-600,"round trip, 20 units, filled",obliged quoter,100,22.383,19.918,27.507,12083.8,11890.1,12247.1,pool,obliged quoter,0.099,0.085,0.125
+EUR/USD,14.4+lp,0-600,"round trip, 20 units, filled",passive ladder,100,431.984,381.261,464.156,11598.2,11393.1,11854.3,pool,passive ladder,2.0,1.763,2.189
+EUR/USD,14.4+lp,0-600,"round trip, 20 units, filled",pool,100,224.794,188.918,254.29,12073.4,11648.1,12381.2,,,,,
+EUR/USD,14.4+lp,0-600,own book mid,obliged quoter,100,53.044,47.525,61.025,12083.8,11890.1,12247.1,pool,obliged quoter,0.714,0.616,0.803
+EUR/USD,14.4+lp,0-600,own book mid,passive ladder,100,57.617,48.903,60.705,11598.2,11393.1,11854.3,pool,passive ladder,0.808,0.701,0.889
+EUR/USD,14.4+lp,0-600,own book mid,pool,100,74.256,66.586,84.732,12073.4,11648.1,12381.2,,,,,
+EUR/USD,14.4+lp,0-600,round trip at customer trades,obliged quoter,100,66.33,49.655,81.964,12083.8,11890.1,12247.1,pool,obliged quoter,0.866,0.831,0.931
+EUR/USD,14.4+lp,0-600,round trip at customer trades,passive ladder,100,65.631,48.653,80.39,11598.2,11393.1,11854.3,pool,passive ladder,0.892,0.847,0.947
+EUR/USD,14.4+lp,0-600,round trip at customer trades,pool,100,76.56,57.982,89.24,12073.4,11648.1,12381.2,,,,,
+EUR/USD,14.4+match,0-150,"round trip, 2 units",obliged quoter,100,2.241,1.911,2.633,12166.6,12028.3,12267.0,pool,obliged quoter,0.402,0.346,0.464
+EUR/USD,14.4+match,0-150,"round trip, 2 units",passive ladder,100,2.042,1.569,2.382,11781.2,11478.8,11922.5,pool,passive ladder,0.378,0.305,0.432
+EUR/USD,14.4+match,0-150,"round trip, 2 units",pool,100,5.604,5.183,5.841,12228.8,11916.7,12480.8,,,,,
+EUR/USD,14.4+match,0-150,"round trip, 20 units",obliged quoter,100,51.245,28.37,62.084,12166.6,12028.3,12267.0,pool,obliged quoter,0.829,0.575,0.866
+EUR/USD,14.4+match,0-150,"round trip, 20 units",passive ladder,100,49.427,26.883,61.779,11781.2,11478.8,11922.5,pool,passive ladder,0.826,0.577,0.904
+EUR/USD,14.4+match,0-150,"round trip, 20 units",pool,100,62.104,46.539,72.056,12228.8,11916.7,12480.8,,,,,
+EUR/USD,14.4+match,0-150,latent price,obliged quoter,100,105.566,84.334,120.976,12166.6,12028.3,12267.0,pool,obliged quoter,1.217,0.866,1.5
+EUR/USD,14.4+match,0-150,latent price,passive ladder,100,71.35,51.796,85.329,11781.2,11478.8,11922.5,pool,passive ladder,0.849,0.581,1.081
+EUR/USD,14.4+match,0-150,latent price,pool,100,87.206,70.691,113.522,12228.8,11916.7,12480.8,,,,,
+EUR/USD,14.4+match,0-150,"round trip, 2 units, filled",obliged quoter,100,3.254,2.758,3.985,12166.6,12028.3,12267.0,pool,obliged quoter,0.514,0.447,0.591
+EUR/USD,14.4+match,0-150,"round trip, 2 units, filled",passive ladder,100,2.936,2.562,3.632,11781.2,11478.8,11922.5,pool,passive ladder,0.479,0.429,0.547
+EUR/USD,14.4+match,0-150,"round trip, 2 units, filled",pool,100,6.368,5.841,6.972,12228.8,11916.7,12480.8,,,,,
+EUR/USD,14.4+match,0-150,"round trip, 20 units, filled",obliged quoter,100,94.864,81.162,105.313,12166.6,12028.3,12267.0,pool,obliged quoter,0.252,0.22,0.315
+EUR/USD,14.4+match,0-150,"round trip, 20 units, filled",passive ladder,100,377.413,346.92,396.162,11781.2,11478.8,11922.5,pool,passive ladder,1.035,0.992,1.242
+EUR/USD,14.4+match,0-150,"round trip, 20 units, filled",pool,100,378.537,306.592,401.575,12228.8,11916.7,12480.8,,,,,
+EUR/USD,14.4+match,0-150,own book mid,obliged quoter,100,68.129,58.659,80.175,12166.6,12028.3,12267.0,pool,obliged quoter,0.735,0.643,0.816
+EUR/USD,14.4+match,0-150,own book mid,passive ladder,100,70.955,56.172,78.805,11781.2,11478.8,11922.5,pool,passive ladder,0.79,0.667,0.861
+EUR/USD,14.4+match,0-150,own book mid,pool,100,93.186,85.749,104.789,12228.8,11916.7,12480.8,,,,,
+EUR/USD,14.4+match,0-150,round trip at customer trades,obliged quoter,100,60.684,49.33,68.555,12166.6,12028.3,12267.0,pool,obliged quoter,0.884,0.832,0.906
+EUR/USD,14.4+match,0-150,round trip at customer trades,passive ladder,100,59.17,50.092,68.188,11781.2,11478.8,11922.5,pool,passive ladder,0.891,0.853,0.933
+EUR/USD,14.4+match,0-150,round trip at customer trades,pool,100,68.967,59.789,79.501,12228.8,11916.7,12480.8,,,,,
+EUR/USD,14.4+match,150-600,"round trip, 2 units",obliged quoter,100,2.306,1.958,2.605,-1.3,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 2 units",passive ladder,100,2.279,1.929,2.62,-1.7,-2.1,-1.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 2 units",pool,100,0.658,0.344,1.105,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+match,150-600,"round trip, 20 units",obliged quoter,100,nan,nan,nan,-1.3,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 20 units",passive ladder,100,38.65,38.65,38.65,-1.7,-2.1,-1.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 20 units",pool,100,36.931,36.931,36.931,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+match,150-600,latent price,obliged quoter,100,2.734,1.96,3.069,-1.3,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+match,150-600,latent price,passive ladder,100,2.999,2.2,3.549,-1.7,-2.1,-1.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+match,150-600,latent price,pool,100,1.392,0.935,2.353,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+match,150-600,"round trip, 2 units, filled",obliged quoter,100,9.019,8.361,10.417,-1.3,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 2 units, filled",passive ladder,100,8.823,7.913,9.657,-1.7,-2.1,-1.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 2 units, filled",pool,100,4.082,2.978,5.787,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+match,150-600,"round trip, 20 units, filled",obliged quoter,100,0.274,-1.893,8.401,-1.3,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 20 units, filled",passive ladder,100,14.191,5.845,29.428,-1.7,-2.1,-1.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+match,150-600,"round trip, 20 units, filled",pool,100,4.811,3.889,5.841,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+match,150-600,own book mid,obliged quoter,100,2.124,1.623,3.402,-1.3,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+match,150-600,own book mid,passive ladder,100,4.321,2.683,5.421,-1.7,-2.1,-1.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+match,150-600,own book mid,pool,100,1.677,0.502,2.868,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+match,150-600,round trip at customer trades,obliged quoter,100,4.043,3.589,4.456,-1.3,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+match,150-600,round trip at customer trades,passive ladder,100,4.046,3.305,4.457,-1.7,-2.1,-1.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+match,150-600,round trip at customer trades,pool,100,1.759,1.34,2.193,-1.9,-2.3,-1.5,,,,,
+EUR/USD,14.4+match,0-600,"round trip, 2 units",obliged quoter,100,2.343,2.069,2.525,12165.5,12028.4,12265.1,pool,obliged quoter,1.008,0.906,1.113
+EUR/USD,14.4+match,0-600,"round trip, 2 units",passive ladder,100,2.271,2.085,2.421,11778.9,11477.7,11919.2,pool,passive ladder,1.009,0.93,1.114
+EUR/USD,14.4+match,0-600,"round trip, 2 units",pool,100,2.336,2.111,2.486,12226.3,11914.2,12476.4,,,,,
+EUR/USD,14.4+match,0-600,"round trip, 20 units",obliged quoter,100,51.245,28.37,62.084,12165.5,12028.4,12265.1,pool,obliged quoter,0.829,0.582,0.866
+EUR/USD,14.4+match,0-600,"round trip, 20 units",passive ladder,100,49.427,26.883,61.779,11778.9,11477.7,11919.2,pool,passive ladder,0.826,0.586,0.903
+EUR/USD,14.4+match,0-600,"round trip, 20 units",pool,100,62.104,46.539,72.056,12226.3,11914.2,12476.4,,,,,
+EUR/USD,14.4+match,0-600,latent price,obliged quoter,100,95.72,74.504,108.856,12165.5,12028.4,12265.1,pool,obliged quoter,1.323,0.939,1.618
+EUR/USD,14.4+match,0-600,latent price,passive ladder,100,63.112,45.387,77.074,11778.9,11477.7,11919.2,pool,passive ladder,0.901,0.642,1.152
+EUR/USD,14.4+match,0-600,latent price,pool,100,72.734,59.085,91.763,12226.3,11914.2,12476.4,,,,,
+EUR/USD,14.4+match,0-600,"round trip, 2 units, filled",obliged quoter,100,35.71,30.275,42.862,12165.5,12028.4,12265.1,pool,obliged quoter,2.343,1.773,3.369
+EUR/USD,14.4+match,0-600,"round trip, 2 units, filled",passive ladder,100,34.165,30.311,41.568,11778.9,11477.7,11919.2,pool,passive ladder,2.315,1.745,3.326
+EUR/USD,14.4+match,0-600,"round trip, 2 units, filled",pool,100,15.315,10.376,21.127,12226.3,11914.2,12476.4,,,,,
+EUR/USD,14.4+match,0-600,"round trip, 20 units, filled",obliged quoter,100,23.716,20.04,26.328,12165.5,12028.4,12265.1,pool,obliged quoter,0.099,0.083,0.135
+EUR/USD,14.4+match,0-600,"round trip, 20 units, filled",passive ladder,100,408.326,391.351,432.409,11778.9,11477.7,11919.2,pool,passive ladder,1.752,1.639,2.375
+EUR/USD,14.4+match,0-600,"round trip, 20 units, filled",pool,100,241.964,174.468,261.042,12226.3,11914.2,12476.4,,,,,
+EUR/USD,14.4+match,0-600,own book mid,obliged quoter,100,57.583,46.922,67.397,12165.5,12028.4,12265.1,pool,obliged quoter,0.734,0.617,0.827
+EUR/USD,14.4+match,0-600,own book mid,passive ladder,100,60.439,48.068,68.129,11778.9,11477.7,11919.2,pool,passive ladder,0.796,0.667,0.876
+EUR/USD,14.4+match,0-600,own book mid,pool,100,78.835,71.477,86.114,12226.3,11914.2,12476.4,,,,,
+EUR/USD,14.4+match,0-600,round trip at customer trades,obliged quoter,100,53.449,43.716,61.281,12165.5,12028.4,12265.1,pool,obliged quoter,0.88,0.827,0.903
+EUR/USD,14.4+match,0-600,round trip at customer trades,passive ladder,100,52.138,44.374,61.514,11778.9,11477.7,11919.2,pool,passive ladder,0.887,0.844,0.935
+EUR/USD,14.4+match,0-600,round trip at customer trades,pool,100,61.036,53.324,69.067,12226.3,11914.2,12476.4,,,,,
+EUR/USD,14.4+opp,0-150,"round trip, 2 units",obliged quoter,100,2.03,1.724,2.405,12196.2,12139.3,12303.1,pool,obliged quoter,0.4,0.349,0.458
+EUR/USD,14.4+opp,0-150,"round trip, 2 units",passive ladder,100,1.95,1.538,2.342,11604.6,11427.8,11863.8,pool,passive ladder,0.404,0.327,0.47
+EUR/USD,14.4+opp,0-150,"round trip, 2 units",pool,100,5.614,5.296,5.913,13489.9,13227.4,13890.9,,,,,
+EUR/USD,14.4+opp,0-150,"round trip, 20 units",obliged quoter,100,51.111,23.882,63.472,12196.2,12139.3,12303.1,pool,obliged quoter,0.905,0.567,0.97
+EUR/USD,14.4+opp,0-150,"round trip, 20 units",passive ladder,100,49.421,26.85,61.658,11604.6,11427.8,11863.8,pool,passive ladder,0.92,0.658,1.012
+EUR/USD,14.4+opp,0-150,"round trip, 20 units",pool,100,62.457,46.424,72.255,13489.9,13227.4,13890.9,,,,,
+EUR/USD,14.4+opp,0-150,latent price,obliged quoter,100,107.865,88.281,125.99,12196.2,12139.3,12303.1,pool,obliged quoter,1.359,1.012,1.69
+EUR/USD,14.4+opp,0-150,latent price,passive ladder,100,68.222,44.291,87.387,11604.6,11427.8,11863.8,pool,passive ladder,0.903,0.572,1.227
+EUR/USD,14.4+opp,0-150,latent price,pool,100,87.819,70.777,112.485,13489.9,13227.4,13890.9,,,,,
+EUR/USD,14.4+opp,0-150,"round trip, 2 units, filled",obliged quoter,100,2.581,2.101,3.562,12196.2,12139.3,12303.1,pool,obliged quoter,0.444,0.375,0.573
+EUR/USD,14.4+opp,0-150,"round trip, 2 units, filled",passive ladder,100,2.867,2.48,3.362,11604.6,11427.8,11863.8,pool,passive ladder,0.519,0.459,0.587
+EUR/USD,14.4+opp,0-150,"round trip, 2 units, filled",pool,100,6.427,5.872,7.119,13489.9,13227.4,13890.9,,,,,
+EUR/USD,14.4+opp,0-150,"round trip, 20 units, filled",obliged quoter,100,92.859,78.519,100.671,12196.2,12139.3,12303.1,pool,obliged quoter,0.271,0.235,0.33
+EUR/USD,14.4+opp,0-150,"round trip, 20 units, filled",passive ladder,100,379.44,353.864,396.755,11604.6,11427.8,11863.8,pool,passive ladder,1.164,1.109,1.401
+EUR/USD,14.4+opp,0-150,"round trip, 20 units, filled",pool,100,378.793,305.655,404.1,13489.9,13227.4,13890.9,,,,,
+EUR/USD,14.4+opp,0-150,own book mid,obliged quoter,100,69.51,59.162,79.501,12196.2,12139.3,12303.1,pool,obliged quoter,0.817,0.699,0.903
+EUR/USD,14.4+opp,0-150,own book mid,passive ladder,100,68.628,54.689,79.021,11604.6,11427.8,11863.8,pool,passive ladder,0.848,0.71,0.949
+EUR/USD,14.4+opp,0-150,own book mid,pool,100,94.088,87.399,110.289,13489.9,13227.4,13890.9,,,,,
+EUR/USD,14.4+opp,0-150,round trip at customer trades,obliged quoter,100,60.018,49.297,68.567,12196.2,12139.3,12303.1,pool,obliged quoter,0.96,0.912,0.999
+EUR/USD,14.4+opp,0-150,round trip at customer trades,passive ladder,100,58.518,49.027,68.276,11604.6,11427.8,11863.8,pool,passive ladder,0.984,0.939,1.041
+EUR/USD,14.4+opp,0-150,round trip at customer trades,pool,100,69.119,59.923,79.673,13489.9,13227.4,13890.9,,,,,
+EUR/USD,14.4+opp,150-600,"round trip, 2 units",obliged quoter,100,2.266,1.943,2.622,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 2 units",passive ladder,100,2.263,1.92,2.625,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 2 units",pool,100,1.069,0.801,1.286,-2.5,-2.7,-2.1,,,,,
+EUR/USD,14.4+opp,150-600,"round trip, 20 units",obliged quoter,100,nan,nan,nan,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 20 units",passive ladder,100,38.594,38.594,38.594,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 20 units",pool,100,37.338,37.338,37.338,-2.5,-2.7,-2.1,,,,,
+EUR/USD,14.4+opp,150-600,latent price,obliged quoter,100,2.629,1.967,3.008,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+opp,150-600,latent price,passive ladder,100,2.683,2.096,3.225,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+opp,150-600,latent price,pool,100,2.23,1.252,3.386,-2.5,-2.7,-2.1,,,,,
+EUR/USD,14.4+opp,150-600,"round trip, 2 units, filled",obliged quoter,100,8.997,7.938,10.385,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 2 units, filled",passive ladder,100,8.781,7.603,9.619,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 2 units, filled",pool,100,4.726,3.823,5.44,-2.5,-2.7,-2.1,,,,,
+EUR/USD,14.4+opp,150-600,"round trip, 20 units, filled",obliged quoter,100,0.439,-0.946,23.163,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 20 units, filled",passive ladder,100,14.019,7.711,24.674,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+opp,150-600,"round trip, 20 units, filled",pool,100,5.879,5.3,6.34,-2.5,-2.7,-2.1,,,,,
+EUR/USD,14.4+opp,150-600,own book mid,obliged quoter,100,2.012,1.342,3.128,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+opp,150-600,own book mid,passive ladder,100,3.981,2.679,5.395,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+opp,150-600,own book mid,pool,100,2.717,0.927,3.666,-2.5,-2.7,-2.1,,,,,
+EUR/USD,14.4+opp,150-600,round trip at customer trades,obliged quoter,100,4.044,3.491,4.447,-1.2,-1.4,-1.1,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+opp,150-600,round trip at customer trades,passive ladder,100,4.079,3.544,4.461,-2.0,-2.2,-1.6,pool,passive ladder,no ratio,,
+EUR/USD,14.4+opp,150-600,round trip at customer trades,pool,100,2.26,1.65,2.799,-2.5,-2.7,-2.1,,,,,
+EUR/USD,14.4+opp,0-600,"round trip, 2 units",obliged quoter,100,2.345,2.062,2.463,12194.5,12142.2,12300.9,pool,obliged quoter,1.05,0.911,1.133
+EUR/USD,14.4+opp,0-600,"round trip, 2 units",passive ladder,100,2.233,2.028,2.441,11602.4,11424.9,11862.1,pool,passive ladder,1.051,0.944,1.151
+EUR/USD,14.4+opp,0-600,"round trip, 2 units",pool,100,2.47,2.319,2.685,13487.7,13226.1,13889.6,,,,,
+EUR/USD,14.4+opp,0-600,"round trip, 20 units",obliged quoter,100,51.111,23.882,63.472,12194.5,12142.2,12300.9,pool,obliged quoter,0.905,0.572,0.97
+EUR/USD,14.4+opp,0-600,"round trip, 20 units",passive ladder,100,49.421,26.85,61.658,11602.4,11424.9,11862.1,pool,passive ladder,0.92,0.666,1.012
+EUR/USD,14.4+opp,0-600,"round trip, 20 units",pool,100,62.457,46.424,72.255,13487.7,13226.1,13889.6,,,,,
+EUR/USD,14.4+opp,0-600,latent price,obliged quoter,100,96.192,77.917,111.884,12194.5,12142.2,12300.9,pool,obliged quoter,1.47,1.134,1.819
+EUR/USD,14.4+opp,0-600,latent price,passive ladder,100,62.604,39.991,80.138,11602.4,11424.9,11862.1,pool,passive ladder,1.006,0.636,1.313
+EUR/USD,14.4+opp,0-600,latent price,pool,100,72.362,60.462,88.524,13487.7,13226.1,13889.6,,,,,
+EUR/USD,14.4+opp,0-600,"round trip, 2 units, filled",obliged quoter,100,33.255,30.551,39.622,12194.5,12142.2,12300.9,pool,obliged quoter,2.072,1.691,2.783
+EUR/USD,14.4+opp,0-600,"round trip, 2 units, filled",passive ladder,100,33.618,29.414,40.616,11602.4,11424.9,11862.1,pool,passive ladder,2.202,1.765,2.984
+EUR/USD,14.4+opp,0-600,"round trip, 2 units, filled",pool,100,17.75,13.18,22.233,13487.7,13226.1,13889.6,,,,,
+EUR/USD,14.4+opp,0-600,"round trip, 20 units, filled",obliged quoter,100,23.128,19.029,25.168,12194.5,12142.2,12300.9,pool,obliged quoter,0.094,0.079,0.109
+EUR/USD,14.4+opp,0-600,"round trip, 20 units, filled",passive ladder,100,411.059,396.23,435.756,11602.4,11424.9,11862.1,pool,passive ladder,1.756,1.666,2.014
+EUR/USD,14.4+opp,0-600,"round trip, 20 units, filled",pool,100,272.178,238.855,287.935,13487.7,13226.1,13889.6,,,,,
+EUR/USD,14.4+opp,0-600,own book mid,obliged quoter,100,58.735,45.38,67.014,12194.5,12142.2,12300.9,pool,obliged quoter,0.826,0.667,0.913
+EUR/USD,14.4+opp,0-600,own book mid,passive ladder,100,59.332,46.29,68.704,11602.4,11424.9,11862.1,pool,passive ladder,0.877,0.707,0.988
+EUR/USD,14.4+opp,0-600,own book mid,pool,100,78.686,71.554,90.089,13487.7,13226.1,13889.6,,,,,
+EUR/USD,14.4+opp,0-600,round trip at customer trades,obliged quoter,100,53.059,43.685,61.384,12194.5,12142.2,12300.9,pool,obliged quoter,0.948,0.913,0.994
+EUR/USD,14.4+opp,0-600,round trip at customer trades,passive ladder,100,50.976,44.084,61.597,11602.4,11424.9,11862.1,pool,passive ladder,0.957,0.93,1.042
+EUR/USD,14.4+opp,0-600,round trip at customer trades,pool,100,61.892,52.945,69.002,13487.7,13226.1,13889.6,,,,,
+EUR/USD,14.4+thr,0-150,"round trip, 2 units",obliged quoter,100,2.562,2.34,2.717,11946.3,11741.6,12116.6,pool,obliged quoter,0.345,0.318,0.366
+EUR/USD,14.4+thr,0-150,"round trip, 2 units",passive ladder,100,3.86,3.648,4.089,10781.2,10639.7,11078.9,pool,passive ladder,0.576,0.54,0.609
+EUR/USD,14.4+thr,0-150,"round trip, 2 units",pool,100,6.404,6.196,6.567,10307.5,10075.0,10458.6,,,,,
+EUR/USD,14.4+thr,0-150,"round trip, 20 units",obliged quoter,100,13.754,11.297,15.483,11946.3,11741.6,12116.6,pool,obliged quoter,0.613,0.531,0.672
+EUR/USD,14.4+thr,0-150,"round trip, 20 units",passive ladder,100,17.401,16.245,19.324,10781.2,10639.7,11078.9,pool,passive ladder,0.86,0.829,0.909
+EUR/USD,14.4+thr,0-150,"round trip, 20 units",pool,100,19.348,17.685,20.592,10307.5,10075.0,10458.6,,,,,
+EUR/USD,14.4+thr,0-150,latent price,obliged quoter,100,104.159,94.555,118.931,11946.3,11741.6,12116.6,pool,obliged quoter,3.742,2.277,5.127
+EUR/USD,14.4+thr,0-150,latent price,passive ladder,100,80.805,68.034,90.816,10781.2,10639.7,11078.9,pool,passive ladder,3.217,1.95,4.366
+EUR/USD,14.4+thr,0-150,latent price,pool,100,24.016,17.433,40.536,10307.5,10075.0,10458.6,,,,,
+EUR/USD,14.4+thr,0-150,"round trip, 2 units, filled",obliged quoter,100,2.242,1.873,2.565,11946.3,11741.6,12116.6,pool,obliged quoter,0.302,0.253,0.34
+EUR/USD,14.4+thr,0-150,"round trip, 2 units, filled",passive ladder,100,3.878,3.661,4.117,10781.2,10639.7,11078.9,pool,passive ladder,0.579,0.543,0.61
+EUR/USD,14.4+thr,0-150,"round trip, 2 units, filled",pool,100,6.404,6.196,6.567,10307.5,10075.0,10458.6,,,,,
+EUR/USD,14.4+thr,0-150,"round trip, 20 units, filled",obliged quoter,100,11.052,8.819,13.698,11946.3,11741.6,12116.6,pool,obliged quoter,0.486,0.4,0.577
+EUR/USD,14.4+thr,0-150,"round trip, 20 units, filled",passive ladder,100,17.379,16.053,19.281,10781.2,10639.7,11078.9,pool,passive ladder,0.847,0.797,0.893
+EUR/USD,14.4+thr,0-150,"round trip, 20 units, filled",pool,100,19.617,18.499,21.471,10307.5,10075.0,10458.6,,,,,
+EUR/USD,14.4+thr,0-150,own book mid,obliged quoter,100,6.228,5.399,7.315,11946.3,11741.6,12116.6,pool,obliged quoter,0.907,0.797,1.04
+EUR/USD,14.4+thr,0-150,own book mid,passive ladder,100,5.295,4.586,6.53,10781.2,10639.7,11078.9,pool,passive ladder,0.855,0.74,1.014
+EUR/USD,14.4+thr,0-150,own book mid,pool,100,5.923,5.041,6.585,10307.5,10075.0,10458.6,,,,,
+EUR/USD,14.4+thr,0-150,round trip at customer trades,obliged quoter,100,8.944,8.283,10.278,11946.3,11741.6,12116.6,pool,obliged quoter,0.423,0.398,0.462
+EUR/USD,14.4+thr,0-150,round trip at customer trades,passive ladder,100,7.3,6.557,8.771,10781.2,10639.7,11078.9,pool,passive ladder,0.383,0.343,0.436
+EUR/USD,14.4+thr,0-150,round trip at customer trades,pool,100,18.232,17.496,19.576,10307.5,10075.0,10458.6,,,,,
+EUR/USD,14.4+thr,150-600,"round trip, 2 units",obliged quoter,100,2.8,2.236,3.164,0.4,-0.9,2.7,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 2 units",passive ladder,100,2.993,2.609,3.344,73.3,56.2,93.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 2 units",pool,100,1.619,1.123,2.059,-1.4,-1.7,-1.1,,,,,
+EUR/USD,14.4+thr,150-600,"round trip, 20 units",obliged quoter,100,8.042,6.116,9.513,0.4,-0.9,2.7,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 20 units",passive ladder,100,18.968,18.089,19.632,73.3,56.2,93.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 20 units",pool,100,7.024,6.116,8.101,-1.4,-1.7,-1.1,,,,,
+EUR/USD,14.4+thr,150-600,latent price,obliged quoter,100,4.779,3.583,5.586,0.4,-0.9,2.7,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thr,150-600,latent price,passive ladder,100,10.391,7.869,11.481,73.3,56.2,93.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thr,150-600,latent price,pool,100,2.434,1.748,3.116,-1.4,-1.7,-1.1,,,,,
+EUR/USD,14.4+thr,150-600,"round trip, 2 units, filled",obliged quoter,100,2.8,2.236,3.164,0.4,-0.9,2.7,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 2 units, filled",passive ladder,100,2.993,2.609,3.344,73.3,56.2,93.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 2 units, filled",pool,100,1.619,1.123,2.059,-1.4,-1.7,-1.1,,,,,
+EUR/USD,14.4+thr,150-600,"round trip, 20 units, filled",obliged quoter,100,8.006,6.116,9.541,0.4,-0.9,2.7,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 20 units, filled",passive ladder,100,19.002,18.132,19.632,73.3,56.2,93.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thr,150-600,"round trip, 20 units, filled",pool,100,7.024,6.005,7.87,-1.4,-1.7,-1.1,,,,,
+EUR/USD,14.4+thr,150-600,own book mid,obliged quoter,100,3.597,2.956,4.213,0.4,-0.9,2.7,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thr,150-600,own book mid,passive ladder,100,6.708,5.573,7.433,73.3,56.2,93.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thr,150-600,own book mid,pool,100,2.213,1.651,2.751,-1.4,-1.7,-1.1,,,,,
+EUR/USD,14.4+thr,150-600,round trip at customer trades,obliged quoter,100,6.803,5.404,7.983,0.4,-0.9,2.7,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thr,150-600,round trip at customer trades,passive ladder,100,10.517,9.001,11.551,73.3,56.2,93.7,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thr,150-600,round trip at customer trades,pool,100,3.736,2.851,4.303,-1.4,-1.7,-1.1,,,,,
+EUR/USD,14.4+thr,0-600,"round trip, 2 units",obliged quoter,100,2.729,2.431,2.937,11971.3,11758.4,12142.1,pool,obliged quoter,0.844,0.765,0.931
+EUR/USD,14.4+thr,0-600,"round trip, 2 units",passive ladder,100,3.239,2.992,3.438,10853.7,10744.5,11009.6,pool,passive ladder,1.105,1.007,1.222
+EUR/USD,14.4+thr,0-600,"round trip, 2 units",pool,100,2.782,2.469,3.087,10306.6,10074.5,10456.8,,,,,
+EUR/USD,14.4+thr,0-600,"round trip, 20 units",obliged quoter,100,8.74,7.768,10.816,11971.3,11758.4,12142.1,pool,obliged quoter,0.764,0.668,0.93
+EUR/USD,14.4+thr,0-600,"round trip, 20 units",passive ladder,100,18.244,17.75,19.106,10853.7,10744.5,11009.6,pool,passive ladder,1.758,1.635,1.888
+EUR/USD,14.4+thr,0-600,"round trip, 20 units",pool,100,9.853,9.104,10.784,10306.6,10074.5,10456.8,,,,,
+EUR/USD,14.4+thr,0-600,latent price,obliged quoter,100,98.033,88.223,111.316,11971.3,11758.4,12142.1,pool,obliged quoter,3.905,2.517,5.549
+EUR/USD,14.4+thr,0-600,latent price,passive ladder,100,74.982,64.308,84.892,10853.7,10744.5,11009.6,pool,passive ladder,3.294,2.122,4.68
+EUR/USD,14.4+thr,0-600,latent price,pool,100,21.614,15.135,34.886,10306.6,10074.5,10456.8,,,,,
+EUR/USD,14.4+thr,0-600,"round trip, 2 units, filled",obliged quoter,100,2.556,2.277,2.894,11971.3,11758.4,12142.1,pool,obliged quoter,0.775,0.708,0.873
+EUR/USD,14.4+thr,0-600,"round trip, 2 units, filled",passive ladder,100,3.239,3.121,3.438,10853.7,10744.5,11009.6,pool,passive ladder,1.083,1.006,1.212
+EUR/USD,14.4+thr,0-600,"round trip, 2 units, filled",pool,100,2.84,2.475,3.087,10306.6,10074.5,10456.8,,,,,
+EUR/USD,14.4+thr,0-600,"round trip, 20 units, filled",obliged quoter,100,7.967,7.084,9.904,11971.3,11758.4,12142.1,pool,obliged quoter,0.758,0.639,0.951
+EUR/USD,14.4+thr,0-600,"round trip, 20 units, filled",passive ladder,100,18.794,18.163,19.422,10853.7,10744.5,11009.6,pool,passive ladder,1.973,1.679,2.354
+EUR/USD,14.4+thr,0-600,"round trip, 20 units, filled",pool,100,9.047,7.466,10.773,10306.6,10074.5,10456.8,,,,,
+EUR/USD,14.4+thr,0-600,own book mid,obliged quoter,100,5.799,5.17,6.519,11971.3,11758.4,12142.1,pool,obliged quoter,0.917,0.824,1.053
+EUR/USD,14.4+thr,0-600,own book mid,passive ladder,100,5.702,4.934,6.509,10853.7,10744.5,11009.6,pool,passive ladder,0.994,0.882,1.148
+EUR/USD,14.4+thr,0-600,own book mid,pool,100,5.445,4.647,5.938,10306.6,10074.5,10456.8,,,,,
+EUR/USD,14.4+thr,0-600,round trip at customer trades,obliged quoter,100,8.908,7.982,9.835,11971.3,11758.4,12142.1,pool,obliged quoter,0.472,0.431,0.512
+EUR/USD,14.4+thr,0-600,round trip at customer trades,passive ladder,100,8.026,7.184,9.33,10853.7,10744.5,11009.6,pool,passive ladder,0.469,0.418,0.524
+EUR/USD,14.4+thr,0-600,round trip at customer trades,pool,100,16.245,15.401,17.193,10306.6,10074.5,10456.8,,,,,
+EUR/USD,14.4+thrcore,0-150,"round trip, 2 units",obliged quoter,100,3.109,2.858,3.297,11596.5,11387.7,11788.1,pool,obliged quoter,0.421,0.385,0.451
+EUR/USD,14.4+thrcore,0-150,"round trip, 2 units",passive ladder,100,4.376,4.208,4.508,10449.4,10210.5,10662.8,pool,passive ladder,0.657,0.626,0.686
+EUR/USD,14.4+thrcore,0-150,"round trip, 2 units",pool,100,6.378,6.202,6.537,10006.5,9853.0,10190.4,,,,,
+EUR/USD,14.4+thrcore,0-150,"round trip, 20 units",obliged quoter,100,6.727,6.136,7.171,11596.5,11387.7,11788.1,pool,obliged quoter,0.575,0.526,0.611
+EUR/USD,14.4+thrcore,0-150,"round trip, 20 units",passive ladder,100,9.126,8.533,9.567,10449.4,10210.5,10662.8,pool,passive ladder,0.866,0.811,0.897
+EUR/USD,14.4+thrcore,0-150,"round trip, 20 units",pool,100,10.091,9.72,10.865,10006.5,9853.0,10190.4,,,,,
+EUR/USD,14.4+thrcore,0-150,latent price,obliged quoter,100,99.884,90.845,107.445,11596.5,11387.7,11788.1,pool,obliged quoter,4.213,2.849,5.218
+EUR/USD,14.4+thrcore,0-150,latent price,passive ladder,100,70.729,61.445,82.763,10449.4,10210.5,10662.8,pool,passive ladder,3.31,2.243,4.278
+EUR/USD,14.4+thrcore,0-150,latent price,pool,100,20.46,16.189,29.719,10006.5,9853.0,10190.4,,,,,
+EUR/USD,14.4+thrcore,0-150,"round trip, 2 units, filled",obliged quoter,100,2.812,2.507,3.119,11596.5,11387.7,11788.1,pool,obliged quoter,0.378,0.338,0.419
+EUR/USD,14.4+thrcore,0-150,"round trip, 2 units, filled",passive ladder,100,4.409,4.208,4.538,10449.4,10210.5,10662.8,pool,passive ladder,0.658,0.623,0.685
+EUR/USD,14.4+thrcore,0-150,"round trip, 2 units, filled",pool,100,6.418,6.243,6.541,10006.5,9853.0,10190.4,,,,,
+EUR/USD,14.4+thrcore,0-150,"round trip, 20 units, filled",obliged quoter,100,3.961,2.606,4.73,11596.5,11387.7,11788.1,pool,obliged quoter,0.334,0.221,0.394
+EUR/USD,14.4+thrcore,0-150,"round trip, 20 units, filled",passive ladder,100,9.069,8.64,9.567,10449.4,10210.5,10662.8,pool,passive ladder,0.848,0.795,0.885
+EUR/USD,14.4+thrcore,0-150,"round trip, 20 units, filled",pool,100,10.243,10.019,11.249,10006.5,9853.0,10190.4,,,,,
+EUR/USD,14.4+thrcore,0-150,own book mid,obliged quoter,100,5.024,4.712,5.687,11596.5,11387.7,11788.1,pool,obliged quoter,0.968,0.858,1.123
+EUR/USD,14.4+thrcore,0-150,own book mid,passive ladder,100,4.242,3.723,5.034,10449.4,10210.5,10662.8,pool,passive ladder,0.907,0.78,1.069
+EUR/USD,14.4+thrcore,0-150,own book mid,pool,100,4.478,3.936,5.168,10006.5,9853.0,10190.4,,,,,
+EUR/USD,14.4+thrcore,0-150,round trip at customer trades,obliged quoter,100,7.852,7.327,8.304,11596.5,11387.7,11788.1,pool,obliged quoter,0.394,0.371,0.415
+EUR/USD,14.4+thrcore,0-150,round trip at customer trades,passive ladder,100,6.07,5.339,6.843,10449.4,10210.5,10662.8,pool,passive ladder,0.338,0.296,0.38
+EUR/USD,14.4+thrcore,0-150,round trip at customer trades,pool,100,17.179,16.658,17.664,10006.5,9853.0,10190.4,,,,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 2 units",obliged quoter,100,1.211,1.03,1.363,5.3,-0.9,20.0,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 2 units",passive ladder,100,1.605,1.517,1.708,-134.4,-245.2,-60.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 2 units",pool,100,0.601,0.514,0.732,-0.6,-0.8,-0.4,,,,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 20 units",obliged quoter,100,4.91,3.987,5.386,5.3,-0.9,20.0,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 20 units",passive ladder,100,8.255,7.201,8.842,-134.4,-245.2,-60.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 20 units",pool,100,1.702,1.097,2.694,-0.6,-0.8,-0.4,,,,,
+EUR/USD,14.4+thrcore,150-600,latent price,obliged quoter,100,6.499,4.189,8.293,5.3,-0.9,20.0,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thrcore,150-600,latent price,passive ladder,100,14.579,9.428,22.228,-134.4,-245.2,-60.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thrcore,150-600,latent price,pool,100,0.338,-0.301,1.057,-0.6,-0.8,-0.4,,,,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 2 units, filled",obliged quoter,100,1.196,0.967,1.331,5.3,-0.9,20.0,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 2 units, filled",passive ladder,100,1.605,1.517,1.708,-134.4,-245.2,-60.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 2 units, filled",pool,100,0.601,0.514,0.732,-0.6,-0.8,-0.4,,,,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 20 units, filled",obliged quoter,100,4.616,3.816,5.35,5.3,-0.9,20.0,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 20 units, filled",passive ladder,100,8.255,7.201,8.83,-134.4,-245.2,-60.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thrcore,150-600,"round trip, 20 units, filled",pool,100,1.702,1.097,2.694,-0.6,-0.8,-0.4,,,,,
+EUR/USD,14.4+thrcore,150-600,own book mid,obliged quoter,100,2.832,1.902,3.474,5.3,-0.9,20.0,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thrcore,150-600,own book mid,passive ladder,100,4.962,3.955,5.444,-134.4,-245.2,-60.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thrcore,150-600,own book mid,pool,100,0.522,0.126,1.404,-0.6,-0.8,-0.4,,,,,
+EUR/USD,14.4+thrcore,150-600,round trip at customer trades,obliged quoter,100,3.665,2.985,4.309,5.3,-0.9,20.0,pool,obliged quoter,no ratio,,
+EUR/USD,14.4+thrcore,150-600,round trip at customer trades,passive ladder,100,5.4,4.392,6.125,-134.4,-245.2,-60.5,pool,passive ladder,no ratio,,
+EUR/USD,14.4+thrcore,150-600,round trip at customer trades,pool,100,1.545,0.922,2.105,-0.6,-0.8,-0.4,,,,,
+EUR/USD,14.4+thrcore,0-600,"round trip, 2 units",obliged quoter,100,1.696,1.532,1.824,11629.2,11478.8,11817.2,pool,obliged quoter,0.702,0.632,0.758
+EUR/USD,14.4+thrcore,0-600,"round trip, 2 units",passive ladder,100,2.278,2.172,2.435,10298.6,10108.1,10433.3,pool,passive ladder,1.065,1.016,1.151
+EUR/USD,14.4+thrcore,0-600,"round trip, 2 units",pool,100,2.077,1.957,2.158,10006.0,9861.0,10209.1,,,,,
+EUR/USD,14.4+thrcore,0-600,"round trip, 20 units",obliged quoter,100,5.123,4.462,5.919,11629.2,11478.8,11817.2,pool,obliged quoter,1.194,0.956,1.425
+EUR/USD,14.4+thrcore,0-600,"round trip, 20 units",passive ladder,100,8.057,7.677,9.052,10298.6,10108.1,10433.3,pool,passive ladder,2.121,1.758,2.452
+EUR/USD,14.4+thrcore,0-600,"round trip, 20 units",pool,100,3.691,3.146,4.644,10006.0,9861.0,10209.1,,,,,
+EUR/USD,14.4+thrcore,0-600,latent price,obliged quoter,100,93.669,85.084,101.535,11629.2,11478.8,11817.2,pool,obliged quoter,4.619,3.171,5.752
+EUR/USD,14.4+thrcore,0-600,latent price,passive ladder,100,65.881,59.48,77.75,10298.6,10108.1,10433.3,pool,passive ladder,3.669,2.575,4.837
+EUR/USD,14.4+thrcore,0-600,latent price,pool,100,17.447,13.583,25.523,10006.0,9861.0,10209.1,,,,,
+EUR/USD,14.4+thrcore,0-600,"round trip, 2 units, filled",obliged quoter,100,1.514,1.44,1.653,11629.2,11478.8,11817.2,pool,obliged quoter,0.624,0.596,0.681
+EUR/USD,14.4+thrcore,0-600,"round trip, 2 units, filled",passive ladder,100,2.278,2.174,2.438,10298.6,10108.1,10433.3,pool,passive ladder,1.06,1.013,1.15
+EUR/USD,14.4+thrcore,0-600,"round trip, 2 units, filled",pool,100,2.088,1.957,2.172,10006.0,9861.0,10209.1,,,,,
+EUR/USD,14.4+thrcore,0-600,"round trip, 20 units, filled",obliged quoter,100,3.45,2.115,4.465,11629.2,11478.8,11817.2,pool,obliged quoter,0.777,0.452,0.99
+EUR/USD,14.4+thrcore,0-600,"round trip, 20 units, filled",passive ladder,100,8.065,7.6,9.145,10298.6,10108.1,10433.3,pool,passive ladder,2.051,1.694,2.438
+EUR/USD,14.4+thrcore,0-600,"round trip, 20 units, filled",pool,100,3.821,3.125,4.657,10006.0,9861.0,10209.1,,,,,
+EUR/USD,14.4+thrcore,0-600,own book mid,obliged quoter,100,5.056,4.385,5.709,11629.2,11478.8,11817.2,pool,obliged quoter,1.127,0.974,1.252
+EUR/USD,14.4+thrcore,0-600,own book mid,passive ladder,100,4.714,4.129,5.102,10298.6,10108.1,10433.3,pool,passive ladder,1.187,1.009,1.313
+EUR/USD,14.4+thrcore,0-600,own book mid,pool,100,3.859,3.516,4.463,10006.0,9861.0,10209.1,,,,,
+EUR/USD,14.4+thrcore,0-600,round trip at customer trades,obliged quoter,100,7.306,6.711,7.938,11629.2,11478.8,11817.2,pool,obliged quoter,0.429,0.402,0.459
+EUR/USD,14.4+thrcore,0-600,round trip at customer trades,passive ladder,100,6.198,5.663,6.759,10298.6,10108.1,10433.3,pool,passive ladder,0.411,0.372,0.451
+EUR/USD,14.4+thrcore,0-600,round trip at customer trades,pool,100,14.642,13.876,15.084,10006.0,9861.0,10209.1,,,,,

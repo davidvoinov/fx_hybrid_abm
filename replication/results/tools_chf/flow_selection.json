@@ -1,0 +1,54 @@
+{
+  "calm": {
+    "facility": {
+      "mean": 1.0348618053552963,
+      "ci": [
+        0.9992933351964299,
+        1.0713776847658598
+      ]
+    },
+    "book": {
+      "mean": 0.5510962685083632,
+      "ci": [
+        0.5289310446706953,
+        0.573846577699786
+      ]
+    },
+    "median_facility_fills": 7
+  },
+  "snb_floor_removal_2015": {
+    "facility": {
+      "mean": -665.4256283045271,
+      "ci": [
+        -680.401013241564,
+        -650.314771831702
+      ]
+    },
+    "book": {
+      "mean": -1082.3434687508568,
+      "ci": [
+        -1087.465148006189,
+        -1077.1875184230137
+      ]
+    },
+    "median_facility_fills": 27
+  },
+  "crisis_less_calm": {
+    "mean": -666.4604901098822,
+    "ci": [
+      -681.6750484915179,
+      -651.7815191781575
+    ],
+    "n": 300
+  },
+  "provenance": {
+    "preset": "snb_floor_removal_2015",
+    "n_iter": 1000,
+    "window": 150,
+    "horizon": 30,
+    "seed_start": 40042,
+    "seed_count": 300,
+    "simulation_model_signature": "ec0c7db69a316798",
+    "measurement_signature": "eda26af0fc02ad05"
+  }
+}
